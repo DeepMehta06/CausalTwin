@@ -1,0 +1,311 @@
+﻿0 done, 160 to run, workers=3
+[1/160] observed T=500 seed=0 f1=0.98 t=4s
+[2/160] observed T=500 seed=1 f1=1.00 t=4s
+[3/160] observed T=500 seed=2 f1=0.96 t=4s
+[4/160] observed T=500 seed=3 f1=1.00 t=6s
+[5/160] observed T=500 seed=4 f1=0.95 t=6s
+[6/160] observed T=500 seed=5 f1=0.96 t=6s
+[7/160] observed T=500 seed=7 f1=0.98 t=8s
+[8/160] observed T=500 seed=6 f1=0.95 t=8s
+[9/160] observed T=500 seed=8 f1=1.00 t=9s
+[10/160] observed T=500 seed=9 f1=0.96 t=10s
+[11/160] observed T=500 seed=10 f1=0.96 t=10s
+[12/160] observed T=500 seed=11 f1=1.00 t=11s
+[13/160] observed T=500 seed=12 f1=0.96 t=12s
+[14/160] observed T=500 seed=13 f1=0.98 t=13s
+[15/160] observed T=500 seed=14 f1=0.98 t=13s
+[16/160] observed T=500 seed=16 f1=0.98 t=15s
+[17/160] observed T=500 seed=15 f1=0.98 t=15s
+[18/160] observed T=500 seed=17 f1=1.00 t=15s
+[19/160] observed T=500 seed=18 f1=0.96 t=17s
+[20/160] observed T=500 seed=19 f1=0.96 t=17s
+[21/160] observed T=1000 seed=0 f1=1.00 t=17s
+[22/160] observed T=1000 seed=1 f1=1.00 t=19s
+[23/160] observed T=1000 seed=3 f1=0.98 t=19s
+[24/160] observed T=1000 seed=2 f1=0.98 t=19s
+[25/160] observed T=1000 seed=5 f1=0.96 t=21s
+[26/160] observed T=1000 seed=4 f1=1.00 t=21s
+[27/160] observed T=1000 seed=6 f1=0.98 t=22s
+[28/160] observed T=1000 seed=7 f1=0.98 t=23s
+[29/160] observed T=1000 seed=8 f1=0.95 t=24s
+[30/160] observed T=1000 seed=9 f1=1.00 t=24s
+[31/160] observed T=1000 seed=11 f1=1.00 t=26s
+[32/160] observed T=1000 seed=10 f1=1.00 t=26s
+[33/160] observed T=1000 seed=12 f1=0.96 t=26s
+[34/160] observed T=1000 seed=13 f1=0.95 t=28s
+[35/160] observed T=1000 seed=15 f1=1.00 t=28s
+[36/160] observed T=1000 seed=14 f1=0.95 t=28s
+[37/160] observed T=1000 seed=17 f1=1.00 t=30s
+[38/160] observed T=1000 seed=16 f1=0.96 t=30s
+[39/160] observed T=1000 seed=18 f1=0.98 t=30s
+[40/160] observed T=1000 seed=19 f1=1.00 t=32s
+[41/160] observed T=2000 seed=0 f1=0.98 t=32s
+[42/160] observed T=2000 seed=1 f1=0.95 t=32s
+[43/160] observed T=2000 seed=2 f1=0.96 t=34s
+[44/160] observed T=2000 seed=3 f1=0.98 t=34s
+[45/160] observed T=2000 seed=4 f1=1.00 t=34s
+[46/160] observed T=2000 seed=5 f1=0.98 t=36s
+[47/160] observed T=2000 seed=6 f1=1.00 t=36s
+[48/160] observed T=2000 seed=7 f1=0.98 t=36s
+[49/160] observed T=2000 seed=8 f1=0.98 t=38s
+[50/160] observed T=2000 seed=9 f1=0.96 t=38s
+[51/160] observed T=2000 seed=10 f1=1.00 t=39s
+[52/160] observed T=2000 seed=11 f1=0.98 t=41s
+[53/160] observed T=2000 seed=12 f1=0.96 t=41s
+[54/160] observed T=2000 seed=13 f1=0.96 t=41s
+[55/160] observed T=2000 seed=14 f1=0.96 t=43s
+[56/160] observed T=2000 seed=15 f1=1.00 t=43s
+[57/160] observed T=2000 seed=16 f1=1.00 t=43s
+[58/160] observed T=2000 seed=17 f1=0.96 t=45s
+[59/160] observed T=2000 seed=18 f1=0.98 t=45s
+[60/160] observed T=2000 seed=19 f1=0.96 t=45s
+[61/160] observed T=5000 seed=0 f1=1.00 t=47s
+[62/160] observed T=5000 seed=1 f1=1.00 t=48s
+[63/160] observed T=5000 seed=2 f1=1.00 t=48s
+[64/160] observed T=5000 seed=3 f1=0.95 t=50s
+[65/160] observed T=5000 seed=4 f1=0.98 t=50s
+[66/160] observed T=5000 seed=5 f1=0.98 t=50s
+[67/160] observed T=5000 seed=6 f1=1.00 t=53s
+[68/160] observed T=5000 seed=8 f1=0.92 t=53s
+[69/160] observed T=5000 seed=7 f1=0.96 t=53s
+[70/160] observed T=5000 seed=9 f1=0.96 t=55s
+[71/160] observed T=5000 seed=10 f1=1.00 t=55s
+[72/160] observed T=5000 seed=11 f1=1.00 t=56s
+[73/160] observed T=5000 seed=12 f1=1.00 t=57s
+[74/160] observed T=5000 seed=13 f1=1.00 t=58s
+[75/160] observed T=5000 seed=14 f1=1.00 t=58s
+[76/160] observed T=5000 seed=15 f1=1.00 t=60s
+[77/160] observed T=5000 seed=16 f1=0.98 t=60s
+[78/160] observed T=5000 seed=17 f1=1.00 t=61s
+[79/160] hidden_C T=500 seed=0 f1=0.96 t=61s
+[80/160] hidden_C T=500 seed=1 f1=0.98 t=62s
+[81/160] hidden_C T=500 seed=2 f1=0.96 t=62s
+[82/160] hidden_C T=500 seed=3 f1=0.98 t=63s
+[83/160] observed T=5000 seed=18 f1=0.98 t=63s
+[84/160] observed T=5000 seed=19 f1=0.98 t=63s
+[85/160] hidden_C T=500 seed=4 f1=0.91 t=63s
+[86/160] hidden_C T=500 seed=5 f1=0.96 t=63s
+[87/160] hidden_C T=500 seed=6 f1=0.92 t=63s
+[88/160] hidden_C T=500 seed=7 f1=0.98 t=64s
+[89/160] hidden_C T=500 seed=8 f1=1.00 t=64s
+[90/160] hidden_C T=500 seed=9 f1=0.96 t=64s
+[91/160] hidden_C T=500 seed=10 f1=0.91 t=64s
+[92/160] hidden_C T=500 seed=11 f1=0.98 t=64s
+[93/160] hidden_C T=500 seed=12 f1=0.94 t=64s
+[94/160] hidden_C T=500 seed=13 f1=0.98 t=65s
+[95/160] hidden_C T=500 seed=14 f1=0.96 t=65s
+[96/160] hidden_C T=500 seed=15 f1=0.96 t=65s
+[97/160] hidden_C T=500 seed=16 f1=0.96 t=65s
+[98/160] hidden_C T=500 seed=17 f1=0.98 t=65s
+[99/160] hidden_C T=500 seed=18 f1=0.94 t=65s
+[100/160] hidden_C T=500 seed=19 f1=0.94 t=66s
+[101/160] hidden_C T=1000 seed=0 f1=0.98 t=66s
+[102/160] hidden_C T=1000 seed=1 f1=0.98 t=66s
+[103/160] hidden_C T=1000 seed=2 f1=0.96 t=66s
+[104/160] hidden_C T=1000 seed=3 f1=0.98 t=66s
+[105/160] hidden_C T=1000 seed=4 f1=0.98 t=66s
+[106/160] hidden_C T=1000 seed=5 f1=0.96 t=67s
+[107/160] hidden_C T=1000 seed=6 f1=0.96 t=67s
+[108/160] hidden_C T=1000 seed=7 f1=0.96 t=67s
+[109/160] hidden_C T=1000 seed=8 f1=0.92 t=67s
+[110/160] hidden_C T=1000 seed=9 f1=0.98 t=67s
+[111/160] hidden_C T=1000 seed=10 f1=0.98 t=67s
+[112/160] hidden_C T=1000 seed=11 f1=0.98 t=68s
+[113/160] hidden_C T=1000 seed=12 f1=0.94 t=68s
+[114/160] hidden_C T=1000 seed=13 f1=0.92 t=68s
+[115/160] hidden_C T=1000 seed=14 f1=0.92 t=68s
+[116/160] hidden_C T=1000 seed=15 f1=0.98 t=68s
+[117/160] hidden_C T=1000 seed=16 f1=0.94 t=69s
+[118/160] hidden_C T=1000 seed=17 f1=0.98 t=69s
+[119/160] hidden_C T=1000 seed=18 f1=0.94 t=69s
+[120/160] hidden_C T=1000 seed=19 f1=0.96 t=69s
+[121/160] hidden_C T=2000 seed=0 f1=0.98 t=69s
+[122/160] hidden_C T=2000 seed=1 f1=0.92 t=70s
+[123/160] hidden_C T=2000 seed=2 f1=0.94 t=70s
+[124/160] hidden_C T=2000 seed=3 f1=0.96 t=70s
+[125/160] hidden_C T=2000 seed=4 f1=0.98 t=70s
+[126/160] hidden_C T=2000 seed=5 f1=0.96 t=71s
+[127/160] hidden_C T=2000 seed=6 f1=0.98 t=71s
+[128/160] hidden_C T=2000 seed=7 f1=0.96 t=71s
+[129/160] hidden_C T=2000 seed=8 f1=0.96 t=71s
+[130/160] hidden_C T=2000 seed=9 f1=0.92 t=71s
+[131/160] hidden_C T=2000 seed=10 f1=0.98 t=72s
+[132/160] hidden_C T=2000 seed=11 f1=0.98 t=72s
+[133/160] hidden_C T=2000 seed=12 f1=0.94 t=72s
+[134/160] hidden_C T=2000 seed=13 f1=0.94 t=72s
+[135/160] hidden_C T=2000 seed=14 f1=0.96 t=73s
+[136/160] hidden_C T=2000 seed=15 f1=0.98 t=73s
+[137/160] hidden_C T=2000 seed=16 f1=0.98 t=73s
+[138/160] hidden_C T=2000 seed=17 f1=0.94 t=73s
+[139/160] hidden_C T=2000 seed=18 f1=0.94 t=73s
+[140/160] hidden_C T=2000 seed=19 f1=0.94 t=74s
+[141/160] hidden_C T=5000 seed=0 f1=0.94 t=74s
+[142/160] hidden_C T=5000 seed=1 f1=0.96 t=74s
+[143/160] hidden_C T=5000 seed=2 f1=0.98 t=75s
+[144/160] hidden_C T=5000 seed=4 f1=0.94 t=75s
+[145/160] hidden_C T=5000 seed=3 f1=0.91 t=75s
+[146/160] hidden_C T=5000 seed=5 f1=0.96 t=76s
+[147/160] hidden_C T=5000 seed=7 f1=0.92 t=77s
+[148/160] hidden_C T=5000 seed=6 f1=0.98 t=77s
+[149/160] hidden_C T=5000 seed=8 f1=0.92 t=77s
+[150/160] hidden_C T=5000 seed=10 f1=0.98 t=78s
+[151/160] hidden_C T=5000 seed=9 f1=0.92 t=78s
+[152/160] hidden_C T=5000 seed=11 f1=0.98 t=79s
+[153/160] hidden_C T=5000 seed=12 f1=0.96 t=79s
+[154/160] hidden_C T=5000 seed=13 f1=0.98 t=79s
+[155/160] hidden_C T=5000 seed=14 f1=0.98 t=80s
+[156/160] hidden_C T=5000 seed=16 f1=0.92 t=80s
+[157/160] hidden_C T=5000 seed=15 f1=0.98 t=80s
+[158/160] hidden_C T=5000 seed=17 f1=0.98 t=81s
+[159/160] hidden_C T=5000 seed=19 f1=0.92 t=81s
+[160/160] hidden_C T=5000 seed=18 f1=0.91 t=81s
+[
+  {
+    "cond": "observed",
+    "T": 500,
+    "n": 20,
+    "f1_mean": 0.9767822966507177,
+    "f1_sd": 0.017276350936029722,
+    "f1_min": 0.9473684210526316,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -1.3877787807814457e-17,
+      0.16113012549493322
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 0.9,
+    "l1_within25_ci95": [
+      0.6989617935882066,
+      0.9721341060158468
+    ],
+    "l1_rel_err_median": 0.10396570664671857,
+    "l1_rel_err_p90": 0.22970092695932354,
+    "decoy_est_effect_absmean": 0.05472225205747698
+  },
+  {
+    "cond": "observed",
+    "T": 1000,
+    "n": 20,
+    "f1_mean": 0.9822026657552974,
+    "f1_sd": 0.019807986636647158,
+    "f1_min": 0.9473684210526316,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -1.3877787807814457e-17,
+      0.16113012549493322
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 0.95,
+    "l1_within25_ci95": [
+      0.7638641064874331,
+      0.9911187805671268
+    ],
+    "l1_rel_err_median": 0.0833349384608999,
+    "l1_rel_err_p90": 0.18431739645420656,
+    "decoy_est_effect_absmean": 0.0676657749248644
+  },
+  {
+    "cond": "observed",
+    "T": 2000,
+    "n": 20,
+    "f1_mean": 0.9785047846889953,
+    "f1_sd": 0.01584766044913797,
+    "f1_min": 0.9473684210526316,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -1.3877787807814457e-17,
+      0.16113012549493322
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 1.0,
+    "l1_within25_ci95": [
+      0.8388698745050667,
+      1.0
+    ],
+    "l1_rel_err_median": 0.08726056051458025,
+    "l1_rel_err_p90": 0.18097309233614187,
+    "decoy_est_effect_absmean": 0.06167304490902292
+  },
+  {
+    "cond": "observed",
+    "T": 5000,
+    "n": 20,
+    "f1_mean": 0.9850142498001551,
+    "f1_sd": 0.022553312499395607,
+    "f1_min": 0.9152542372881356,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -1.3877787807814457e-17,
+      0.16113012549493322
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 1.0,
+    "l1_within25_ci95": [
+      0.8388698745050667,
+      1.0
+    ],
+    "l1_rel_err_median": 0.0769243555771573,
+    "l1_rel_err_p90": 0.10538333522495635,
+    "decoy_est_effect_absmean": 0.058470602036837585
+  },
+  {
+    "cond": "hidden_C",
+    "T": 500,
+    "n": 20,
+    "f1_mean": 0.9577739054983387,
+    "f1_sd": 0.02527304475323808,
+    "f1_min": 0.9056603773584906,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.9,
+    "decoy_link_ci95": [
+      0.6989617935882066,
+      0.9721341060158468
+    ]
+  },
+  {
+    "cond": "hidden_C",
+    "T": 1000,
+    "n": 20,
+    "f1_mean": 0.9604543355803861,
+    "f1_sd": 0.021279281732915576,
+    "f1_min": 0.923076923076923,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 1.0,
+    "decoy_link_ci95": [
+      0.8388698745050667,
+      1.0
+    ]
+  },
+  {
+    "cond": "hidden_C",
+    "T": 2000,
+    "n": 20,
+    "f1_mean": 0.9575177763413059,
+    "f1_sd": 0.01975671845309845,
+    "f1_min": 0.923076923076923,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 1.0,
+    "decoy_link_ci95": [
+      0.8388698745050667,
+      1.0
+    ]
+  },
+  {
+    "cond": "hidden_C",
+    "T": 5000,
+    "n": 20,
+    "f1_mean": 0.951289650257781,
+    "f1_sd": 0.02808270157240218,
+    "f1_min": 0.9056603773584906,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 1.0,
+    "decoy_link_ci95": [
+      0.8388698745050667,
+      1.0
+    ]
+  }
+]

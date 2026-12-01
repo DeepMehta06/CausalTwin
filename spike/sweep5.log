@@ -1,0 +1,191 @@
+﻿0 done, 40 to run, workers=3
+[1/40] observed T=500 seed=1 f1=1.00 t=4s
+[2/40] observed T=500 seed=2 f1=0.96 t=4s
+[3/40] observed T=500 seed=0 f1=0.98 t=4s
+[4/40] observed T=500 seed=3 f1=1.00 t=7s
+[5/40] observed T=500 seed=4 f1=0.95 t=7s
+[6/40] observed T=1000 seed=0 f1=1.00 t=7s
+[7/40] observed T=1000 seed=1 f1=1.00 t=10s
+[8/40] observed T=1000 seed=2 f1=0.98 t=11s
+[9/40] observed T=1000 seed=3 f1=0.98 t=11s
+[10/40] observed T=1000 seed=4 f1=1.00 t=13s
+[11/40] observed T=2000 seed=0 f1=0.98 t=13s
+[12/40] observed T=2000 seed=1 f1=0.95 t=13s
+[13/40] observed T=2000 seed=2 f1=0.96 t=15s
+[14/40] observed T=2000 seed=3 f1=0.98 t=15s
+[15/40] observed T=2000 seed=4 f1=1.00 t=15s
+[16/40] observed T=5000 seed=0 f1=1.00 t=17s
+[17/40] observed T=5000 seed=1 f1=1.00 t=17s
+[18/40] observed T=5000 seed=2 f1=1.00 t=18s
+[19/40] hidden_C T=500 seed=0 f1=0.96 t=18s
+[20/40] hidden_C T=500 seed=1 f1=0.98 t=19s
+[21/40] hidden_C T=500 seed=2 f1=0.96 t=19s
+[22/40] hidden_C T=500 seed=3 f1=0.98 t=20s
+[23/40] hidden_C T=500 seed=4 f1=0.91 t=20s
+[24/40] observed T=5000 seed=4 f1=0.98 t=20s
+[25/40] observed T=5000 seed=3 f1=0.95 t=20s
+[26/40] hidden_C T=1000 seed=0 f1=0.98 t=21s
+[27/40] hidden_C T=1000 seed=1 f1=0.98 t=21s
+[28/40] hidden_C T=1000 seed=2 f1=0.96 t=21s
+[29/40] hidden_C T=1000 seed=3 f1=0.98 t=22s
+[30/40] hidden_C T=1000 seed=4 f1=0.98 t=22s
+[31/40] hidden_C T=2000 seed=0 f1=0.98 t=22s
+[32/40] hidden_C T=2000 seed=1 f1=0.92 t=23s
+[33/40] hidden_C T=2000 seed=2 f1=0.94 t=23s
+[34/40] hidden_C T=2000 seed=3 f1=0.96 t=23s
+[35/40] hidden_C T=2000 seed=4 f1=0.98 t=23s
+[36/40] hidden_C T=5000 seed=0 f1=0.94 t=24s
+[37/40] hidden_C T=5000 seed=1 f1=0.96 t=24s
+[38/40] hidden_C T=5000 seed=2 f1=0.98 t=25s
+[39/40] hidden_C T=5000 seed=3 f1=0.91 t=25s
+[40/40] hidden_C T=5000 seed=4 f1=0.94 t=25s
+[
+  {
+    "cond": "observed",
+    "T": 500,
+    "n": 5,
+    "f1_mean": 0.9786944634313055,
+    "f1_sd": 0.022948542309760723,
+    "f1_min": 0.9473684210526316,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -2.7755575615628914e-17,
+      0.43449149475208104
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 0.8,
+    "l1_within25_ci95": [
+      0.3755282641185388,
+      0.9637768390302125
+    ],
+    "l1_rel_err_median": 0.13076534405148657,
+    "l1_rel_err_p90": 0.24151383798154108,
+    "decoy_est_effect_absmean": 0.0544400577799523
+  },
+  {
+    "cond": "observed",
+    "T": 1000,
+    "n": 5,
+    "f1_mean": 0.9927272727272728,
+    "f1_sd": 0.009958591954639388,
+    "f1_min": 0.9818181818181818,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -2.7755575615628914e-17,
+      0.43449149475208104
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 1.0,
+    "l1_within25_ci95": [
+      0.5655085052479191,
+      1.0000000000000002
+    ],
+    "l1_rel_err_median": 0.1481388597013253,
+    "l1_rel_err_p90": 0.20463821104565183,
+    "decoy_est_effect_absmean": 0.0896871517326097
+  },
+  {
+    "cond": "observed",
+    "T": 2000,
+    "n": 5,
+    "f1_mean": 0.9750580997949421,
+    "f1_sd": 0.019976601326130942,
+    "f1_min": 0.9473684210526316,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -2.7755575615628914e-17,
+      0.43449149475208104
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 1.0,
+    "l1_within25_ci95": [
+      0.5655085052479191,
+      1.0000000000000002
+    ],
+    "l1_rel_err_median": 0.12649673945894208,
+    "l1_rel_err_p90": 0.13258478256149367,
+    "decoy_est_effect_absmean": 0.06667352819818698
+  },
+  {
+    "cond": "observed",
+    "T": 5000,
+    "n": 5,
+    "f1_mean": 0.9858373205741626,
+    "f1_sd": 0.02290062320273504,
+    "f1_min": 0.9473684210526316,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.0,
+    "decoy_link_ci95": [
+      -2.7755575615628914e-17,
+      0.43449149475208104
+    ],
+    "l1_sign_ok_rate": 1.0,
+    "l1_within25_rate": 1.0,
+    "l1_within25_ci95": [
+      0.5655085052479191,
+      1.0000000000000002
+    ],
+    "l1_rel_err_median": 0.08039638015403336,
+    "l1_rel_err_p90": 0.09810102900332891,
+    "decoy_est_effect_absmean": 0.07220365830876878
+  },
+  {
+    "cond": "hidden_C",
+    "T": 500,
+    "n": 5,
+    "f1_mean": 0.9569688101655757,
+    "f1_sd": 0.03030896799231976,
+    "f1_min": 0.9056603773584906,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 0.8,
+    "decoy_link_ci95": [
+      0.3755282641185388,
+      0.9637768390302125
+    ]
+  },
+  {
+    "cond": "hidden_C",
+    "T": 1000,
+    "n": 5,
+    "f1_mean": 0.9756734693877551,
+    "f1_sd": 0.008761735748570561,
+    "f1_min": 0.9600000000000001,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 1.0,
+    "decoy_link_ci95": [
+      0.5655085052479191,
+      1.0000000000000002
+    ]
+  },
+  {
+    "cond": "hidden_C",
+    "T": 2000,
+    "n": 5,
+    "f1_mean": 0.9566874134269092,
+    "f1_sd": 0.02464981162828493,
+    "f1_min": 0.923076923076923,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 1.0,
+    "decoy_link_ci95": [
+      0.5655085052479191,
+      1.0000000000000002
+    ]
+  },
+  {
+    "cond": "hidden_C",
+    "T": 5000,
+    "n": 5,
+    "f1_mean": 0.945521031053931,
+    "f1_sd": 0.027372807975185588,
+    "f1_min": 0.9056603773584906,
+    "frac_f1_ge_0.7": 1.0,
+    "decoy_link_rate": 1.0,
+    "decoy_link_ci95": [
+      0.5655085052479191,
+      1.0000000000000002
+    ]
+  }
+]
