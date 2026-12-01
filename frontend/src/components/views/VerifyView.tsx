@@ -44,7 +44,7 @@ export function VerifyView() {
           {!c ? (
             <Panel>
               <p className="max-w-[66ch] text-sm text-muted-foreground">
-                Runs the CausalTwin recommendation, three baselines that spend the same normalized effort (the most correlated variable, the top SHAP feature, a random variable) and the oracle upper bound, then simulates all of them for {schema?.horizon} steps, once with the noise that produced the failure and {reps} more times with fresh noise. About {Math.round(10)} seconds.
+                Runs the CausalTwin recommendation, three baselines that spend the same normalized effort (the most correlated variable, the top SHAP feature, a random variable) and the oracle (the same search driven by the true simulator), then simulates all of them for {schema?.horizon} steps, once with the noise that produced the failure and {reps} more times with fresh noise. About ten seconds.
               </p>
               {scenario?.curated ? <p className="mt-3 text-xs text-muted-foreground">{scenario.note}</p> : null}
             </Panel>

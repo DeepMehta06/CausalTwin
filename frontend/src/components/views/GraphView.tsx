@@ -150,7 +150,7 @@ export function GraphView() {
         {graph ? (
           <div className="grid gap-5 xl:grid-cols-[1fr_340px]">
             <div className="space-y-4">
-              <div ref={stage} className="h-[620px] overflow-hidden rounded-lg border border-border bg-surface" aria-label="Interactive causal graph">
+              <div ref={stage} className="h-[560px] overflow-hidden rounded-lg border border-border bg-surface" aria-label="Interactive causal graph">
                 <ReactFlow
                   nodes={nodes}
                   edges={edges}

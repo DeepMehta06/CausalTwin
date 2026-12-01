@@ -39,7 +39,7 @@ export function layoutGraph(names: string[], edges: LayoutEdge[], failure: strin
   const columns = new Map<number, string[]>();
   names.forEach((n) => columns.set(layer.get(n) ?? 0, [...(columns.get(layer.get(n) ?? 0) ?? []), n]));
   const pos = new Map<string, { x: number; y: number }>();
-  const GAP_X = 270;
+  const GAP_X = 240;
   const GAP_Y = 78;
   [...columns.keys()]
     .sort((a, b) => a - b)

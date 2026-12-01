@@ -27,15 +27,18 @@ def get_ws(request: Request) -> Workspace:
     return request.app.state.ws
 
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    app.state.ws = Workspace()
-    ws: Workspace = app.state.ws
+def import_seed(ws: Workspace) -> None:
     if ws.store.latest_experiment("evaluation") is None and SEED_FILE.exists():
         seed = json.loads(SEED_FILE.read_text())
         seed.setdefault("meta", {})["seeded_from_file"] = True
         ws.store.save_experiment("evaluation", "seeded evaluation (produced by run_evaluation, shipped with the repository)", seed.get("meta", {}).get("params", {}), seed)
         log.info("imported seeded evaluation from %s", SEED_FILE)
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    app.state.ws = Workspace()
+    import_seed(app.state.ws)
     yield
 
 
@@ -162,7 +165,9 @@ def bootstrap(request: Request):
 
 @app.post("/api/reset", tags=["system"], summary="Reset the demonstration environment (deletes stored experiments and artifacts)")
 def reset(request: Request):
-    get_ws(request).reset()
+    ws = get_ws(request)
+    ws.reset()
+    import_seed(ws)
     return {"status": "reset"}
 
 

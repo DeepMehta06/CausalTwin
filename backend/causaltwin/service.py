@@ -212,7 +212,7 @@ class Workspace:
             v["methods"][m]["rationale"] = ch.rationale
             v["methods"][m]["variable"] = ch.variable
         v["methods"]["causaltwin"]["rationale"] = rec.explanation
-        v["methods"]["oracle"]["rationale"] = "Same optimizer driven by the true simulator; evaluation-only upper bound."
+        v["methods"]["oracle"]["rationale"] = "Same optimizer driven by the true simulator; an evaluation-only reference, not an upper bound on matched-run success."
         v["recommendation"] = rec.to_dict()
         v["oracle_recommendation"] = orec.to_dict()
         v["budget"] = budget

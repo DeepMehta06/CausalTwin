@@ -85,3 +85,5 @@ def test_full_workflow(client):
 
     assert client.post("/api/reset").json()["status"] == "reset"
     assert client.get("/api/status").json()["twin_ready"] is False
+    seeded = client.get("/api/evaluation/latest")
+    assert seeded.status_code == 200 and seeded.json()["result"]["meta"]["seeded_from_file"] is True
