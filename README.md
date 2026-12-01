@@ -1,2 +1,99 @@
 # CausalTwin
-CausalTwin-Verified is a causal digital twin that identifies root causes of system failures, discovers minimal corrective interventions, and validates fixes through simulation. Using causal discovery, structural causal models, and counterfactual reasoning, goes beyond predicting failures to determine what to change and verify whether the fix works.
+
+CausalTwin-Verified is a causal digital twin that identifies root causes of system failures, finds minimal corrective interventions, and validates the fix by running it in a simulator. It goes beyond predicting failures: it determines what to change, and checks whether the change works.
+
+Built for SNH'26 (SpectoV National Hackathon), AI track, statement SNH-AI-01.
+
+## Status
+
+Only the feasibility spike exists. The full pipeline is not built yet.
+
+| Component | State |
+|---|---|
+| Simulator with known DAG (15 variables, lagged linear-Gaussian, confounded decoy, mediator) | spike version done |
+| Causal discovery (PCMCI+, ParCorr via Tigramite) | spike version done |
+| SCM fit and `do()` effect estimate | spike version done |
+| Robustness sweep (seeds x history length x hidden confounder) | done |
+| Hidden-confounder check (residual cross-correlation) | prototype done |
+| Minimal-intervention optimizer, verify loop, baselines | not started |
+| Failure-risk model, confidence layer, API, dashboard | not started |
+
+## Idea
+
+1. A hidden-truth simulator generates logs. Discovery and recommendation never read the true graph.
+2. PCMCI+ recovers the lagged causal graph from the logs.
+3. A structural causal model fitted on that graph predicts the effect of `do(X = x')`.
+4. A search finds the smallest change to an actuatable variable that brings failure risk under a target.
+5. The change is replayed in the simulator and compared against baselines such as "fix the most correlated sensor".
+
+## Setup
+
+```powershell
+conda create -n causaltwin python=3.11 numpy scipy scikit-learn pandas networkx numba
+conda activate causaltwin
+pip install tigramite
+```
+
+Versions used for the results below: numpy 2.4.6, scipy 1.17.1, scikit-learn 1.9.1, pandas 3.1.0, networkx 3.6.1, numba 0.68.1, tigramite 5.2.10.1.
+
+## Running the spike
+
+Run from `spike/`.
+
+```powershell
+python spike.py
+python sweep.py --seeds 20 --workers 3 --out sweep20
+python identifiability.py --seeds 20 --workers 3 --out ident20
+```
+
+- `spike.py`: single run. Simulates T=5000, runs PCMCI+, fits the SCM, compares `do()` effects with the simulator.
+- `sweep.py`: seeds x history lengths (500, 1000, 2000, 5000) x two conditions, `observed` (all variables visible) and `hidden_C` (confounder removed before discovery). Results are checkpointed to `<out>_raw.jsonl` as each run finishes, and a rerun resumes.
+- `identifiability.py`: flags possible hidden confounding from correlated residuals after the fit.
+
+Both sweeps cap BLAS and numba threads at 1 per worker. Without the caps, parallel workers oversubscribed the CPU and crashed the development laptop.
+
+## Spike results
+
+Everything is from one linear-Gaussian simulator written by the same author as the discovery code, with 20 seeds per cell. These are feasibility checks, not benchmark results.
+
+**All variables observed**
+
+| T | Edge F1, mean (SD) | Decoy linked to failure | `do(L1)` sign correct | `do(L1)` within 25% of truth |
+|---|---|---|---|---|
+| 500 | 0.977 (0.017) | 0/20 | 20/20 | 18/20 |
+| 1000 | 0.982 (0.020) | 0/20 | 20/20 | 19/20 |
+| 2000 | 0.979 (0.016) | 0/20 | 20/20 | 20/20 |
+| 5000 | 0.985 (0.023) | 0/20 | 20/20 | 20/20 |
+
+The 95% upper bound on the decoy false-link rate with 0/20 is 16%.
+
+**Confounder C hidden from discovery**
+
+| T | Edge F1, mean (SD) | Decoy wrongly linked to failure | Confounding flagged by residual check |
+|---|---|---|---|
+| 500 | 0.958 (0.025) | 18/20 | 3/20 |
+| 1000 | 0.960 (0.021) | 20/20 | 5/20 |
+| 2000 | 0.958 (0.020) | 20/20 | 14/20 |
+| 5000 | 0.951 (0.028) | 20/20 | 20/20 |
+
+The residual check raised no flags in any of the 80 fully observed runs.
+
+Findings:
+- With full observation, discovery and the `do()` estimate work on this system.
+- With a hidden confounder, PCMCI+ links the decoy to the failure in 78 of 80 runs, and more data does not help. Edge F1 stays above 0.94, so F1 alone hides this failure.
+- The residual check detects hidden confounding reliably only with long histories. Failing to flag is not evidence that no confounder exists.
+
+## Limitations
+
+- The simulator is linear-Gaussian and matches the model class of the fitter. Nonlinear mechanisms, regime shifts and weaker confounders are untested.
+- The hidden-confounder check uses a Bonferroni threshold chosen up front and was not tuned, but it was only evaluated on this one simulator.
+- The intervention optimizer, the part that actually recommends the smallest fix, is not yet built or evaluated.
+- No second dataset has been used. Ground truth comes from the author's own simulator.
+
+## Disclosure
+
+Third-party libraries: Tigramite (PCMCI+), scikit-learn, numpy, scipy, pandas, networkx, numba. All data is synthetic and generated by `spike/spike.py`. No code or data from other projects is used.
+
+## License
+
+See `LICENSE`.
