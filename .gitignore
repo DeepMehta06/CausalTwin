@@ -8,3 +8,5 @@ node_modules/
 *.tsbuildinfo
 .impeccable/
 .pytest_cache/
+docs/presentation/assets/raw_*.png
+docs/presentation/assets/s_*.png

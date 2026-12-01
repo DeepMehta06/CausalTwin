@@ -8,6 +8,18 @@ Built for SNH'26 (SpectoV National Hackathon), AI track, statement SNH-AI-01.
 
 Everything runs offline on a CPU. No API keys. All results shown in the app and reported here come from real computation; the evaluation behind them is reproducible from this repository.
 
+## Pitch deck
+
+Five-slide SNH'26 pitch deck (editable PowerPoint, native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Final.pptx](docs/presentation/CausalTwin-Verified-Final.pptx). Every number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app.
+
+| | |
+|---|---|
+| ![Slide 1: product cover](docs/presentation/render/s1.png) | ![Slide 2: problem, solution, innovation](docs/presentation/render/s2.png) |
+| ![Slide 3: system architecture and methodology](docs/presentation/render/s3.png) | ![Slide 4: working product](docs/presentation/render/s4.png) |
+| ![Slide 5: results, limitations, reproducibility](docs/presentation/render/s5.png) | |
+
+Rebuild: `python docs/presentation/build_final.py` (needs `python-pptx`; assets in `docs/presentation/assets/`).
+
 ## Screenshots
 
 Captured from the running application (1440 by 900) using the shipped demonstration scenario.
