@@ -32,7 +32,8 @@ def fig_cipcad():
             vals = [d[ds]["main"][gt][m].get(key, float("nan")) for m in methods]
             vals = [0 if v != v else v for v in vals]
             ax.bar(range(len(methods)), vals, color=cols)
-            runs = [x[gt]["CausalTwin (PCMCI+)"][key] for x in d[ds]["reruns"]]
+            rr = d[ds]["reruns"] if ds != "UF" else json.load(open(R / "cipcad_uf_segment_reruns.json"))["reruns"]
+            runs = [x[gt]["CausalTwin (PCMCI+)"][key] for x in rr]
             ax.errorbar([0], [np.mean(runs)], yerr=[[np.mean(runs) - np.min(runs)], [np.max(runs) - np.mean(runs)]], fmt="none", ecolor="k", capsize=3, lw=1)
             for i, v in enumerate(vals):
                 ax.text(i, v + 0.01, f"{v:.2f}", ha="center", fontsize=7.5)
@@ -43,34 +44,34 @@ def fig_cipcad():
                 ax.set_ylabel(lab)
             if r == 0:
                 ax.set_title(title, fontsize=9)
-    fig.suptitle("CIPCaD-Bench: discovery vs baselines (bar = full data; whisker = min-max of 10 reruns on 70% block subsamples)", fontsize=10)
+    fig.suptitle("CIPCaD-Bench: discovery vs baselines (bar = full data; whisker = min-max of 10 reruns on 70% subsamples (UF: of segments))", fontsize=10)
     fig.tight_layout()
     fig.savefig(F / "fig1_cipcad_discovery.png")
 
 
 def fig_causaltime():
-    d = json.load(open(R / "causaltime_results.json"))["datasets"]
-    names = list(d)
-    methods = ["PCMCI+", "Granger", "Lagged correlation"]
-    cols = [GREEN, BLUE, GREY]
-    fig, axs = plt.subplots(1, 2, figsize=(11, 3.8), sharey=True)
+    d = json.load(open(R / "causaltime_results.json"))
+    names = list(d["datasets"])
+    methods = ["Granger", "Lagged correlation"]
+    cols = [BLUE, GREY]
+    fig, axs = plt.subplots(1, 2, figsize=(11, 3.9), sharey=True)
     for ax, orient in zip(axs, ["H[i,j]=i->j", "transposed"]):
-        w = 0.25
+        w = 0.3
         for k, m in enumerate(methods):
-            vals = [d[n]["full"][orient][m]["AUROC"] for n in names]
-            ax.bar(np.arange(len(names)) + (k - 1) * w, vals, w, color=cols[k], label=m)
-            folds = [[f[orient][m]["AUROC"] for f in d[n]["folds"]] for n in names]
-            ax.errorbar(np.arange(len(names)) + (k - 1) * w, [np.mean(x) for x in folds], yerr=[[np.mean(x) - np.min(x) for x in folds], [np.max(x) - np.mean(x) for x in folds]], fmt="none", ecolor="k", capsize=2, lw=0.8)
+            vals = [d["datasets"][n]["configs"]["frozen"]["full"][orient][m]["AUROC"] for n in names]
+            ax.bar(np.arange(len(names)) + (k - 0.5) * w, vals, w, color=cols[k], label=m)
             for i, v in enumerate(vals):
-                ax.text(i + (k - 1) * w, v + 0.01, f"{v:.2f}", ha="center", fontsize=7.5)
+                ax.text(i + (k - 0.5) * w, v + 0.01, f"{v:.2f}", ha="center", fontsize=8)
+        for i in range(len(names)):
+            ax.text(i, 0.32, "PCMCI+: no result\n(timeout, 50 min)", ha="center", fontsize=7, color=RED)
         ax.axhline(0.5, color=RED, lw=1, ls="--")
         ax.set_xticks(range(len(names)))
         ax.set_xticklabels(names)
-        ax.set_ylim(0.3, 1.0)
+        ax.set_ylim(0.3, 1.05)
         ax.set_title(f"graph read as {orient}", fontsize=9)
-    axs[0].set_ylabel("AUROC (edge score vs ground truth)")
-    axs[0].legend(fontsize=8, loc="upper left")
-    fig.suptitle("CausalTime (semi-synthetic from real data): AUROC; dashed = chance; whisker = min-max over 5 folds of 96 samples", fontsize=10)
+    axs[0].set_ylabel("AUROC, 480 samples (edge score vs ground truth)")
+    axs[0].legend(fontsize=8, loc="lower left", bbox_to_anchor=(0.0, 0.1))
+    fig.suptitle("CausalTime (semi-synthetic): frozen PCMCI+ did not finish on any dataset; baselines shown; dashed = chance", fontsize=10)
     fig.tight_layout()
     fig.savefig(F / "fig2_causaltime_auroc.png")
 
@@ -132,8 +133,7 @@ def fig_dotime():
     axs[1].set_xticks(range(len(rows)))
     axs[1].set_xticklabels(["CausalTwin\nfrozen CF", "CausalTwin\nlag-0 CF", "CausalTwin\nlag-0 interv.", "NaiveOLS", "Mean"], fontsize=7.5)
     axs[1].set_ylim(0, 1.1)
-    axs[1].set_title("Effect-direction accuracy, 313 scored episodes
-(hatched = only where a nonzero effect was predicted)", fontsize=8.5)
+    axs[1].set_title("Effect-direction accuracy, 313 scored episodes (hatched = only where a nonzero effect was predicted)", fontsize=8.5)
     fig.suptitle("DoTime dot-Identifiability-v1.2.0: intervention validation (900 episodes)", fontsize=10)
     fig.tight_layout()
     fig.savefig(F / "fig4_dotime_intervention.png")

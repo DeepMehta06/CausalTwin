@@ -1,0 +1,4039 @@
+{
+ "frozen_primary": {
+  "tau_max": 3,
+  "alpha": 0.01
+ },
+ "budget_s_per_pcmci_job": 3000,
+ "configs": {
+  "frozen": {
+   "tau_max": 3,
+   "channels": "all"
+  },
+  "tau1": {
+   "tau_max": 1,
+   "channels": "all"
+  },
+  "targets_tau3": {
+   "tau_max": 3,
+   "channels": "targets"
+  }
+ },
+ "datasets": {
+  "medical": {
+   "meta": {
+    "samples": 480,
+    "steps": 40,
+    "channels": 40,
+    "targets_N": 20,
+    "gt_edges_offdiag": 133,
+    "nature": "generative model fitted to real data; ground-truth graph by construction (semi-synthetic)"
+   },
+   "configs": {
+    "frozen": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.7159903808103252,
+        "AUPRC": 0.5964192278504022,
+        "runtime_s": 0.22233749998849817,
+        "n_true_directed": 133,
+        "n_est_directed": 45,
+        "TP": 32,
+        "R": 2,
+        "FP": 11,
+        "FN": 101,
+        "dir_precision": 0.7111111111111111,
+        "dir_recall": 0.24060150375939848,
+        "dir_f1": 0.3595505617977528,
+        "skel_precision": 0.7297297297297297,
+        "skel_recall": 0.36,
+        "skel_f1": 0.4821428571428571,
+        "SHD": 60
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9039907460960092,
+        "AUPRC": 0.8884205251741714,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6903290615201972,
+        "AUPRC": 0.5740908233025452,
+        "runtime_s": 0.22233749998849817,
+        "n_true_directed": 133,
+        "n_est_directed": 45,
+        "TP": 33,
+        "R": 1,
+        "FP": 11,
+        "FN": 100,
+        "dir_precision": 0.7333333333333333,
+        "dir_recall": 0.24812030075187969,
+        "dir_f1": 0.3707865168539326,
+        "skel_precision": 0.7297297297297297,
+        "skel_recall": 0.36,
+        "skel_f1": 0.4821428571428571,
+        "SHD": 59
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9036863413594716,
+        "AUPRC": 0.8879420900573575,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.692490335149615,
+        "AUPRC": 0.5265258759802437,
+        "runtime_s": 0.1663424999860581,
+        "n_true_directed": 133,
+        "n_est_directed": 17,
+        "TP": 10,
+        "R": 1,
+        "FP": 6,
+        "FN": 123,
+        "dir_precision": 0.5882352941176471,
+        "dir_recall": 0.07518796992481203,
+        "dir_f1": 0.13333333333333333,
+        "skel_precision": 0.6923076923076923,
+        "skel_recall": 0.12,
+        "skel_f1": 0.20454545454545456,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8751940580195426,
+        "AUPRC": 0.8529238907863105,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6981827037228698,
+        "AUPRC": 0.5424347678621679,
+        "runtime_s": 0.1663424999860581,
+        "n_true_directed": 133,
+        "n_est_directed": 17,
+        "TP": 11,
+        "R": 0,
+        "FP": 6,
+        "FN": 122,
+        "dir_precision": 0.6470588235294118,
+        "dir_recall": 0.08270676691729323,
+        "dir_f1": 0.14666666666666667,
+        "skel_precision": 0.6923076923076923,
+        "skel_recall": 0.12,
+        "skel_f1": 0.20454545454545456,
+        "SHD": 70
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8750114151776203,
+        "AUPRC": 0.8530746190052964,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6878938236278955,
+        "AUPRC": 0.5049948573539663,
+        "runtime_s": 0.18945100001292303,
+        "n_true_directed": 133,
+        "n_est_directed": 26,
+        "TP": 15,
+        "R": 0,
+        "FP": 11,
+        "FN": 118,
+        "dir_precision": 0.5769230769230769,
+        "dir_recall": 0.11278195488721804,
+        "dir_f1": 0.18867924528301888,
+        "skel_precision": 0.5833333333333334,
+        "skel_recall": 0.18666666666666668,
+        "skel_f1": 0.2828282828282828,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8889835925847006,
+        "AUPRC": 0.8747760220079288,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.669964384645825,
+        "AUPRC": 0.4784880257220289,
+        "runtime_s": 0.18945100001292303,
+        "n_true_directed": 133,
+        "n_est_directed": 26,
+        "TP": 13,
+        "R": 2,
+        "FP": 11,
+        "FN": 120,
+        "dir_precision": 0.5,
+        "dir_recall": 0.09774436090225563,
+        "dir_f1": 0.16352201257861632,
+        "skel_precision": 0.5833333333333334,
+        "skel_recall": 0.18666666666666668,
+        "skel_f1": 0.2828282828282828,
+        "SHD": 73
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8885574259535478,
+        "AUPRC": 0.8744606303380997,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6920032875711546,
+        "AUPRC": 0.5677087933044922,
+        "runtime_s": 0.20896990000619553,
+        "n_true_directed": 133,
+        "n_est_directed": 12,
+        "TP": 11,
+        "R": 0,
+        "FP": 1,
+        "FN": 122,
+        "dir_precision": 0.9166666666666666,
+        "dir_recall": 0.08270676691729323,
+        "dir_f1": 0.15172413793103448,
+        "skel_precision": 0.9166666666666666,
+        "skel_recall": 0.14666666666666667,
+        "skel_f1": 0.25287356321839083,
+        "SHD": 65
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9054214483577365,
+        "AUPRC": 0.8949940419504578,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6839365620529054,
+        "AUPRC": 0.5338675683885595,
+        "runtime_s": 0.20896990000619553,
+        "n_true_directed": 133,
+        "n_est_directed": 12,
+        "TP": 10,
+        "R": 1,
+        "FP": 1,
+        "FN": 123,
+        "dir_precision": 0.8333333333333334,
+        "dir_recall": 0.07518796992481203,
+        "dir_f1": 0.13793103448275862,
+        "skel_precision": 0.9166666666666666,
+        "skel_recall": 0.14666666666666667,
+        "skel_f1": 0.25287356321839083,
+        "SHD": 66
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9053910078840827,
+        "AUPRC": 0.8947597008516859,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6881069069434719,
+        "AUPRC": 0.5214432690638664,
+        "runtime_s": 0.19421270000748336,
+        "n_true_directed": 133,
+        "n_est_directed": 11,
+        "TP": 6,
+        "R": 0,
+        "FP": 5,
+        "FN": 127,
+        "dir_precision": 0.5454545454545454,
+        "dir_recall": 0.045112781954887216,
+        "dir_f1": 0.08333333333333333,
+        "skel_precision": 0.375,
+        "skel_recall": 0.04,
+        "skel_f1": 0.07228915662650602,
+        "SHD": 77
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9269733037046056,
+        "AUPRC": 0.9129270438276155,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6942558826215335,
+        "AUPRC": 0.5178239533480128,
+        "runtime_s": 0.19421270000748336,
+        "n_true_directed": 133,
+        "n_est_directed": 11,
+        "TP": 6,
+        "R": 0,
+        "FP": 5,
+        "FN": 127,
+        "dir_precision": 0.5454545454545454,
+        "dir_recall": 0.045112781954887216,
+        "dir_f1": 0.08333333333333333,
+        "skel_precision": 0.375,
+        "skel_recall": 0.04,
+        "skel_f1": 0.07228915662650602,
+        "SHD": 77
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.926790660862683,
+        "AUPRC": 0.912273573055118,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.618093817539801,
+        "AUPRC": 0.4854154745284016,
+        "runtime_s": 0.1782320000056643,
+        "n_true_directed": 133,
+        "n_est_directed": 26,
+        "TP": 16,
+        "R": 1,
+        "FP": 9,
+        "FN": 117,
+        "dir_precision": 0.6153846153846154,
+        "dir_recall": 0.12030075187969924,
+        "dir_f1": 0.2012578616352201,
+        "skel_precision": 0.6521739130434783,
+        "skel_recall": 0.2,
+        "skel_f1": 0.30612244897959184,
+        "SHD": 69
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.895954461051414,
+        "AUPRC": 0.8749315708333832,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6190679126967216,
+        "AUPRC": 0.4791338615114132,
+        "runtime_s": 0.1782320000056643,
+        "n_true_directed": 133,
+        "n_est_directed": 26,
+        "TP": 15,
+        "R": 2,
+        "FP": 9,
+        "FN": 118,
+        "dir_precision": 0.5769230769230769,
+        "dir_recall": 0.11278195488721804,
+        "dir_f1": 0.18867924528301888,
+        "skel_precision": 0.6521739130434783,
+        "skel_recall": 0.2,
+        "skel_f1": 0.30612244897959184,
+        "SHD": 70
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8957413777358376,
+        "AUPRC": 0.8745680007615856,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    },
+    "tau1": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6740434081154303,
+        "AUPRC": 0.5864377040721314,
+        "runtime_s": 0.18719050000072457,
+        "n_true_directed": 133,
+        "n_est_directed": 39,
+        "TP": 27,
+        "R": 1,
+        "FP": 11,
+        "FN": 106,
+        "dir_precision": 0.6923076923076923,
+        "dir_recall": 0.20300751879699247,
+        "dir_f1": 0.313953488372093,
+        "skel_precision": 0.6944444444444444,
+        "skel_recall": 0.3333333333333333,
+        "skel_f1": 0.45045045045045046,
+        "SHD": 62
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9039603056223555,
+        "AUPRC": 0.8883745503774292,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6576968737633557,
+        "AUPRC": 0.5605009280298294,
+        "runtime_s": 0.18719050000072457,
+        "n_true_directed": 133,
+        "n_est_directed": 39,
+        "TP": 26,
+        "R": 2,
+        "FP": 11,
+        "FN": 107,
+        "dir_precision": 0.6666666666666666,
+        "dir_recall": 0.19548872180451127,
+        "dir_f1": 0.3023255813953488,
+        "skel_precision": 0.6944444444444444,
+        "skel_recall": 0.3333333333333333,
+        "skel_f1": 0.45045045045045046,
+        "SHD": 63
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9038385437277403,
+        "AUPRC": 0.8880875972011814,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5958722717725489,
+        "AUPRC": 0.4788708968394954,
+        "runtime_s": 0.18183790001785383,
+        "n_true_directed": 133,
+        "n_est_directed": 9,
+        "TP": 6,
+        "R": 0,
+        "FP": 3,
+        "FN": 127,
+        "dir_precision": 0.6666666666666666,
+        "dir_recall": 0.045112781954887216,
+        "dir_f1": 0.08450704225352113,
+        "skel_precision": 0.6666666666666666,
+        "skel_recall": 0.08,
+        "skel_f1": 0.14285714285714285,
+        "SHD": 72
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8749809747039664,
+        "AUPRC": 0.8528324796613103,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.60524793765791,
+        "AUPRC": 0.47340049012894064,
+        "runtime_s": 0.18183790001785383,
+        "n_true_directed": 133,
+        "n_est_directed": 9,
+        "TP": 5,
+        "R": 1,
+        "FP": 3,
+        "FN": 128,
+        "dir_precision": 0.5555555555555556,
+        "dir_recall": 0.03759398496240601,
+        "dir_f1": 0.0704225352112676,
+        "skel_precision": 0.6666666666666666,
+        "skel_recall": 0.08,
+        "skel_f1": 0.14285714285714285,
+        "SHD": 73
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8747678913883901,
+        "AUPRC": 0.8529437464904043,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6113055919150102,
+        "AUPRC": 0.4970145590872378,
+        "runtime_s": 0.11045000000740401,
+        "n_true_directed": 133,
+        "n_est_directed": 20,
+        "TP": 15,
+        "R": 0,
+        "FP": 5,
+        "FN": 118,
+        "dir_precision": 0.75,
+        "dir_recall": 0.11278195488721804,
+        "dir_f1": 0.19607843137254902,
+        "skel_precision": 0.7058823529411765,
+        "skel_recall": 0.16,
+        "skel_f1": 0.2608695652173913,
+        "SHD": 68
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8888922711637394,
+        "AUPRC": 0.8746967117827581,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.604182521080028,
+        "AUPRC": 0.48627176485381507,
+        "runtime_s": 0.11045000000740401,
+        "n_true_directed": 133,
+        "n_est_directed": 20,
+        "TP": 14,
+        "R": 1,
+        "FP": 5,
+        "FN": 119,
+        "dir_precision": 0.7,
+        "dir_recall": 0.10526315789473684,
+        "dir_f1": 0.1830065359477124,
+        "skel_precision": 0.7058823529411765,
+        "skel_recall": 0.16,
+        "skel_f1": 0.2608695652173913,
+        "SHD": 69
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8886487473745093,
+        "AUPRC": 0.8745586797829636,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6423548750418556,
+        "AUPRC": 0.5543099159751259,
+        "runtime_s": 0.10444600001210347,
+        "n_true_directed": 133,
+        "n_est_directed": 11,
+        "TP": 9,
+        "R": 1,
+        "FP": 1,
+        "FN": 124,
+        "dir_precision": 0.8181818181818182,
+        "dir_recall": 0.06766917293233082,
+        "dir_f1": 0.125,
+        "skel_precision": 0.9090909090909091,
+        "skel_recall": 0.13333333333333333,
+        "skel_f1": 0.2325581395348837,
+        "SHD": 67
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9053301269367752,
+        "AUPRC": 0.8948654032997791,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6508782076649112,
+        "AUPRC": 0.5669293741340988,
+        "runtime_s": 0.10444600001210347,
+        "n_true_directed": 133,
+        "n_est_directed": 11,
+        "TP": 10,
+        "R": 0,
+        "FP": 1,
+        "FN": 123,
+        "dir_precision": 0.9090909090909091,
+        "dir_recall": 0.07518796992481203,
+        "dir_f1": 0.13888888888888887,
+        "skel_precision": 0.9090909090909091,
+        "skel_recall": 0.13333333333333333,
+        "skel_f1": 0.2325581395348837,
+        "SHD": 66
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.905482329305044,
+        "AUPRC": 0.8948966831217627,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.644424827250312,
+        "AUPRC": 0.5281699103588815,
+        "runtime_s": 0.13171789998887107,
+        "n_true_directed": 133,
+        "n_est_directed": 14,
+        "TP": 10,
+        "R": 0,
+        "FP": 4,
+        "FN": 123,
+        "dir_precision": 0.7142857142857143,
+        "dir_recall": 0.07518796992481203,
+        "dir_f1": 0.13605442176870747,
+        "skel_precision": 0.6666666666666666,
+        "skel_recall": 0.10666666666666667,
+        "skel_f1": 0.1839080459770115,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9268211013363368,
+        "AUPRC": 0.9125231121577984,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6376061611518675,
+        "AUPRC": 0.5100917636493146,
+        "runtime_s": 0.13171789998887107,
+        "n_true_directed": 133,
+        "n_est_directed": 14,
+        "TP": 10,
+        "R": 0,
+        "FP": 4,
+        "FN": 123,
+        "dir_precision": 0.7142857142857143,
+        "dir_recall": 0.07518796992481203,
+        "dir_f1": 0.13605442176870747,
+        "skel_precision": 0.6666666666666666,
+        "skel_recall": 0.10666666666666667,
+        "skel_f1": 0.1839080459770115,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9266384584944141,
+        "AUPRC": 0.9121848432983112,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6356275303643724,
+        "AUPRC": 0.5122900414445561,
+        "runtime_s": 0.11582239999552257,
+        "n_true_directed": 133,
+        "n_est_directed": 20,
+        "TP": 13,
+        "R": 0,
+        "FP": 7,
+        "FN": 120,
+        "dir_precision": 0.65,
+        "dir_recall": 0.09774436090225563,
+        "dir_f1": 0.16993464052287582,
+        "skel_precision": 0.6111111111111112,
+        "skel_recall": 0.14666666666666667,
+        "skel_f1": 0.23655913978494625,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8960153419987216,
+        "AUPRC": 0.8750224432650201,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6545919454506713,
+        "AUPRC": 0.5294172089728519,
+        "runtime_s": 0.11582239999552257,
+        "n_true_directed": 133,
+        "n_est_directed": 20,
+        "TP": 13,
+        "R": 0,
+        "FP": 7,
+        "FN": 120,
+        "dir_precision": 0.65,
+        "dir_recall": 0.09774436090225563,
+        "dir_f1": 0.16993464052287582,
+        "skel_precision": 0.6111111111111112,
+        "skel_recall": 0.14666666666666667,
+        "skel_f1": 0.23655913978494625,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8958631396304526,
+        "AUPRC": 0.874838576841396,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    },
+    "targets_tau3": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.7068582387141944,
+        "AUPRC": 0.5960801249850155,
+        "runtime_s": 0.045564600004581735,
+        "n_true_directed": 133,
+        "n_est_directed": 56,
+        "TP": 39,
+        "R": 3,
+        "FP": 14,
+        "FN": 94,
+        "dir_precision": 0.6964285714285714,
+        "dir_recall": 0.2932330827067669,
+        "dir_f1": 0.41269841269841273,
+        "skel_precision": 0.7659574468085106,
+        "skel_recall": 0.48,
+        "skel_f1": 0.5901639344262295,
+        "SHD": 53
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9039907460960092,
+        "AUPRC": 0.8884205251741714,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6937688350430733,
+        "AUPRC": 0.5847467258031012,
+        "runtime_s": 0.045564600004581735,
+        "n_true_directed": 133,
+        "n_est_directed": 56,
+        "TP": 39,
+        "R": 3,
+        "FP": 14,
+        "FN": 94,
+        "dir_precision": 0.6964285714285714,
+        "dir_recall": 0.2932330827067669,
+        "dir_f1": 0.41269841269841273,
+        "skel_precision": 0.7659574468085106,
+        "skel_recall": 0.48,
+        "skel_f1": 0.5901639344262295,
+        "SHD": 53
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9036863413594716,
+        "AUPRC": 0.8879420900573575,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6546528263979787,
+        "AUPRC": 0.5377575446426852,
+        "runtime_s": 0.02319920001900755,
+        "n_true_directed": 133,
+        "n_est_directed": 20,
+        "TP": 15,
+        "R": 1,
+        "FP": 4,
+        "FN": 118,
+        "dir_precision": 0.75,
+        "dir_recall": 0.11278195488721804,
+        "dir_f1": 0.19607843137254902,
+        "skel_precision": 0.8125,
+        "skel_recall": 0.17333333333333334,
+        "skel_f1": 0.2857142857142857,
+        "SHD": 66
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8751940580195426,
+        "AUPRC": 0.8529238907863105,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6705731941189005,
+        "AUPRC": 0.556651115781333,
+        "runtime_s": 0.02319920001900755,
+        "n_true_directed": 133,
+        "n_est_directed": 20,
+        "TP": 15,
+        "R": 1,
+        "FP": 4,
+        "FN": 118,
+        "dir_precision": 0.75,
+        "dir_recall": 0.11278195488721804,
+        "dir_f1": 0.19607843137254902,
+        "skel_precision": 0.8125,
+        "skel_recall": 0.17333333333333334,
+        "skel_f1": 0.2857142857142857,
+        "SHD": 66
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8750114151776203,
+        "AUPRC": 0.8530746190052964,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6550485525554779,
+        "AUPRC": 0.4950328180525721,
+        "runtime_s": 0.028386299993144348,
+        "n_true_directed": 133,
+        "n_est_directed": 30,
+        "TP": 18,
+        "R": 1,
+        "FP": 11,
+        "FN": 115,
+        "dir_precision": 0.6,
+        "dir_recall": 0.13533834586466165,
+        "dir_f1": 0.22085889570552147,
+        "skel_precision": 0.6153846153846154,
+        "skel_recall": 0.21333333333333335,
+        "skel_f1": 0.3168316831683169,
+        "SHD": 70
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8889835925847006,
+        "AUPRC": 0.8747760220079288,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6398587562022465,
+        "AUPRC": 0.46635590743398714,
+        "runtime_s": 0.028386299993144348,
+        "n_true_directed": 133,
+        "n_est_directed": 30,
+        "TP": 17,
+        "R": 2,
+        "FP": 11,
+        "FN": 116,
+        "dir_precision": 0.5666666666666667,
+        "dir_recall": 0.12781954887218044,
+        "dir_f1": 0.20858895705521469,
+        "skel_precision": 0.6153846153846154,
+        "skel_recall": 0.21333333333333335,
+        "skel_f1": 0.3168316831683169,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8885574259535478,
+        "AUPRC": 0.8744606303380997,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6917597637819244,
+        "AUPRC": 0.5465949435065567,
+        "runtime_s": 0.024526900000637397,
+        "n_true_directed": 133,
+        "n_est_directed": 15,
+        "TP": 13,
+        "R": 0,
+        "FP": 2,
+        "FN": 120,
+        "dir_precision": 0.8666666666666667,
+        "dir_recall": 0.09774436090225563,
+        "dir_f1": 0.17567567567567566,
+        "skel_precision": 0.8571428571428571,
+        "skel_recall": 0.16,
+        "skel_f1": 0.2696629213483146,
+        "SHD": 65
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9054214483577365,
+        "AUPRC": 0.8949940419504578,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.682262336001948,
+        "AUPRC": 0.520414603322105,
+        "runtime_s": 0.024526900000637397,
+        "n_true_directed": 133,
+        "n_est_directed": 15,
+        "TP": 12,
+        "R": 1,
+        "FP": 2,
+        "FN": 121,
+        "dir_precision": 0.8,
+        "dir_recall": 0.09022556390977443,
+        "dir_f1": 0.16216216216216217,
+        "skel_precision": 0.8571428571428571,
+        "skel_recall": 0.16,
+        "skel_f1": 0.2696629213483146,
+        "SHD": 66
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9053910078840827,
+        "AUPRC": 0.8947597008516859,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6801923837934918,
+        "AUPRC": 0.5015511916580407,
+        "runtime_s": 0.028444499999750406,
+        "n_true_directed": 133,
+        "n_est_directed": 16,
+        "TP": 8,
+        "R": 0,
+        "FP": 8,
+        "FN": 125,
+        "dir_precision": 0.5,
+        "dir_recall": 0.06015037593984962,
+        "dir_f1": 0.10738255033557047,
+        "skel_precision": 0.38461538461538464,
+        "skel_recall": 0.06666666666666667,
+        "skel_f1": 0.11363636363636365,
+        "SHD": 78
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9269733037046056,
+        "AUPRC": 0.9129270438276155,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6940732397796109,
+        "AUPRC": 0.503816541750886,
+        "runtime_s": 0.028444499999750406,
+        "n_true_directed": 133,
+        "n_est_directed": 16,
+        "TP": 8,
+        "R": 0,
+        "FP": 8,
+        "FN": 125,
+        "dir_precision": 0.5,
+        "dir_recall": 0.06015037593984962,
+        "dir_f1": 0.10738255033557047,
+        "skel_precision": 0.38461538461538464,
+        "skel_recall": 0.06666666666666667,
+        "skel_f1": 0.11363636363636365,
+        "SHD": 78
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.926790660862683,
+        "AUPRC": 0.912273573055118,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6443335058293507,
+        "AUPRC": 0.4982306701362005,
+        "runtime_s": 0.029272699990542606,
+        "n_true_directed": 133,
+        "n_est_directed": 34,
+        "TP": 20,
+        "R": 1,
+        "FP": 13,
+        "FN": 113,
+        "dir_precision": 0.5882352941176471,
+        "dir_recall": 0.15037593984962405,
+        "dir_f1": 0.23952095808383234,
+        "skel_precision": 0.6071428571428571,
+        "skel_recall": 0.22666666666666666,
+        "skel_f1": 0.3300970873786408,
+        "SHD": 70
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.895954461051414,
+        "AUPRC": 0.8749315708333832,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6373321968889837,
+        "AUPRC": 0.491723103175588,
+        "runtime_s": 0.029272699990542606,
+        "n_true_directed": 133,
+        "n_est_directed": 34,
+        "TP": 19,
+        "R": 2,
+        "FP": 13,
+        "FN": 114,
+        "dir_precision": 0.5588235294117647,
+        "dir_recall": 0.14285714285714285,
+        "dir_f1": 0.2275449101796407,
+        "skel_precision": 0.6071428571428571,
+        "skel_recall": 0.22666666666666666,
+        "skel_f1": 0.3300970873786408,
+        "SHD": 71
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.8957413777358376,
+        "AUPRC": 0.8745680007615856,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.35
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    }
+   }
+  },
+  "traffic": {
+   "meta": {
+    "samples": 480,
+    "steps": 40,
+    "channels": 40,
+    "targets_N": 20,
+    "gt_edges_offdiag": 62,
+    "nature": "generative model fitted to real data; ground-truth graph by construction (semi-synthetic)"
+   },
+   "configs": {
+    "frozen": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6050923108135524,
+        "AUPRC": 0.24660337062541626,
+        "runtime_s": 0.2232036000059452,
+        "n_true_directed": 62,
+        "n_est_directed": 59,
+        "TP": 17,
+        "R": 0,
+        "FP": 42,
+        "FN": 45,
+        "dir_precision": 0.288135593220339,
+        "dir_recall": 0.27419354838709675,
+        "dir_f1": 0.28099173553719003,
+        "skel_precision": 0.24444444444444444,
+        "skel_recall": 0.3548387096774194,
+        "skel_f1": 0.2894736842105263,
+        "SHD": 54
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5242442686143234,
+        "AUPRC": 0.1775424756529485,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6050923108135524,
+        "AUPRC": 0.24660337062541626,
+        "runtime_s": 0.2232036000059452,
+        "n_true_directed": 62,
+        "n_est_directed": 59,
+        "TP": 17,
+        "R": 0,
+        "FP": 42,
+        "FN": 45,
+        "dir_precision": 0.288135593220339,
+        "dir_recall": 0.27419354838709675,
+        "dir_f1": 0.28099173553719003,
+        "skel_precision": 0.24444444444444444,
+        "skel_recall": 0.3548387096774194,
+        "skel_f1": 0.2894736842105263,
+        "SHD": 54
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5242442686143234,
+        "AUPRC": 0.1775424756529485,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.46023534185433157,
+        "AUPRC": 0.18303428000432903,
+        "runtime_s": 0.19161529999109916,
+        "n_true_directed": 62,
+        "n_est_directed": 25,
+        "TP": 4,
+        "R": 0,
+        "FP": 21,
+        "FN": 58,
+        "dir_precision": 0.16,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.09195402298850575,
+        "skel_precision": 0.13636363636363635,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.11320754716981131,
+        "SHD": 47
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5319030229255427,
+        "AUPRC": 0.19583493313379918,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.46023534185433157,
+        "AUPRC": 0.18303428000432903,
+        "runtime_s": 0.19161529999109916,
+        "n_true_directed": 62,
+        "n_est_directed": 25,
+        "TP": 4,
+        "R": 0,
+        "FP": 21,
+        "FN": 58,
+        "dir_precision": 0.16,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.09195402298850575,
+        "skel_precision": 0.13636363636363635,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.11320754716981131,
+        "SHD": 47
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5319030229255427,
+        "AUPRC": 0.19583493313379918,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5194258470277947,
+        "AUPRC": 0.1715175690398487,
+        "runtime_s": 0.18319360000896268,
+        "n_true_directed": 62,
+        "n_est_directed": 20,
+        "TP": 2,
+        "R": 0,
+        "FP": 18,
+        "FN": 60,
+        "dir_precision": 0.1,
+        "dir_recall": 0.03225806451612903,
+        "dir_f1": 0.04878048780487805,
+        "skel_precision": 0.10526315789473684,
+        "skel_recall": 0.06451612903225806,
+        "skel_f1": 0.07999999999999999,
+        "SHD": 46
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5001521606816799,
+        "AUPRC": 0.1929096784232247,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5194258470277947,
+        "AUPRC": 0.1715175690398487,
+        "runtime_s": 0.18319360000896268,
+        "n_true_directed": 62,
+        "n_est_directed": 20,
+        "TP": 2,
+        "R": 0,
+        "FP": 18,
+        "FN": 60,
+        "dir_precision": 0.1,
+        "dir_recall": 0.03225806451612903,
+        "dir_f1": 0.04878048780487805,
+        "skel_precision": 0.10526315789473684,
+        "skel_recall": 0.06451612903225806,
+        "skel_f1": 0.07999999999999999,
+        "SHD": 46
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5001521606816799,
+        "AUPRC": 0.1929096784232247,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4827044025157233,
+        "AUPRC": 0.15937180948152474,
+        "runtime_s": 0.18772500002523884,
+        "n_true_directed": 62,
+        "n_est_directed": 32,
+        "TP": 3,
+        "R": 0,
+        "FP": 29,
+        "FN": 59,
+        "dir_precision": 0.09375,
+        "dir_recall": 0.04838709677419355,
+        "dir_f1": 0.06382978723404253,
+        "skel_precision": 0.1111111111111111,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.10344827586206896,
+        "SHD": 52
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5447859606411036,
+        "AUPRC": 0.18240960512047932,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4827044025157233,
+        "AUPRC": 0.15937180948152474,
+        "runtime_s": 0.18772500002523884,
+        "n_true_directed": 62,
+        "n_est_directed": 32,
+        "TP": 3,
+        "R": 0,
+        "FP": 29,
+        "FN": 59,
+        "dir_precision": 0.09375,
+        "dir_recall": 0.04838709677419355,
+        "dir_f1": 0.06382978723404253,
+        "skel_precision": 0.1111111111111111,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.10344827586206896,
+        "SHD": 52
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5447859606411036,
+        "AUPRC": 0.18240960512047932,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4882836275106513,
+        "AUPRC": 0.17003174759405887,
+        "runtime_s": 0.1754320999898482,
+        "n_true_directed": 62,
+        "n_est_directed": 34,
+        "TP": 6,
+        "R": 0,
+        "FP": 28,
+        "FN": 56,
+        "dir_precision": 0.17647058823529413,
+        "dir_recall": 0.0967741935483871,
+        "dir_f1": 0.125,
+        "skel_precision": 0.1111111111111111,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.10344827586206896,
+        "SHD": 52
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5368736051937513,
+        "AUPRC": 0.20243129764284,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4882836275106513,
+        "AUPRC": 0.17003174759405887,
+        "runtime_s": 0.1754320999898482,
+        "n_true_directed": 62,
+        "n_est_directed": 34,
+        "TP": 6,
+        "R": 0,
+        "FP": 28,
+        "FN": 56,
+        "dir_precision": 0.17647058823529413,
+        "dir_recall": 0.0967741935483871,
+        "dir_f1": 0.125,
+        "skel_precision": 0.1111111111111111,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.10344827586206896,
+        "SHD": 52
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5368736051937513,
+        "AUPRC": 0.20243129764284,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5693345506187867,
+        "AUPRC": 0.2013907481377178,
+        "runtime_s": 0.17807550000725314,
+        "n_true_directed": 62,
+        "n_est_directed": 26,
+        "TP": 4,
+        "R": 0,
+        "FP": 22,
+        "FN": 58,
+        "dir_precision": 0.15384615384615385,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.09090909090909091,
+        "skel_precision": 0.16666666666666666,
+        "skel_recall": 0.12903225806451613,
+        "skel_f1": 0.14545454545454548,
+        "SHD": 47
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.52774396429296,
+        "AUPRC": 0.20021509763680323,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5693345506187867,
+        "AUPRC": 0.2013907481377178,
+        "runtime_s": 0.17807550000725314,
+        "n_true_directed": 62,
+        "n_est_directed": 26,
+        "TP": 4,
+        "R": 0,
+        "FP": 22,
+        "FN": 58,
+        "dir_precision": 0.15384615384615385,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.09090909090909091,
+        "skel_precision": 0.16666666666666666,
+        "skel_recall": 0.12903225806451613,
+        "skel_f1": 0.14545454545454548,
+        "SHD": 47
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.52774396429296,
+        "AUPRC": 0.20021509763680323,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    },
+    "tau1": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5678636640292148,
+        "AUPRC": 0.2045197990216614,
+        "runtime_s": 0.12382710000383668,
+        "n_true_directed": 62,
+        "n_est_directed": 43,
+        "TP": 9,
+        "R": 0,
+        "FP": 34,
+        "FN": 53,
+        "dir_precision": 0.20930232558139536,
+        "dir_recall": 0.14516129032258066,
+        "dir_f1": 0.17142857142857143,
+        "skel_precision": 0.21951219512195122,
+        "skel_recall": 0.2903225806451613,
+        "skel_f1": 0.25,
+        "SHD": 54
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.52429498884155,
+        "AUPRC": 0.1776337431413027,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5678636640292148,
+        "AUPRC": 0.2045197990216614,
+        "runtime_s": 0.12382710000383668,
+        "n_true_directed": 62,
+        "n_est_directed": 43,
+        "TP": 9,
+        "R": 0,
+        "FP": 34,
+        "FN": 53,
+        "dir_precision": 0.20930232558139536,
+        "dir_recall": 0.14516129032258066,
+        "dir_f1": 0.17142857142857143,
+        "skel_precision": 0.21951219512195122,
+        "skel_recall": 0.2903225806451613,
+        "skel_f1": 0.25,
+        "SHD": 54
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.52429498884155,
+        "AUPRC": 0.1776337431413027,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4822479204706837,
+        "AUPRC": 0.18561685571512923,
+        "runtime_s": 0.10360790000413544,
+        "n_true_directed": 62,
+        "n_est_directed": 17,
+        "TP": 3,
+        "R": 0,
+        "FP": 14,
+        "FN": 59,
+        "dir_precision": 0.17647058823529413,
+        "dir_recall": 0.04838709677419355,
+        "dir_f1": 0.0759493670886076,
+        "skel_precision": 0.17647058823529413,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.125,
+        "SHD": 42
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5318015824710894,
+        "AUPRC": 0.1954106377426544,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4822479204706837,
+        "AUPRC": 0.18561685571512923,
+        "runtime_s": 0.10360790000413544,
+        "n_true_directed": 62,
+        "n_est_directed": 17,
+        "TP": 3,
+        "R": 0,
+        "FP": 14,
+        "FN": 59,
+        "dir_precision": 0.17647058823529413,
+        "dir_recall": 0.04838709677419355,
+        "dir_f1": 0.0759493670886076,
+        "skel_precision": 0.17647058823529413,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.125,
+        "SHD": 42
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5318015824710894,
+        "AUPRC": 0.1954106377426544,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5082166768107121,
+        "AUPRC": 0.1595350533080975,
+        "runtime_s": 0.11160040000686422,
+        "n_true_directed": 62,
+        "n_est_directed": 20,
+        "TP": 2,
+        "R": 0,
+        "FP": 18,
+        "FN": 60,
+        "dir_precision": 0.1,
+        "dir_recall": 0.03225806451612903,
+        "dir_f1": 0.04878048780487805,
+        "skel_precision": 0.10526315789473684,
+        "skel_recall": 0.06451612903225806,
+        "skel_f1": 0.07999999999999999,
+        "SHD": 46
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5010144045445323,
+        "AUPRC": 0.19310985096499012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5082166768107121,
+        "AUPRC": 0.1595350533080975,
+        "runtime_s": 0.11160040000686422,
+        "n_true_directed": 62,
+        "n_est_directed": 20,
+        "TP": 2,
+        "R": 0,
+        "FP": 18,
+        "FN": 60,
+        "dir_precision": 0.1,
+        "dir_recall": 0.03225806451612903,
+        "dir_f1": 0.04878048780487805,
+        "skel_precision": 0.10526315789473684,
+        "skel_recall": 0.06451612903225806,
+        "skel_f1": 0.07999999999999999,
+        "SHD": 46
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5010144045445323,
+        "AUPRC": 0.19310985096499012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.48813146682897135,
+        "AUPRC": 0.16123763884979947,
+        "runtime_s": 0.08153510000556707,
+        "n_true_directed": 62,
+        "n_est_directed": 30,
+        "TP": 4,
+        "R": 0,
+        "FP": 26,
+        "FN": 58,
+        "dir_precision": 0.13333333333333333,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.08695652173913043,
+        "skel_precision": 0.15384615384615385,
+        "skel_recall": 0.12903225806451613,
+        "skel_f1": 0.14035087719298245,
+        "SHD": 49
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5460032460945425,
+        "AUPRC": 0.18291703222010128,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.48813146682897135,
+        "AUPRC": 0.16123763884979947,
+        "runtime_s": 0.08153510000556707,
+        "n_true_directed": 62,
+        "n_est_directed": 30,
+        "TP": 4,
+        "R": 0,
+        "FP": 26,
+        "FN": 58,
+        "dir_precision": 0.13333333333333333,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.08695652173913043,
+        "skel_precision": 0.15384615384615385,
+        "skel_recall": 0.12903225806451613,
+        "skel_f1": 0.14035087719298245,
+        "SHD": 49
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5460032460945425,
+        "AUPRC": 0.18291703222010128,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.49416717386893894,
+        "AUPRC": 0.18003657696934056,
+        "runtime_s": 0.10349259999929927,
+        "n_true_directed": 62,
+        "n_est_directed": 35,
+        "TP": 7,
+        "R": 0,
+        "FP": 28,
+        "FN": 55,
+        "dir_precision": 0.2,
+        "dir_recall": 0.11290322580645161,
+        "dir_f1": 0.1443298969072165,
+        "skel_precision": 0.16666666666666666,
+        "skel_recall": 0.16129032258064516,
+        "skel_f1": 0.16393442622950818,
+        "SHD": 51
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5373300872387907,
+        "AUPRC": 0.2026195415576738,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.49416717386893894,
+        "AUPRC": 0.18003657696934056,
+        "runtime_s": 0.10349259999929927,
+        "n_true_directed": 62,
+        "n_est_directed": 35,
+        "TP": 7,
+        "R": 0,
+        "FP": 28,
+        "FN": 55,
+        "dir_precision": 0.2,
+        "dir_recall": 0.11290322580645161,
+        "dir_f1": 0.1443298969072165,
+        "skel_precision": 0.16666666666666666,
+        "skel_recall": 0.16129032258064516,
+        "skel_f1": 0.16393442622950818,
+        "SHD": 51
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5373300872387907,
+        "AUPRC": 0.2026195415576738,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5202373706634207,
+        "AUPRC": 0.16699496843088096,
+        "runtime_s": 0.10167860001092777,
+        "n_true_directed": 62,
+        "n_est_directed": 18,
+        "TP": 2,
+        "R": 0,
+        "FP": 16,
+        "FN": 60,
+        "dir_precision": 0.1111111111111111,
+        "dir_recall": 0.03225806451612903,
+        "dir_f1": 0.049999999999999996,
+        "skel_precision": 0.125,
+        "skel_recall": 0.06451612903225806,
+        "skel_f1": 0.0851063829787234,
+        "SHD": 43
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5282004463379997,
+        "AUPRC": 0.2003345454919934,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5202373706634207,
+        "AUPRC": 0.16699496843088096,
+        "runtime_s": 0.10167860001092777,
+        "n_true_directed": 62,
+        "n_est_directed": 18,
+        "TP": 2,
+        "R": 0,
+        "FP": 16,
+        "FN": 60,
+        "dir_precision": 0.1111111111111111,
+        "dir_recall": 0.03225806451612903,
+        "dir_f1": 0.049999999999999996,
+        "skel_precision": 0.125,
+        "skel_recall": 0.06451612903225806,
+        "skel_f1": 0.0851063829787234,
+        "SHD": 43
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5282004463379997,
+        "AUPRC": 0.2003345454919934,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    },
+    "targets_tau3": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5834854940150132,
+        "AUPRC": 0.22772641143629213,
+        "runtime_s": 0.05206969997379929,
+        "n_true_directed": 62,
+        "n_est_directed": 77,
+        "TP": 20,
+        "R": 0,
+        "FP": 57,
+        "FN": 42,
+        "dir_precision": 0.2597402597402597,
+        "dir_recall": 0.3225806451612903,
+        "dir_f1": 0.28776978417266186,
+        "skel_precision": 0.2413793103448276,
+        "skel_recall": 0.45161290322580644,
+        "skel_f1": 0.31460674157303375,
+        "SHD": 61
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5242442686143234,
+        "AUPRC": 0.1775424756529485,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5834854940150132,
+        "AUPRC": 0.22772641143629213,
+        "runtime_s": 0.05206969997379929,
+        "n_true_directed": 62,
+        "n_est_directed": 77,
+        "TP": 20,
+        "R": 0,
+        "FP": 57,
+        "FN": 42,
+        "dir_precision": 0.2597402597402597,
+        "dir_recall": 0.3225806451612903,
+        "dir_f1": 0.28776978417266186,
+        "skel_precision": 0.2413793103448276,
+        "skel_recall": 0.45161290322580644,
+        "skel_f1": 0.31460674157303375,
+        "SHD": 61
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5242442686143234,
+        "AUPRC": 0.1775424756529485,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.45105498072631367,
+        "AUPRC": 0.18416401636090662,
+        "runtime_s": 0.031446200009668246,
+        "n_true_directed": 62,
+        "n_est_directed": 37,
+        "TP": 6,
+        "R": 0,
+        "FP": 31,
+        "FN": 56,
+        "dir_precision": 0.16216216216216217,
+        "dir_recall": 0.0967741935483871,
+        "dir_f1": 0.12121212121212119,
+        "skel_precision": 0.14705882352941177,
+        "skel_recall": 0.16129032258064516,
+        "skel_f1": 0.15384615384615385,
+        "SHD": 55
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5319030229255427,
+        "AUPRC": 0.19583493313379918,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.45105498072631367,
+        "AUPRC": 0.18416401636090662,
+        "runtime_s": 0.031446200009668246,
+        "n_true_directed": 62,
+        "n_est_directed": 37,
+        "TP": 6,
+        "R": 0,
+        "FP": 31,
+        "FN": 56,
+        "dir_precision": 0.16216216216216217,
+        "dir_recall": 0.0967741935483871,
+        "dir_f1": 0.12121212121212119,
+        "skel_precision": 0.14705882352941177,
+        "skel_recall": 0.16129032258064516,
+        "skel_f1": 0.15384615384615385,
+        "SHD": 55
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5319030229255427,
+        "AUPRC": 0.19583493313379918,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5196794481639277,
+        "AUPRC": 0.17633499880523917,
+        "runtime_s": 0.05105910002021119,
+        "n_true_directed": 62,
+        "n_est_directed": 30,
+        "TP": 4,
+        "R": 0,
+        "FP": 26,
+        "FN": 58,
+        "dir_precision": 0.13333333333333333,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.08695652173913043,
+        "skel_precision": 0.11538461538461539,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.10526315789473684,
+        "SHD": 51
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5001521606816799,
+        "AUPRC": 0.1929096784232247,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5196794481639277,
+        "AUPRC": 0.17633499880523917,
+        "runtime_s": 0.05105910002021119,
+        "n_true_directed": 62,
+        "n_est_directed": 30,
+        "TP": 4,
+        "R": 0,
+        "FP": 26,
+        "FN": 58,
+        "dir_precision": 0.13333333333333333,
+        "dir_recall": 0.06451612903225806,
+        "dir_f1": 0.08695652173913043,
+        "skel_precision": 0.11538461538461539,
+        "skel_recall": 0.0967741935483871,
+        "skel_f1": 0.10526315789473684,
+        "SHD": 51
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5001521606816799,
+        "AUPRC": 0.1929096784232247,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.48265368228849664,
+        "AUPRC": 0.1573420443609742,
+        "runtime_s": 0.03228980000130832,
+        "n_true_directed": 62,
+        "n_est_directed": 49,
+        "TP": 7,
+        "R": 0,
+        "FP": 42,
+        "FN": 55,
+        "dir_precision": 0.14285714285714285,
+        "dir_recall": 0.11290322580645161,
+        "dir_f1": 0.12612612612612611,
+        "skel_precision": 0.16216216216216217,
+        "skel_recall": 0.1935483870967742,
+        "skel_f1": 0.1764705882352941,
+        "SHD": 56
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5447859606411036,
+        "AUPRC": 0.18240960512047932,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.48265368228849664,
+        "AUPRC": 0.1573420443609742,
+        "runtime_s": 0.03228980000130832,
+        "n_true_directed": 62,
+        "n_est_directed": 49,
+        "TP": 7,
+        "R": 0,
+        "FP": 42,
+        "FN": 55,
+        "dir_precision": 0.14285714285714285,
+        "dir_recall": 0.11290322580645161,
+        "dir_f1": 0.12612612612612611,
+        "skel_precision": 0.16216216216216217,
+        "skel_recall": 0.1935483870967742,
+        "skel_f1": 0.1764705882352941,
+        "SHD": 56
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5447859606411036,
+        "AUPRC": 0.18240960512047932,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4901095556908095,
+        "AUPRC": 0.1702061073789433,
+        "runtime_s": 0.04414129999349825,
+        "n_true_directed": 62,
+        "n_est_directed": 48,
+        "TP": 9,
+        "R": 0,
+        "FP": 39,
+        "FN": 53,
+        "dir_precision": 0.1875,
+        "dir_recall": 0.14516129032258066,
+        "dir_f1": 0.16363636363636366,
+        "skel_precision": 0.14634146341463414,
+        "skel_recall": 0.1935483870967742,
+        "skel_f1": 0.16666666666666666,
+        "SHD": 60
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5368736051937513,
+        "AUPRC": 0.20243129764284,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.4901095556908095,
+        "AUPRC": 0.1702061073789433,
+        "runtime_s": 0.04414129999349825,
+        "n_true_directed": 62,
+        "n_est_directed": 48,
+        "TP": 9,
+        "R": 0,
+        "FP": 39,
+        "FN": 53,
+        "dir_precision": 0.1875,
+        "dir_recall": 0.14516129032258066,
+        "dir_f1": 0.16363636363636366,
+        "skel_precision": 0.14634146341463414,
+        "skel_recall": 0.1935483870967742,
+        "skel_f1": 0.16666666666666666,
+        "SHD": 60
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.5368736051937513,
+        "AUPRC": 0.20243129764284,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5469162101846216,
+        "AUPRC": 0.2010065291097046,
+        "runtime_s": 0.04527899998356588,
+        "n_true_directed": 62,
+        "n_est_directed": 36,
+        "TP": 6,
+        "R": 0,
+        "FP": 30,
+        "FN": 56,
+        "dir_precision": 0.16666666666666666,
+        "dir_recall": 0.0967741935483871,
+        "dir_f1": 0.12244897959183673,
+        "skel_precision": 0.16129032258064516,
+        "skel_recall": 0.16129032258064516,
+        "skel_f1": 0.16129032258064516,
+        "SHD": 52
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.52774396429296,
+        "AUPRC": 0.20021509763680323,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5469162101846216,
+        "AUPRC": 0.2010065291097046,
+        "runtime_s": 0.04527899998356588,
+        "n_true_directed": 62,
+        "n_est_directed": 36,
+        "TP": 6,
+        "R": 0,
+        "FP": 30,
+        "FN": 56,
+        "dir_precision": 0.16666666666666666,
+        "dir_recall": 0.0967741935483871,
+        "dir_f1": 0.12244897959183673,
+        "skel_precision": 0.16129032258064516,
+        "skel_recall": 0.16129032258064516,
+        "skel_f1": 0.16129032258064516,
+        "SHD": 52
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.52774396429296,
+        "AUPRC": 0.20021509763680323,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.1631578947368421
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    }
+   }
+  },
+  "pm25": {
+   "meta": {
+    "samples": 480,
+    "steps": 40,
+    "channels": 72,
+    "targets_N": 36,
+    "gt_edges_offdiag": 318,
+    "nature": "generative model fitted to real data; ground-truth graph by construction (semi-synthetic)"
+   },
+   "configs": {
+    "frozen": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6078295877899291,
+        "AUPRC": 0.37412868043775344,
+        "runtime_s": 0.43847600001026876,
+        "n_true_directed": 318,
+        "n_est_directed": 446,
+        "TP": 154,
+        "R": 0,
+        "FP": 292,
+        "FN": 164,
+        "dir_precision": 0.3452914798206278,
+        "dir_recall": 0.48427672955974843,
+        "dir_f1": 0.40314136125654454,
+        "skel_precision": 0.31564245810055863,
+        "skel_recall": 0.710691823899371,
+        "skel_f1": 0.43713733075435196,
+        "SHD": 291
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9685033850098147,
+        "AUPRC": 0.9156367366061168,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6078295877899291,
+        "AUPRC": 0.37412868043775344,
+        "runtime_s": 0.43847600001026876,
+        "n_true_directed": 318,
+        "n_est_directed": 446,
+        "TP": 154,
+        "R": 0,
+        "FP": 292,
+        "FN": 164,
+        "dir_precision": 0.3452914798206278,
+        "dir_recall": 0.48427672955974843,
+        "dir_f1": 0.40314136125654454,
+        "skel_precision": 0.31564245810055863,
+        "skel_recall": 0.710691823899371,
+        "skel_f1": 0.43713733075435196,
+        "SHD": 291
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9685033850098147,
+        "AUPRC": 0.9156367366061168,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5491460695162174,
+        "AUPRC": 0.31011631509492393,
+        "runtime_s": 0.40112359999329783,
+        "n_true_directed": 318,
+        "n_est_directed": 79,
+        "TP": 31,
+        "R": 0,
+        "FP": 48,
+        "FN": 287,
+        "dir_precision": 0.3924050632911392,
+        "dir_recall": 0.09748427672955975,
+        "dir_f1": 0.1561712846347607,
+        "skel_precision": 0.3815789473684211,
+        "skel_recall": 0.18238993710691823,
+        "skel_f1": 0.24680851063829784,
+        "SHD": 177
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9724325334828879,
+        "AUPRC": 0.9253069643423267,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5491460695162174,
+        "AUPRC": 0.31011631509492393,
+        "runtime_s": 0.40112359999329783,
+        "n_true_directed": 318,
+        "n_est_directed": 79,
+        "TP": 31,
+        "R": 0,
+        "FP": 48,
+        "FN": 287,
+        "dir_precision": 0.3924050632911392,
+        "dir_recall": 0.09748427672955975,
+        "dir_f1": 0.1561712846347607,
+        "skel_precision": 0.3815789473684211,
+        "skel_recall": 0.18238993710691823,
+        "skel_f1": 0.24680851063829784,
+        "SHD": 177
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9724325334828879,
+        "AUPRC": 0.9253069643423267,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.631948617286918,
+        "AUPRC": 0.4123374799880348,
+        "runtime_s": 0.36530270002549514,
+        "n_true_directed": 318,
+        "n_est_directed": 69,
+        "TP": 42,
+        "R": 0,
+        "FP": 27,
+        "FN": 276,
+        "dir_precision": 0.6086956521739131,
+        "dir_recall": 0.1320754716981132,
+        "dir_f1": 0.21705426356589147,
+        "skel_precision": 0.6060606060606061,
+        "skel_recall": 0.25157232704402516,
+        "skel_f1": 0.3555555555555555,
+        "SHD": 145
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9391098826262869,
+        "AUPRC": 0.8550576180105532,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.631948617286918,
+        "AUPRC": 0.4123374799880348,
+        "runtime_s": 0.36530270002549514,
+        "n_true_directed": 318,
+        "n_est_directed": 69,
+        "TP": 42,
+        "R": 0,
+        "FP": 27,
+        "FN": 276,
+        "dir_precision": 0.6086956521739131,
+        "dir_recall": 0.1320754716981132,
+        "dir_f1": 0.21705426356589147,
+        "skel_precision": 0.6060606060606061,
+        "skel_recall": 0.25157232704402516,
+        "skel_f1": 0.3555555555555555,
+        "SHD": 145
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9391098826262869,
+        "AUPRC": 0.8550576180105532,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6740509287078209,
+        "AUPRC": 0.41686495901757725,
+        "runtime_s": 0.46987260002060793,
+        "n_true_directed": 318,
+        "n_est_directed": 141,
+        "TP": 65,
+        "R": 0,
+        "FP": 76,
+        "FN": 253,
+        "dir_precision": 0.46099290780141844,
+        "dir_recall": 0.20440251572327045,
+        "dir_f1": 0.2832244008714597,
+        "skel_precision": 0.45454545454545453,
+        "skel_recall": 0.37735849056603776,
+        "skel_f1": 0.41237113402061865,
+        "SHD": 171
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9548832271762209,
+        "AUPRC": 0.870942079956637,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6740509287078209,
+        "AUPRC": 0.41686495901757725,
+        "runtime_s": 0.46987260002060793,
+        "n_true_directed": 318,
+        "n_est_directed": 141,
+        "TP": 65,
+        "R": 0,
+        "FP": 76,
+        "FN": 253,
+        "dir_precision": 0.46099290780141844,
+        "dir_recall": 0.20440251572327045,
+        "dir_f1": 0.2832244008714597,
+        "skel_precision": 0.45454545454545453,
+        "skel_recall": 0.37735849056603776,
+        "skel_f1": 0.41237113402061865,
+        "SHD": 171
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9548832271762209,
+        "AUPRC": 0.870942079956637,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.480664717114663,
+        "AUPRC": 0.27660228571224643,
+        "runtime_s": 0.4841289999894798,
+        "n_true_directed": 318,
+        "n_est_directed": 129,
+        "TP": 36,
+        "R": 0,
+        "FP": 93,
+        "FN": 282,
+        "dir_precision": 0.27906976744186046,
+        "dir_recall": 0.11320754716981132,
+        "dir_f1": 0.1610738255033557,
+        "skel_precision": 0.2786885245901639,
+        "skel_recall": 0.2138364779874214,
+        "skel_f1": 0.24199288256227758,
+        "SHD": 213
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9655256446207053,
+        "AUPRC": 0.9233845745349165,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.480664717114663,
+        "AUPRC": 0.27660228571224643,
+        "runtime_s": 0.4841289999894798,
+        "n_true_directed": 318,
+        "n_est_directed": 129,
+        "TP": 36,
+        "R": 0,
+        "FP": 93,
+        "FN": 282,
+        "dir_precision": 0.27906976744186046,
+        "dir_recall": 0.11320754716981132,
+        "dir_f1": 0.1610738255033557,
+        "skel_precision": 0.2786885245901639,
+        "skel_recall": 0.2138364779874214,
+        "skel_f1": 0.24199288256227758,
+        "SHD": 213
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9655256446207053,
+        "AUPRC": 0.9233845745349165,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5389175980451067,
+        "AUPRC": 0.26562519334310053,
+        "runtime_s": 0.38242079998599365,
+        "n_true_directed": 318,
+        "n_est_directed": 144,
+        "TP": 36,
+        "R": 0,
+        "FP": 108,
+        "FN": 282,
+        "dir_precision": 0.25,
+        "dir_recall": 0.11320754716981132,
+        "dir_f1": 0.15584415584415587,
+        "skel_precision": 0.25925925925925924,
+        "skel_recall": 0.22012578616352202,
+        "skel_f1": 0.23809523809523808,
+        "SHD": 224
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9109715712587964,
+        "AUPRC": 0.8050462674767012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5389175980451067,
+        "AUPRC": 0.26562519334310053,
+        "runtime_s": 0.38242079998599365,
+        "n_true_directed": 318,
+        "n_est_directed": 144,
+        "TP": 36,
+        "R": 0,
+        "FP": 108,
+        "FN": 282,
+        "dir_precision": 0.25,
+        "dir_recall": 0.11320754716981132,
+        "dir_f1": 0.15584415584415587,
+        "skel_precision": 0.25925925925925924,
+        "skel_recall": 0.22012578616352202,
+        "skel_f1": 0.23809523809523808,
+        "SHD": 224
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9109715712587964,
+        "AUPRC": 0.8050462674767012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    },
+    "tau1": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5802621212728171,
+        "AUPRC": 0.3524734182641326,
+        "runtime_s": 0.46033950001583435,
+        "n_true_directed": 318,
+        "n_est_directed": 327,
+        "TP": 118,
+        "R": 0,
+        "FP": 209,
+        "FN": 200,
+        "dir_precision": 0.36085626911314983,
+        "dir_recall": 0.3710691823899371,
+        "dir_f1": 0.36589147286821705,
+        "skel_precision": 0.33568904593639576,
+        "skel_recall": 0.5974842767295597,
+        "skel_f1": 0.42986425339366513,
+        "SHD": 252
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9685033850098147,
+        "AUPRC": 0.9156367366061168,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5802621212728171,
+        "AUPRC": 0.3524734182641326,
+        "runtime_s": 0.46033950001583435,
+        "n_true_directed": 318,
+        "n_est_directed": 327,
+        "TP": 118,
+        "R": 0,
+        "FP": 209,
+        "FN": 200,
+        "dir_precision": 0.36085626911314983,
+        "dir_recall": 0.3710691823899371,
+        "dir_f1": 0.36589147286821705,
+        "skel_precision": 0.33568904593639576,
+        "skel_recall": 0.5974842767295597,
+        "skel_f1": 0.42986425339366513,
+        "SHD": 252
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9685033850098147,
+        "AUPRC": 0.9156367366061168,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5714791224345365,
+        "AUPRC": 0.362409336303327,
+        "runtime_s": 0.2749138999788556,
+        "n_true_directed": 318,
+        "n_est_directed": 89,
+        "TP": 49,
+        "R": 0,
+        "FP": 40,
+        "FN": 269,
+        "dir_precision": 0.550561797752809,
+        "dir_recall": 0.1540880503144654,
+        "dir_f1": 0.24078624078624078,
+        "skel_precision": 0.5348837209302325,
+        "skel_recall": 0.2893081761006289,
+        "skel_f1": 0.3755102040816326,
+        "SHD": 153
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9724325334828879,
+        "AUPRC": 0.9253069643423267,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5714791224345365,
+        "AUPRC": 0.362409336303327,
+        "runtime_s": 0.2749138999788556,
+        "n_true_directed": 318,
+        "n_est_directed": 89,
+        "TP": 49,
+        "R": 0,
+        "FP": 40,
+        "FN": 269,
+        "dir_precision": 0.550561797752809,
+        "dir_recall": 0.1540880503144654,
+        "dir_f1": 0.24078624078624078,
+        "skel_precision": 0.5348837209302325,
+        "skel_recall": 0.2893081761006289,
+        "skel_f1": 0.3755102040816326,
+        "SHD": 153
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9724325334828879,
+        "AUPRC": 0.9253069643423267,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.581687564261774,
+        "AUPRC": 0.3528454586534407,
+        "runtime_s": 0.33222559999558143,
+        "n_true_directed": 318,
+        "n_est_directed": 105,
+        "TP": 46,
+        "R": 0,
+        "FP": 59,
+        "FN": 272,
+        "dir_precision": 0.4380952380952381,
+        "dir_recall": 0.14465408805031446,
+        "dir_f1": 0.21749408983451538,
+        "skel_precision": 0.43,
+        "skel_recall": 0.27044025157232704,
+        "skel_f1": 0.33204633204633205,
+        "SHD": 173
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9391098826262869,
+        "AUPRC": 0.8550576180105532,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.581687564261774,
+        "AUPRC": 0.3528454586534407,
+        "runtime_s": 0.33222559999558143,
+        "n_true_directed": 318,
+        "n_est_directed": 105,
+        "TP": 46,
+        "R": 0,
+        "FP": 59,
+        "FN": 272,
+        "dir_precision": 0.4380952380952381,
+        "dir_recall": 0.14465408805031446,
+        "dir_f1": 0.21749408983451538,
+        "skel_precision": 0.43,
+        "skel_recall": 0.27044025157232704,
+        "skel_f1": 0.33204633204633205,
+        "SHD": 173
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9391098826262869,
+        "AUPRC": 0.8550576180105532,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5452002296732498,
+        "AUPRC": 0.31284927769296045,
+        "runtime_s": 0.2886700999806635,
+        "n_true_directed": 318,
+        "n_est_directed": 137,
+        "TP": 53,
+        "R": 0,
+        "FP": 84,
+        "FN": 265,
+        "dir_precision": 0.38686131386861317,
+        "dir_recall": 0.16666666666666666,
+        "dir_f1": 0.23296703296703297,
+        "skel_precision": 0.36220472440944884,
+        "skel_recall": 0.2893081761006289,
+        "skel_f1": 0.3216783216783217,
+        "SHD": 194
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9549032568200938,
+        "AUPRC": 0.8709548500077214,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5452002296732498,
+        "AUPRC": 0.31284927769296045,
+        "runtime_s": 0.2886700999806635,
+        "n_true_directed": 318,
+        "n_est_directed": 137,
+        "TP": 53,
+        "R": 0,
+        "FP": 84,
+        "FN": 265,
+        "dir_precision": 0.38686131386861317,
+        "dir_recall": 0.16666666666666666,
+        "dir_f1": 0.23296703296703297,
+        "skel_precision": 0.36220472440944884,
+        "skel_recall": 0.2893081761006289,
+        "skel_f1": 0.3216783216783217,
+        "SHD": 194
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9549032568200938,
+        "AUPRC": 0.8709548500077214,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5616412290189481,
+        "AUPRC": 0.3192652226854614,
+        "runtime_s": 0.30558499999460764,
+        "n_true_directed": 318,
+        "n_est_directed": 75,
+        "TP": 29,
+        "R": 0,
+        "FP": 46,
+        "FN": 289,
+        "dir_precision": 0.38666666666666666,
+        "dir_recall": 0.09119496855345911,
+        "dir_f1": 0.1475826972010178,
+        "skel_precision": 0.38666666666666666,
+        "skel_recall": 0.18238993710691823,
+        "skel_f1": 0.24786324786324782,
+        "SHD": 176
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9655256446207053,
+        "AUPRC": 0.9233845745349165,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5616412290189481,
+        "AUPRC": 0.3192652226854614,
+        "runtime_s": 0.30558499999460764,
+        "n_true_directed": 318,
+        "n_est_directed": 75,
+        "TP": 29,
+        "R": 0,
+        "FP": 46,
+        "FN": 289,
+        "dir_precision": 0.38666666666666666,
+        "dir_recall": 0.09119496855345911,
+        "dir_f1": 0.1475826972010178,
+        "skel_precision": 0.38666666666666666,
+        "skel_recall": 0.18238993710691823,
+        "skel_f1": 0.24786324786324782,
+        "SHD": 176
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9655256446207053,
+        "AUPRC": 0.9233845745349165,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5233278585640081,
+        "AUPRC": 0.27146349714685014,
+        "runtime_s": 0.2700104999821633,
+        "n_true_directed": 318,
+        "n_est_directed": 133,
+        "TP": 42,
+        "R": 0,
+        "FP": 91,
+        "FN": 276,
+        "dir_precision": 0.3157894736842105,
+        "dir_recall": 0.1320754716981132,
+        "dir_f1": 0.18625277161862527,
+        "skel_precision": 0.3178294573643411,
+        "skel_recall": 0.2578616352201258,
+        "skel_f1": 0.28472222222222215,
+        "SHD": 206
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9109715712587964,
+        "AUPRC": 0.8050462674767012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5233278585640081,
+        "AUPRC": 0.27146349714685014,
+        "runtime_s": 0.2700104999821633,
+        "n_true_directed": 318,
+        "n_est_directed": 133,
+        "TP": 42,
+        "R": 0,
+        "FP": 91,
+        "FN": 276,
+        "dir_precision": 0.3157894736842105,
+        "dir_recall": 0.1320754716981132,
+        "dir_f1": 0.18625277161862527,
+        "skel_precision": 0.3178294573643411,
+        "skel_recall": 0.2578616352201258,
+        "skel_f1": 0.28472222222222215,
+        "SHD": 206
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9109715712587964,
+        "AUPRC": 0.8050462674767012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    },
+    "targets_tau3": {
+     "full": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6357776175406268,
+        "AUPRC": 0.4022725755394705,
+        "runtime_s": 0.21156739999423735,
+        "n_true_directed": 318,
+        "n_est_directed": 523,
+        "TP": 175,
+        "R": 0,
+        "FP": 348,
+        "FN": 143,
+        "dir_precision": 0.33460803059273425,
+        "dir_recall": 0.550314465408805,
+        "dir_f1": 0.4161712247324614,
+        "skel_precision": 0.3112745098039216,
+        "skel_recall": 0.7987421383647799,
+        "skel_f1": 0.44797178130511467,
+        "SHD": 313
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9685033850098147,
+        "AUPRC": 0.9156367366061168,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6357776175406268,
+        "AUPRC": 0.4022725755394705,
+        "runtime_s": 0.21156739999423735,
+        "n_true_directed": 318,
+        "n_est_directed": 523,
+        "TP": 175,
+        "R": 0,
+        "FP": 348,
+        "FN": 143,
+        "dir_precision": 0.33460803059273425,
+        "dir_recall": 0.550314465408805,
+        "dir_f1": 0.4161712247324614,
+        "skel_precision": 0.3112745098039216,
+        "skel_recall": 0.7987421383647799,
+        "skel_f1": 0.44797178130511467,
+        "SHD": 313
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9685033850098147,
+        "AUPRC": 0.9156367366061168,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold0": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5443022339729466,
+        "AUPRC": 0.31749282493706993,
+        "runtime_s": 0.15178650000598282,
+        "n_true_directed": 318,
+        "n_est_directed": 109,
+        "TP": 45,
+        "R": 0,
+        "FP": 64,
+        "FN": 273,
+        "dir_precision": 0.41284403669724773,
+        "dir_recall": 0.14150943396226415,
+        "dir_f1": 0.21077283372365338,
+        "skel_precision": 0.3942307692307692,
+        "skel_recall": 0.2578616352201258,
+        "skel_f1": 0.311787072243346,
+        "SHD": 181
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9724325334828879,
+        "AUPRC": 0.9253069643423267,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5443022339729466,
+        "AUPRC": 0.31749282493706993,
+        "runtime_s": 0.15178650000598282,
+        "n_true_directed": 318,
+        "n_est_directed": 109,
+        "TP": 45,
+        "R": 0,
+        "FP": 64,
+        "FN": 273,
+        "dir_precision": 0.41284403669724773,
+        "dir_recall": 0.14150943396226415,
+        "dir_f1": 0.21077283372365338,
+        "skel_precision": 0.3942307692307692,
+        "skel_recall": 0.2578616352201258,
+        "skel_f1": 0.311787072243346,
+        "SHD": 181
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9724325334828879,
+        "AUPRC": 0.9253069643423267,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "timeout",
+       "budget_s": 3000
+      }
+     },
+     "fold1": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6187791264404652,
+        "AUPRC": 0.4047526733270688,
+        "runtime_s": 0.15070050000213087,
+        "n_true_directed": 318,
+        "n_est_directed": 127,
+        "TP": 64,
+        "R": 0,
+        "FP": 63,
+        "FN": 254,
+        "dir_precision": 0.5039370078740157,
+        "dir_recall": 0.20125786163522014,
+        "dir_f1": 0.2876404494382023,
+        "skel_precision": 0.48333333333333334,
+        "skel_recall": 0.36477987421383645,
+        "skel_f1": 0.4157706093189964,
+        "SHD": 163
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9391098826262869,
+        "AUPRC": 0.8550576180105532,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6187791264404652,
+        "AUPRC": 0.4047526733270688,
+        "runtime_s": 0.15070050000213087,
+        "n_true_directed": 318,
+        "n_est_directed": 127,
+        "TP": 64,
+        "R": 0,
+        "FP": 63,
+        "FN": 254,
+        "dir_precision": 0.5039370078740157,
+        "dir_recall": 0.20125786163522014,
+        "dir_f1": 0.2876404494382023,
+        "skel_precision": 0.48333333333333334,
+        "skel_recall": 0.36477987421383645,
+        "skel_f1": 0.4157706093189964,
+        "SHD": 163
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9391098826262869,
+        "AUPRC": 0.8550576180105532,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold2": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6707727436606177,
+        "AUPRC": 0.4206267271121457,
+        "runtime_s": 0.15277859999332577,
+        "n_true_directed": 318,
+        "n_est_directed": 232,
+        "TP": 109,
+        "R": 0,
+        "FP": 123,
+        "FN": 209,
+        "dir_precision": 0.4698275862068966,
+        "dir_recall": 0.34276729559748426,
+        "dir_f1": 0.39636363636363636,
+        "skel_precision": 0.4504950495049505,
+        "skel_recall": 0.5723270440251572,
+        "skel_f1": 0.5041551246537396,
+        "SHD": 179
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9548832271762209,
+        "AUPRC": 0.870942079956637,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.6707727436606177,
+        "AUPRC": 0.4206267271121457,
+        "runtime_s": 0.15277859999332577,
+        "n_true_directed": 318,
+        "n_est_directed": 232,
+        "TP": 109,
+        "R": 0,
+        "FP": 123,
+        "FN": 209,
+        "dir_precision": 0.4698275862068966,
+        "dir_recall": 0.34276729559748426,
+        "dir_f1": 0.39636363636363636,
+        "skel_precision": 0.4504950495049505,
+        "skel_recall": 0.5723270440251572,
+        "skel_f1": 0.5041551246537396,
+        "SHD": 179
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9548832271762209,
+        "AUPRC": 0.870942079956637,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold3": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.48113541374567687,
+        "AUPRC": 0.2826472140596961,
+        "runtime_s": 0.1574075999960769,
+        "n_true_directed": 318,
+        "n_est_directed": 185,
+        "TP": 54,
+        "R": 0,
+        "FP": 131,
+        "FN": 264,
+        "dir_precision": 0.2918918918918919,
+        "dir_recall": 0.16981132075471697,
+        "dir_f1": 0.21471172962226642,
+        "skel_precision": 0.29411764705882354,
+        "skel_recall": 0.31446540880503143,
+        "skel_f1": 0.30395136778115506,
+        "SHD": 229
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9655256446207053,
+        "AUPRC": 0.9233845745349165,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.48113541374567687,
+        "AUPRC": 0.2826472140596961,
+        "runtime_s": 0.1574075999960769,
+        "n_true_directed": 318,
+        "n_est_directed": 185,
+        "TP": 54,
+        "R": 0,
+        "FP": 131,
+        "FN": 264,
+        "dir_precision": 0.2918918918918919,
+        "dir_recall": 0.16981132075471697,
+        "dir_f1": 0.21471172962226642,
+        "skel_precision": 0.29411764705882354,
+        "skel_recall": 0.31446540880503143,
+        "skel_f1": 0.30395136778115506,
+        "SHD": 229
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9655256446207053,
+        "AUPRC": 0.9233845745349165,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     },
+     "fold4": {
+      "H[i,j]=i->j": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5474769325268063,
+        "AUPRC": 0.2725546623612394,
+        "runtime_s": 0.17038390002562664,
+        "n_true_directed": 318,
+        "n_est_directed": 224,
+        "TP": 66,
+        "R": 0,
+        "FP": 158,
+        "FN": 252,
+        "dir_precision": 0.29464285714285715,
+        "dir_recall": 0.20754716981132076,
+        "dir_f1": 0.24354243542435425,
+        "skel_precision": 0.3118811881188119,
+        "skel_recall": 0.39622641509433965,
+        "skel_f1": 0.3490304709141275,
+        "SHD": 235
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9109715712587964,
+        "AUPRC": 0.8050462674767012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "transposed": {
+       "PCMCI+": {
+        "status": "not completed within budget"
+       },
+       "Granger": {
+        "status": "ok",
+        "AUROC": 0.5474769325268063,
+        "AUPRC": 0.2725546623612394,
+        "runtime_s": 0.17038390002562664,
+        "n_true_directed": 318,
+        "n_est_directed": 224,
+        "TP": 66,
+        "R": 0,
+        "FP": 158,
+        "FN": 252,
+        "dir_precision": 0.29464285714285715,
+        "dir_recall": 0.20754716981132076,
+        "dir_f1": 0.24354243542435425,
+        "skel_precision": 0.3118811881188119,
+        "skel_recall": 0.39622641509433965,
+        "skel_f1": 0.3490304709141275,
+        "SHD": 235
+       },
+       "Lagged correlation": {
+        "status": "ok",
+        "AUROC": 0.9109715712587964,
+        "AUPRC": 0.8050462674767012,
+        "runtime_s": 0.0
+       },
+       "Random (expected)": {
+        "AUROC": 0.5,
+        "AUPRC": 0.2523809523809524
+       }
+      },
+      "pcmci_job": {
+       "status": "missing"
+      }
+     }
+    }
+   }
+  }
+ }
+}

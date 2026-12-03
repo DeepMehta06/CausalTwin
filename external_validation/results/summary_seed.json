@@ -1,0 +1,137 @@
+{
+ "title": "Independent external validation",
+ "frozen_config": "external_validation/frozen_config.json",
+ "document": "docs/external-validation.md",
+ "benchmarks": [
+  {
+   "name": "Tennessee Eastman",
+   "source": "CIPCaD-Bench",
+   "nature": "process simulator, expert graph",
+   "task": "discovery",
+   "metric": "skeleton F1",
+   "causaltwin": 0.32098765432098764,
+   "baselines": [
+    {
+     "name": "Correlation",
+     "value": 0.1865284974093264
+    },
+    {
+     "name": "Granger",
+     "value": 0.21978021978021978
+    }
+   ],
+   "note": "Directed F1 0.13: direction is mostly wrong or missing."
+  },
+  {
+   "name": "Ultra-Processed Food",
+   "source": "CIPCaD-Bench",
+   "nature": "real plant, expert graph",
+   "task": "discovery",
+   "metric": "directed F1 (UFIMD graph)",
+   "causaltwin": 0.18064516129032254,
+   "baselines": [
+    {
+     "name": "Granger",
+     "value": 0.4251207729468599
+    }
+   ],
+   "note": "Precise but sparse; Granger recovers more of the expert graph."
+  },
+  {
+   "name": "DoTime Identifiability",
+   "source": "dot-Identifiability-v1 1.2.0",
+   "nature": "synthetic temporal SCMs",
+   "task": "discovery",
+   "metric": "lag-resolved edge F1",
+   "causaltwin": 0.3527970600244998,
+   "baselines": [
+    {
+     "name": "Granger",
+     "value": 0.17922794117647062
+    }
+   ],
+   "note": "Precision 0.79, recall 0.23; same-step edges are missed."
+  },
+  {
+   "name": "DoTime Identifiability",
+   "source": "dot-Identifiability-v1 1.2.0",
+   "nature": "synthetic temporal SCMs",
+   "task": "intervention (900 episodes)",
+   "metric": "RMSE of post-intervention level, lower is better",
+   "causaltwin": 0.46130478540543635,
+   "baselines": [
+    {
+     "name": "Mean",
+     "value": 0.5668184328049257
+    },
+    {
+     "name": "NaiveOLS",
+     "value": 0.5420921489386895
+    }
+   ],
+   "note": "Effect-direction accuracy 0.60; NaiveOLS reaches 0.80. 90% intervals cover 0.81."
+  },
+  {
+   "name": "CausalTime medical",
+   "source": "CausalTime",
+   "nature": "semi-synthetic from real data",
+   "task": "discovery",
+   "metric": "AUROC (frozen config)",
+   "causaltwin": null,
+   "baselines": [
+    {
+     "name": "Granger",
+     "value": 0.7159903808103252
+    },
+    {
+     "name": "Lagged corr.",
+     "value": 0.9039907460960092
+    }
+   ],
+   "note": "PCMCI+ did not finish within the compute budget."
+  },
+  {
+   "name": "CausalTime traffic",
+   "source": "CausalTime",
+   "nature": "semi-synthetic from real data",
+   "task": "discovery",
+   "metric": "AUROC (frozen config)",
+   "causaltwin": null,
+   "baselines": [
+    {
+     "name": "Granger",
+     "value": 0.6050923108135524
+    },
+    {
+     "name": "Lagged corr.",
+     "value": 0.5242442686143234
+    }
+   ],
+   "note": "PCMCI+ did not finish within the compute budget."
+  },
+  {
+   "name": "CausalTime pm25",
+   "source": "CausalTime",
+   "nature": "semi-synthetic from real data",
+   "task": "discovery",
+   "metric": "AUROC (frozen config)",
+   "causaltwin": null,
+   "baselines": [
+    {
+     "name": "Granger",
+     "value": 0.6078295877899291
+    },
+    {
+     "name": "Lagged corr.",
+     "value": 0.9685033850098147
+    }
+   ],
+   "note": "PCMCI+ did not finish within the compute budget."
+  }
+ ],
+ "caveats": [
+  "Discovery results on these benchmarks are not evidence of real-world intervention effectiveness.",
+  "The min-intervention optimizer was not evaluated externally: no benchmark defines actuatable variables, bounds, costs and a failure target.",
+  "Ground truth was used for scoring only; all hyperparameters were frozen before any external result was seen."
+ ]
+}
