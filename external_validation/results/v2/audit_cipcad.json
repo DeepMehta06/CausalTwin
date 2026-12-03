@@ -1,0 +1,65 @@
+{
+ "TE": {
+  "n_segments": 1,
+  "n_rows": 1499,
+  "longest_segment": 1499,
+  "median_lag1_autocorr": 0.5711915334265734,
+  "share_vars_lag1_autocorr_gt_0.95": 0.12903225806451613,
+  "segment_length_quantiles": [
+   1499,
+   1499,
+   1499
+  ],
+  "share_vars_nonstationary_adf_p_gt_0.05": 0.03225806451612903,
+  "v1_pcmci_edges_by_lag": {
+   "0": 30,
+   "1": 38,
+   "2": 16,
+   "3": 7
+  },
+  "reference_graphs": {
+   "TE": {
+    "directed_edges": 28,
+    "skeleton_pairs": 28,
+    "mutual_pairs": 0,
+    "median_abs_corr_of_reference_pairs": 0.14714952118559071,
+    "median_abs_corr_of_nonreference_pairs": 0.05691659316790772
+   }
+  }
+ },
+ "UF": {
+  "n_segments": 89,
+  "n_rows": 22547,
+  "longest_segment": 1209,
+  "median_lag1_autocorr": 0.9848576519221787,
+  "share_vars_lag1_autocorr_gt_0.95": 0.7058823529411765,
+  "segment_length_quantiles": [
+   40,
+   134,
+   617
+  ],
+  "share_vars_nonstationary_adf_p_gt_0.05": 0.5294117647058824,
+  "v1_pcmci_edges_by_lag": {
+   "0": 13,
+   "1": 27,
+   "2": 23,
+   "3": 16
+  },
+  "reference_graphs": {
+   "UF": {
+    "directed_edges": 83,
+    "skeleton_pairs": 83,
+    "mutual_pairs": 0,
+    "median_abs_corr_of_reference_pairs": 0.15179688719522766,
+    "median_abs_corr_of_nonreference_pairs": 0.1562570347923338
+   },
+   "UFIMD": {
+    "directed_edges": 133,
+    "skeleton_pairs": 108,
+    "mutual_pairs": 25,
+    "median_abs_corr_of_reference_pairs": 0.17920871566216406,
+    "median_abs_corr_of_nonreference_pairs": 0.10395552039783931
+   }
+  }
+ }
+}

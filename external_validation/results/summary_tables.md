@@ -28,6 +28,8 @@ Sensitivity (CausalTwin directed F1; not used to choose the headline): tau_max=1
 | Lagged-regression Granger (density-matched) | 5 | 7 | 10 | 78 | 0.23 | 0.06 | 0.10 | 0.61 | 0.13 | 0.22 | 86 |
 | Random graph, same skeleton size (expected value) |  |  |  |  | 0.31 | 0.08 | n/a | 0.61 | 0.20 | 0.30 |  |
 
+CausalTwin spread, 10 reruns on random 70% subsets of segments (post-hoc procedure): directed F1 mean 0.105 (min 0.075, max 0.140); skeleton F1 mean 0.187 (min 0.147, max 0.248).
+
 Sensitivity (CausalTwin directed F1; not used to choose the headline): tau_max=1,alpha=0.01: 0.132; tau_max=5,alpha=0.01: 0.076; tau_max=3,alpha=0.05: 0.142
 
 **UF, ground truth `UFIMD`** (full data)
@@ -41,11 +43,53 @@ Sensitivity (CausalTwin directed F1; not used to choose the headline): tau_max=1
 | Lagged-regression Granger (density-matched) | 13 | 7 | 2 | 120 | 0.59 | 0.10 | 0.17 | 0.89 | 0.15 | 0.25 | 101 |
 | Random graph, same skeleton size (expected value) |  |  |  |  | 0.49 | 0.08 | n/a | 0.79 | 0.20 | 0.32 |  |
 
+CausalTwin spread, 10 reruns on random 70% subsets of segments (post-hoc procedure): directed F1 mean 0.191 (min 0.145, max 0.245); skeleton F1 mean 0.328 (min 0.260, max 0.374).
+
 Sensitivity (CausalTwin directed F1; not used to choose the headline): tau_max=1,alpha=0.01: 0.304; tau_max=5,alpha=0.01: 0.142; tau_max=3,alpha=0.05: 0.209
 
 ### CausalTime
 
-(CausalTime results not available.)
+**Graph read as `H[i,j]=i->j`: AUROC / AUPRC on all 480 samples** (PCMCI+ cell shows `timeout` where the run did not finish within 3000 s)
+
+| Dataset | Config | PCMCI+ | Granger | Lagged corr. | Random (AUROC / AUPRC) |
+|---|---|---|---|---|---|
+| medical | frozen | not finished | 0.716 / 0.596 | 0.904 / 0.888 | 0.50 / 0.350 |
+| medical | tau1 | not finished | 0.674 / 0.586 | 0.904 / 0.888 | 0.50 / 0.350 |
+| medical | targets_tau3 | not finished | 0.707 / 0.596 | 0.904 / 0.888 | 0.50 / 0.350 |
+| traffic | frozen | not finished | 0.605 / 0.247 | 0.524 / 0.178 | 0.50 / 0.163 |
+| traffic | tau1 | not finished | 0.568 / 0.205 | 0.524 / 0.178 | 0.50 / 0.163 |
+| traffic | targets_tau3 | not finished | 0.583 / 0.228 | 0.524 / 0.178 | 0.50 / 0.163 |
+| pm25 | frozen | not finished | 0.608 / 0.374 | 0.969 / 0.916 | 0.50 / 0.252 |
+| pm25 | tau1 | not finished | 0.580 / 0.352 | 0.969 / 0.916 | 0.50 / 0.252 |
+| pm25 | targets_tau3 | not finished | 0.636 / 0.402 | 0.969 / 0.916 | 0.50 / 0.252 |
+
+**Graph read as `transposed`: AUROC / AUPRC on all 480 samples** (PCMCI+ cell shows `timeout` where the run did not finish within 3000 s)
+
+| Dataset | Config | PCMCI+ | Granger | Lagged corr. | Random (AUROC / AUPRC) |
+|---|---|---|---|---|---|
+| medical | frozen | not finished | 0.690 / 0.574 | 0.904 / 0.888 | 0.50 / 0.350 |
+| medical | tau1 | not finished | 0.658 / 0.561 | 0.904 / 0.888 | 0.50 / 0.350 |
+| medical | targets_tau3 | not finished | 0.694 / 0.585 | 0.904 / 0.888 | 0.50 / 0.350 |
+| traffic | frozen | not finished | 0.605 / 0.247 | 0.524 / 0.178 | 0.50 / 0.163 |
+| traffic | tau1 | not finished | 0.568 / 0.205 | 0.524 / 0.178 | 0.50 / 0.163 |
+| traffic | targets_tau3 | not finished | 0.583 / 0.228 | 0.524 / 0.178 | 0.50 / 0.163 |
+| pm25 | frozen | not finished | 0.608 / 0.374 | 0.969 / 0.916 | 0.50 / 0.252 |
+| pm25 | tau1 | not finished | 0.580 / 0.352 | 0.969 / 0.916 | 0.50 / 0.252 |
+| pm25 | targets_tau3 | not finished | 0.636 / 0.402 | 0.969 / 0.916 | 0.50 / 0.252 |
+
+**Fold spread** (AUROC mean, min to max over the 5 folds of 96 samples that finished; graph read as `H[i,j]=i->j`)
+
+| Dataset | Config | PCMCI+ | Granger | Lagged corr. |
+|---|---|---|---|---|
+| medical | frozen | 0/5 finished | 0.676 (0.618 to 0.692), 5/5 finished | 0.899 (0.875 to 0.927), 5/5 finished |
+| medical | tau1 | 0/5 finished | 0.626 (0.596 to 0.644), 5/5 finished | 0.898 (0.875 to 0.927), 5/5 finished |
+| medical | targets_tau3 | 0/5 finished | 0.665 (0.644 to 0.692), 5/5 finished | 0.899 (0.875 to 0.927), 5/5 finished |
+| traffic | frozen | 0/5 finished | 0.504 (0.460 to 0.569), 5/5 finished | 0.528 (0.500 to 0.545), 5/5 finished |
+| traffic | tau1 | 0/5 finished | 0.499 (0.482 to 0.520), 5/5 finished | 0.529 (0.501 to 0.546), 5/5 finished |
+| traffic | targets_tau3 | 0/5 finished | 0.498 (0.451 to 0.547), 5/5 finished | 0.528 (0.500 to 0.545), 5/5 finished |
+| pm25 | frozen | 0/5 finished | 0.575 (0.481 to 0.674), 5/5 finished | 0.949 (0.911 to 0.972), 5/5 finished |
+| pm25 | tau1 | 0/5 finished | 0.557 (0.523 to 0.582), 5/5 finished | 0.949 (0.911 to 0.972), 5/5 finished |
+| pm25 | targets_tau3 | 0/5 finished | 0.572 (0.481 to 0.671), 5/5 finished | 0.949 (0.911 to 0.972), 5/5 finished |
 
 ### DoTime
 

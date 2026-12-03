@@ -1,0 +1,443 @@
+{
+ "v1_default": {
+  "discovery_wall_s": 14.104032000002917,
+  "discovery_cpu_s": 13.859375,
+  "peak_working_set_mb": 204.496896,
+  "tau_max": 3,
+  "graph": {
+   "precision": 0.9318181818181818,
+   "recall": 1.0,
+   "f1": 0.9647058823529412,
+   "shd": 3,
+   "true_edges": 41,
+   "found_edges": 44,
+   "contemporaneous_found": 2,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 0.8846153846153846,
+   "recall": 1.0,
+   "f1": 0.9387755102040816
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.2015357551545037,
+     "degraded_cooling": 0.20591309406153074
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.14733666666666664,
+     "auroc": 0.8437142857142857
+    },
+    "eval_s": 8.32722599999397
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20154073481226795,
+     "degraded_cooling": 0.20591488095733446
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.14733666666666664,
+     "auroc": 0.8437142857142857
+    },
+    "eval_s": 15.216474000015296
+   }
+  }
+ },
+ "v2_bounded_a01_mcd4": {
+  "discovery_wall_s": 5.294082200009143,
+  "discovery_cpu_s": 5.15625,
+  "peak_working_set_mb": 219.271168,
+  "tau_max": 1,
+  "graph": {
+   "precision": 1.0,
+   "recall": 0.9512195121951219,
+   "f1": 0.975,
+   "shd": 2,
+   "true_edges": 41,
+   "found_edges": 39,
+   "contemporaneous_found": 0,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 1.0,
+   "recall": 0.9130434782608695,
+   "f1": 0.9545454545454545
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.20573031948818202,
+     "degraded_cooling": 0.21012715947497138
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15684541666666665,
+     "auroc": 0.8385714285714285
+    },
+    "eval_s": 8.226546099991538
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20573533083736517,
+     "degraded_cooling": 0.21012896782295123
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15684541666666665,
+     "auroc": 0.8385714285714285
+    },
+    "eval_s": 14.80052990000695
+   }
+  }
+ },
+ "v2_bounded_a01_mcd4_tau3": {
+  "discovery_wall_s": 12.258619400003226,
+  "discovery_cpu_s": 12.0625,
+  "peak_working_set_mb": 219.271168,
+  "tau_max": 3,
+  "graph": {
+   "precision": 0.82,
+   "recall": 1.0,
+   "f1": 0.9010989010989011,
+   "shd": 9,
+   "true_edges": 41,
+   "found_edges": 50,
+   "contemporaneous_found": 1,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 0.7666666666666667,
+   "recall": 1.0,
+   "f1": 0.8679245283018869
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.2014766753372917,
+     "degraded_cooling": 0.20586062741923727
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15039083333333333,
+     "auroc": 0.8437142857142856
+    },
+    "eval_s": 8.577264699997613
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.201482108547665,
+     "degraded_cooling": 0.20586235566621627
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15039083333333333,
+     "auroc": 0.8437142857142856
+    },
+    "eval_s": 15.623219700006302
+   }
+  }
+ },
+ "v2_bounded_a05_mcd4_tau3": {
+  "discovery_wall_s": 22.312545799999498,
+  "discovery_cpu_s": 21.96875,
+  "peak_working_set_mb": 219.271168,
+  "tau_max": 3,
+  "graph": {
+   "precision": 0.6949152542372882,
+   "recall": 1.0,
+   "f1": 0.8200000000000001,
+   "shd": 18,
+   "true_edges": 41,
+   "found_edges": 59,
+   "contemporaneous_found": 6,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 0.6052631578947368,
+   "recall": 1.0,
+   "f1": 0.7540983606557378
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.2015940301486434,
+     "degraded_cooling": 0.20584540087171335
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15021354166666667,
+     "auroc": 0.8452857142857143
+    },
+    "eval_s": 8.36254669999471
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20159946335901668,
+     "degraded_cooling": 0.20584712911869238
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15021354166666667,
+     "auroc": 0.8452857142857143
+    },
+    "eval_s": 15.24979830000666
+   }
+  }
+ },
+ "v2_bounded_a05_mcd4": {
+  "discovery_wall_s": 8.340990500000771,
+  "discovery_cpu_s": 8.25,
+  "peak_working_set_mb": 224.264192,
+  "tau_max": 1,
+  "graph": {
+   "precision": 0.8478260869565217,
+   "recall": 0.9512195121951219,
+   "f1": 0.8965517241379309,
+   "shd": 9,
+   "true_edges": 41,
+   "found_edges": 46,
+   "contemporaneous_found": 7,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 0.75,
+   "recall": 0.9130434782608695,
+   "f1": 0.8235294117647057
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.20573031948818202,
+     "degraded_cooling": 0.21012715947497138
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15684541666666665,
+     "auroc": 0.8385714285714285
+    },
+    "eval_s": 8.214278400002513
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20573533083736517,
+     "degraded_cooling": 0.21012896782295123
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15684541666666665,
+     "auroc": 0.8385714285714285
+    },
+    "eval_s": 15.621845299989218
+   }
+  }
+ },
+ "v2_bounded_a10_mcd4": {
+  "discovery_wall_s": 17.211660899978597,
+  "discovery_cpu_s": 16.921875,
+  "peak_working_set_mb": 224.591872,
+  "tau_max": 1,
+  "graph": {
+   "precision": 0.7090909090909091,
+   "recall": 0.9512195121951219,
+   "f1": 0.8125,
+   "shd": 18,
+   "true_edges": 41,
+   "found_edges": 55,
+   "contemporaneous_found": 13,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 0.5675675675675675,
+   "recall": 0.9130434782608695,
+   "f1": 0.6999999999999998
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.20581028981862826,
+     "degraded_cooling": 0.2098879188839973
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15987645833333333,
+     "auroc": 0.8325714285714285
+    },
+    "eval_s": 7.654689599992707
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20581530116781138,
+     "degraded_cooling": 0.20988972723197713
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15987645833333333,
+     "auroc": 0.8325714285714285
+    },
+    "eval_s": 14.638681699987501
+   }
+  }
+ },
+ "v2_hybrid_a05_mcd2": {
+  "discovery_wall_s": 2.464386400009971,
+  "discovery_cpu_s": 2.4375,
+  "peak_working_set_mb": 224.591872,
+  "tau_max": 1,
+  "graph": {
+   "precision": 0.925,
+   "recall": 0.9024390243902439,
+   "f1": 0.9135802469135802,
+   "shd": 7,
+   "true_edges": 41,
+   "found_edges": 40,
+   "contemporaneous_found": 3,
+   "decoy_linked_to_failure": false
+  },
+  "cross_variable": {
+   "precision": 0.8636363636363636,
+   "recall": 0.8260869565217391,
+   "f1": 0.8444444444444444
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.20855919193226097,
+     "degraded_cooling": 0.2125807220048114
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.16798604166666667,
+     "auroc": 0.8314285714285714
+    },
+    "eval_s": 8.46949400001904
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20856420328144412,
+     "degraded_cooling": 0.21258253035279123
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.16798604166666667,
+     "auroc": 0.8314285714285714
+    },
+    "eval_s": 14.875621599989245
+   }
+  }
+ },
+ "v2_sparse_var": {
+  "discovery_wall_s": 0.453931800002465,
+  "discovery_cpu_s": 0.453125,
+  "peak_working_set_mb": 224.95232,
+  "tau_max": 1,
+  "graph": {
+   "precision": 0.34210526315789475,
+   "recall": 0.9512195121951219,
+   "f1": 0.503225806451613,
+   "shd": 77,
+   "true_edges": 41,
+   "found_edges": 114,
+   "contemporaneous_found": 0,
+   "decoy_linked_to_failure": true
+  },
+  "cross_variable": {
+   "precision": 0.21875,
+   "recall": 0.9130434782608695,
+   "f1": 0.3529411764705882
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.20264830199042924,
+     "degraded_cooling": 0.20714418707244261
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15051583333333335,
+     "auroc": 0.8408571428571429
+    },
+    "eval_s": 7.9788338000071235
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.2026518657096914,
+     "degraded_cooling": 0.20713632085835817
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.15052833333333335,
+     "auroc": 0.8404285714285714
+    },
+    "eval_s": 13.496937500021886
+   }
+  }
+ },
+ "v2_granger_mv": {
+  "discovery_wall_s": 0.22625130001688376,
+  "discovery_cpu_s": 0.21875,
+  "peak_working_set_mb": 224.95232,
+  "tau_max": 1,
+  "graph": {
+   "precision": 0.9069767441860465,
+   "recall": 0.9512195121951219,
+   "f1": 0.9285714285714286,
+   "shd": 6,
+   "true_edges": 41,
+   "found_edges": 43,
+   "contemporaneous_found": 0,
+   "decoy_linked_to_failure": true
+  },
+  "cross_variable": {
+   "precision": 0.84,
+   "recall": 0.9130434782608695,
+   "f1": 0.8749999999999999
+  },
+  "scm": {
+   "scm_v1": {
+    "one_step_mse_z": {
+     "nominal": 0.20247442348578465,
+     "degraded_cooling": 0.20693406314955332
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.147595625,
+     "auroc": 0.8498571428571428
+    },
+    "eval_s": 7.796736399992369
+   },
+   "scm_v2": {
+    "one_step_mse_z": {
+     "nominal": 0.20247943483496778,
+     "degraded_cooling": 0.20693587149753312
+    },
+    "failure_prob": {
+     "n": 120,
+     "prevalence": 0.4166666666666667,
+     "brier": 0.14777083333333335,
+     "auroc": 0.8495714285714284
+    },
+    "eval_s": 15.956543600012083
+   }
+  }
+ }
+}

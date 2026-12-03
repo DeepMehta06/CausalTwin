@@ -1,0 +1,36 @@
+| dataset | config | subset | jobs ok/total | wall s (mean) | peak MB | orientation | AUROC | AUPRC | dir F1 | dir P | dir R | est/true edges |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| medical | granger_mv | folds | 5/5 | 0.1 | 156 | H[i,j]=i->j | 0.536 | 0.383 | 0.170 | 0.667 | 0.098 | 20/133 |
+| medical | granger_mv | folds | 5/5 | 0.1 | 156 | transposed | 0.535 | 0.383 | 0.170 | 0.667 | 0.098 | 20/133 |
+| medical | granger_mv | full | 1/1 | 0.4 | 212 | H[i,j]=i->j | 0.600 | 0.434 | 0.383 | 0.700 | 0.263 | 50/133 |
+| medical | granger_mv | full | 1/1 | 0.4 | 212 | transposed | 0.594 | 0.437 | 0.372 | 0.680 | 0.256 | 50/133 |
+| medical | scalable | folds | 5/5 | 129.1 | 537 | H[i,j]=i->j | 0.564 | 0.400 | 0.121 | 0.626 | 0.068 | 14/133 |
+| medical | scalable | folds | 5/5 | 129.1 | 537 | transposed | 0.565 | 0.406 | 0.124 | 0.618 | 0.069 | 14/133 |
+| medical | scalable | full | 0/1 | – | – | – | timeout | – | – | – | – | – |
+| medical | sparse_var | folds | 5/5 | 1.2 | 174 | H[i,j]=i->j | 0.627 | 0.481 | 0.519 | 0.427 | 0.672 | 213/133 |
+| medical | sparse_var | folds | 5/5 | 1.2 | 174 | transposed | 0.624 | 0.481 | 0.510 | 0.420 | 0.660 | 213/133 |
+| medical | sparse_var | full | 1/1 | 8.1 | 264 | H[i,j]=i->j | 0.665 | 0.496 | 0.539 | 0.373 | 0.970 | 346/133 |
+| medical | sparse_var | full | 1/1 | 8.1 | 264 | transposed | 0.652 | 0.515 | 0.522 | 0.361 | 0.940 | 346/133 |
+| pm25 | granger_mv | folds | 5/5 | 0.4 | 171 | H[i,j]=i->j | 0.544 | 0.325 | 0.232 | 0.390 | 0.167 | 136/318 |
+| pm25 | granger_mv | folds | 5/5 | 0.4 | 171 | transposed | 0.544 | 0.325 | 0.232 | 0.390 | 0.167 | 136/318 |
+| pm25 | granger_mv | full | 1/1 | 4.0 | 274 | H[i,j]=i->j | 0.608 | 0.452 | 0.377 | 0.320 | 0.459 | 456/318 |
+| pm25 | granger_mv | full | 1/1 | 4.0 | 274 | transposed | 0.608 | 0.452 | 0.377 | 0.320 | 0.459 | 456/318 |
+| pm25 | scalable | folds | 5/5 | 122.5 | 439 | H[i,j]=i->j | 0.604 | 0.405 | 0.135 | 0.590 | 0.077 | 43/318 |
+| pm25 | scalable | folds | 5/5 | 122.5 | 439 | transposed | 0.604 | 0.405 | 0.135 | 0.590 | 0.077 | 43/318 |
+| pm25 | scalable | full | 0/1 | – | – | – | timeout | – | – | – | – | – |
+| pm25 | sparse_var | folds | 5/5 | 2.8 | 190 | H[i,j]=i->j | 0.620 | 0.406 | 0.400 | 0.258 | 0.897 | 1107/318 |
+| pm25 | sparse_var | folds | 5/5 | 2.8 | 190 | transposed | 0.620 | 0.406 | 0.400 | 0.258 | 0.897 | 1107/318 |
+| pm25 | sparse_var | full | 1/1 | 70.1 | 291 | H[i,j]=i->j | 0.695 | 0.514 | 0.405 | 0.254 | 1.000 | 1254/318 |
+| pm25 | sparse_var | full | 1/1 | 70.1 | 291 | transposed | 0.695 | 0.514 | 0.405 | 0.254 | 1.000 | 1254/318 |
+| traffic | granger_mv | folds | 5/5 | 0.1 | 156 | H[i,j]=i->j | 0.503 | 0.178 | 0.110 | 0.166 | 0.084 | 31/62 |
+| traffic | granger_mv | folds | 5/5 | 0.1 | 156 | transposed | 0.503 | 0.178 | 0.110 | 0.166 | 0.084 | 31/62 |
+| traffic | granger_mv | full | 1/1 | 0.4 | 212 | H[i,j]=i->j | 0.561 | 0.221 | 0.266 | 0.258 | 0.274 | 66/62 |
+| traffic | granger_mv | full | 1/1 | 0.4 | 212 | transposed | 0.561 | 0.221 | 0.266 | 0.258 | 0.274 | 66/62 |
+| traffic | scalable | folds | 5/5 | 63.4 | 267 | H[i,j]=i->j | 0.495 | 0.202 | 0.074 | 0.232 | 0.045 | 11/62 |
+| traffic | scalable | folds | 5/5 | 63.4 | 267 | transposed | 0.495 | 0.202 | 0.074 | 0.232 | 0.045 | 11/62 |
+| traffic | scalable | full | 1/1 | 321.9 | 274 | H[i,j]=i->j | 0.490 | 0.196 | 0.027 | 0.091 | 0.016 | 11/62 |
+| traffic | scalable | full | 1/1 | 321.9 | 274 | transposed | 0.490 | 0.196 | 0.027 | 0.091 | 0.016 | 11/62 |
+| traffic | sparse_var | folds | 5/5 | 1.1 | 173 | H[i,j]=i->j | 0.535 | 0.197 | 0.288 | 0.171 | 0.916 | 333/62 |
+| traffic | sparse_var | folds | 5/5 | 1.1 | 173 | transposed | 0.535 | 0.197 | 0.288 | 0.171 | 0.916 | 333/62 |
+| traffic | sparse_var | full | 1/1 | 4.3 | 228 | H[i,j]=i->j | 0.572 | 0.240 | 0.280 | 0.163 | 0.984 | 374/62 |
+| traffic | sparse_var | full | 1/1 | 4.3 | 228 | transposed | 0.572 | 0.240 | 0.280 | 0.163 | 0.984 | 374/62 |

@@ -1,0 +1,12 @@
+TE v2_selected ok 39.1 s {'TE': (0.117, 0.288)}
+TE precision ok 10.0 s {'TE': (0.125, 0.3)}
+TE scalable ok 21.3 s {'TE': (0.076, 0.258)}
+TE sparse_var ok 0.3 s {'TE': (0.072, 0.122)}
+TE granger_mv ok 0.1 s {'TE': (0.122, 0.233)}
+TE v2_selected_diff ok 35.0 s {'TE': (0.082, 0.255)}
+UF v2_selected timeout 900.0 s {}
+UF precision ok 92.2 s {'UF': (0.089, 0.246), 'UFIMD': (0.198, 0.36)}
+UF scalable ok 489.6 s {'UF': (0.12, 0.272), 'UFIMD': (0.24, 0.413)}
+UF sparse_var ok 1.3 s {'UF': (0.492, 0.761), 'UFIMD': (0.629, 0.881)}
+UF granger_mv ok 0.1 s {'UF': (0.284, 0.525), 'UFIMD': (0.443, 0.627)}
+UF v2_selected_diff ok 618.9 s {'UF': (0.277, 0.471), 'UFIMD': (0.463, 0.596)}

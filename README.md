@@ -10,7 +10,7 @@ Everything runs offline on a CPU. No API keys. All results shown in the app and 
 
 ## Pitch deck
 
-SNH'26 submission deck in the official format (five sections plus the AI-track checklist; editable PowerPoint with native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Submission.pptx](docs/presentation/CausalTwin-Verified-Submission.pptx). Every number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app.
+SNH'26 submission deck in the official format (five sections plus the AI-track checklist; editable PowerPoint with native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Submission.pptx](docs/presentation/CausalTwin-Verified-Submission.pptx). Every application number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app. Slides 5 and 6 also carry a compact external-validation summary (offline study; production engine V1; experimental V2 is not part of the application), taken from [docs/external-validation.md](docs/external-validation.md) and [docs/causal-engine-v2.md](docs/causal-engine-v2.md).
 
 | | |
 |---|---|
@@ -18,7 +18,7 @@ SNH'26 submission deck in the official format (five sections plus the AI-track c
 | ![Slide 3: solution overview and architecture](docs/presentation/render/s3.png) | ![Slide 4: AI track, working product](docs/presentation/render/s4.png) |
 | ![Slide 5: impact and demo summary](docs/presentation/render/s5.png) | ![Slide 6: AI track checklist](docs/presentation/render/s6.png) |
 
-Rebuild: `python docs/presentation/build_final.py` then `python docs/presentation/make_submission.py` (needs `python-pptx`; assets in `docs/presentation/assets/`). `build_final.py` writes an intermediate `CausalTwin-Verified-Final.pptx` that `make_submission.py` edits into the Submission deck.
+Rebuild: `python docs/presentation/build_final.py` then `python docs/presentation/make_submission.py` (needs `python-pptx`; assets in `docs/presentation/assets/`). `build_final.py` writes an intermediate `CausalTwin-Verified-Final.pptx` that `make_submission.py` edits into the Submission deck. Then run `python docs/presentation/add_external_validation.py` to add the external-validation summary (idempotent).
 
 ## Screenshots
 
@@ -78,6 +78,48 @@ Failure-prediction models say "failure likely" but not what to change. Acting on
 * Calibration on 300 random states: classifier AUROC 0.844, Brier 0.149, ECE 0.046.
 
 These are measurements on a synthetic plant written by the same author as the estimators. See [docs/limitations.md](docs/limitations.md).
+
+## External validation and experimental improvements
+
+Everything above is measured on the project's own simulator. A separate offline study (`external_validation/`, not part of the running application) checked the same pipeline against public benchmarks it was not built on. **The application uses the V1 engine throughout; V2 below is experimental and is not wired into it.**
+
+Full reports: [V1 external validation](docs/external-validation.md) · [V2 research report](docs/causal-engine-v2.md) · V2 protocol [external_validation/v2/PROTOCOL_V2.md](external_validation/v2/PROTOCOL_V2.md) · frozen configuration and hashes [external_validation/v2/frozen_config_v2.json](external_validation/v2/frozen_config_v2.json) · raw results [external_validation/results/](external_validation/results/).
+
+### Production V1 on external benchmarks (released engine, frozen configuration)
+
+| Benchmark | Result | Reading |
+|---|---|---|
+| DoTime (synthetic temporal SCMs, 900 episodes) | lag-resolved edge precision 0.79, recall 0.23, F1 0.35; effect-direction accuracy below a naive regression baseline; 90% intervals cover about 80% | precise but misses roughly half the adjacencies, mostly same-step effects |
+| CIPCaD-Bench, Tennessee Eastman (industrial) | directed F1 0.13 (skeleton F1 0.32) | weak; Lagged-regression Granger scores 0.04 |
+| CIPCaD-Bench, Ultra-Processed Food | directed F1 0.13 (UFIMD reference 0.18) | below Granger (0.29 / 0.43) |
+| CausalTime (medical, traffic, PM2.5) | PCMCI+ did not finish within the limit on any attempted job | scalability limit; baselines only |
+
+### Experimental V2 (feature branch `feature/causal-engine-v2`, not production)
+
+V2 adds adaptive lag selection, bounded and hybrid PCMCI+, a mechanism library with blocked validation, an ensemble over equally plausible orientations of ambiguous same-step edges, interval calibration, and **abstention** when the effect direction is unreliable. All V2 settings were chosen on DoTime development episodes only; the numbers below are on **900 sealed DoTime test episodes** that were not used for any selection (the configuration hash was written before the test run).
+
+| DoTime sealed test | V1 | V2 | NaiveOLS |
+|---|---|---|---|
+| Lag-resolved edge F1 | 0.372 | **0.478** | n/a |
+| Lag-resolved recall (precision) | 0.242 (0.801) | **0.376** (0.656) | n/a |
+| Intervention RMSE | 0.484 | **0.427** | 0.532 |
+| Effect-direction accuracy | 0.593 | **0.703** | 0.770 |
+| 90% interval coverage (median width) | 0.836 (1.04) | **0.908** (1.24) | n/a |
+
+* Paired against V1, RMSE improves by 0.057 (95% CI 0.016 to 0.101) and direction accuracy by 0.110 (0.073 to 0.155).
+* **V2 still has worse effect-direction accuracy than the naive regression baseline** (0.703 vs 0.770); it has better RMSE.
+* Higher recall costs precision (0.801 to 0.656). Calibrated intervals are 19% wider, not just wider.
+* **Abstention is reported with its coverage.** For interventions V2 answers 74% of queries and is correct on 77% of those; for counterfactuals it answers 41% and is correct on 98% of those. These accuracies are on the answered subset only and are not comparable to the full-coverage figures above.
+* Most of the gain is from a higher significance level plus the orientation ensemble; hybrid screening and the richer mechanism library added little on DoTime.
+
+### Disclosed weaknesses
+
+* **Original simulator regression:** the dev-selected V2 setting lowers graph F1 from 0.965 (V1) to 0.812 and SHD rises from 3 to 18; adaptive lag selection picks lag 1 although the plant has lags up to 3, which worsens SCM failure-probability Brier (0.147 to 0.157). This is why V2 is not the production engine.
+* **Industrial and food benchmarks:** V2 does not improve Tennessee Eastman (directed F1 0.12 vs V1 0.13). On Ultra-Processed Food it only reaches Granger's level after differencing the data, a choice made after seeing that dataset, so it is exploratory.
+* **Scalability:** V2's bounded hybrid PCMCI+ finishes CausalTime folds (about 1 to 6 minutes each) but recovers fewer than 10% of true edges, and times out at 600 s on the full medical and PM2.5 datasets. A cheap sparse-VAR ranking runs in seconds but does not beat simple lagged correlation on the medical dataset.
+* **Evidence status:** only the DoTime test split is untouched. TE, UF and CausalTime each offer one dataset, so their results are exploratory with no confidence intervals. No CauseMe data was used. Regime-specific modelling and LPCMCI on small systems were not evaluated. The decision optimizer was not evaluated externally because no benchmark provides controllable variables, costs and targets.
+
+Reproduce (single worker, CPU only; commands and environment in [docs/causal-engine-v2.md](docs/causal-engine-v2.md#reproduction)). The V1 version used by the app is tagged `v1.0-stable`. V2's source modules live only on branch `feature/causal-engine-v2`; this branch keeps its results, documentation and raw artifacts.
 
 ## Quick start (Docker)
 
@@ -198,11 +240,11 @@ Those numbers appear in the app only as labelled spike results. Raw files (`swee
 
 ## Limitations
 
-Synthetic, author-written ground truth; edges are hypotheses; the confounding check has limited power; same-step links are excluded; weaker performance on the held-out regime; many failures have no feasible fix; no demonstrated advantage over SHAP on matched-run success. Full list: [docs/limitations.md](docs/limitations.md).
+Synthetic, author-written ground truth (the external study shows weaker discovery on public benchmarks, see above); edges are hypotheses; the confounding check has limited power; same-step links are excluded; weaker performance on the held-out regime; many failures have no feasible fix; no demonstrated advantage over SHAP on matched-run success. Full list: [docs/limitations.md](docs/limitations.md).
 
 ## Third-party software and data
 
-Tigramite (GPL-3.0) for PCMCI+; scikit-learn, SHAP, NumPy, SciPy, pandas, NetworkX, Numba; FastAPI, Uvicorn, Pydantic; Next.js, React, Tailwind CSS, shadcn/ui, Base UI, `@xyflow/react`, Recharts, GSAP, Lenis, Vanta.js, three.js, Motion; React Bits (`CountUp`, from the React Bits registry); Hanken Grotesk and JetBrains Mono fonts (self-hosted via Fontsource). **No external dataset is used**: all data is generated by the included simulator. No language model or hosted AI service is used at runtime. Development was assisted by an AI coding tool; the author is responsible for explaining the code.
+Tigramite (GPL-3.0) for PCMCI+; scikit-learn, SHAP, NumPy, SciPy, pandas, NetworkX, Numba; FastAPI, Uvicorn, Pydantic; Next.js, React, Tailwind CSS, shadcn/ui, Base UI, `@xyflow/react`, Recharts, GSAP, Lenis, Vanta.js, three.js, Motion; React Bits (`CountUp`, from the React Bits registry); Hanken Grotesk and JetBrains Mono fonts (self-hosted via Fontsource). **The application uses no external dataset**: all data is generated by the included simulator. The offline external-validation study in `external_validation/` uses public benchmarks (DoTime, CIPCaD-Bench, CausalTime) under their own licences, listed in [docs/external-validation.md](docs/external-validation.md). No language model or hosted AI service is used at runtime. Development was assisted by an AI coding tool; the author is responsible for explaining the code.
 
 ## License
 
