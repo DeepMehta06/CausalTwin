@@ -1,0 +1,181 @@
+ Image causaltwin-frontend Building 
+ Image causaltwin-backend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.17kB done
+#1 DONE 0.0s
+
+#2 [backend internal] load build definition from Dockerfile
+#2 transferring dockerfile: 672B 0.0s done
+#2 DONE 0.1s
+
+#3 [frontend internal] load build definition from Dockerfile
+#3 transferring dockerfile: 785B 0.0s done
+#3 DONE 0.1s
+
+#4 [frontend internal] load metadata for docker.io/library/node:22-alpine
+#4 ...
+
+#5 [backend internal] load metadata for docker.io/library/python:3.11-slim
+#5 DONE 2.8s
+
+#4 [frontend internal] load metadata for docker.io/library/node:22-alpine
+#4 DONE 2.9s
+
+#6 [backend internal] load .dockerignore
+#6 transferring context: 89B 0.0s done
+#6 DONE 0.0s
+
+#7 [frontend internal] load .dockerignore
+#7 transferring context: 90B 0.0s done
+#7 DONE 0.0s
+
+#8 [frontend internal] load build context
+#8 DONE 0.0s
+
+#9 [backend internal] load build context
+#9 transferring context: 195.30kB 0.0s done
+#9 DONE 0.1s
+
+#10 [frontend deps 1/4] FROM docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+#10 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a
+#10 resolve docker.io/library/node:22-alpine@sha256:1314fb30ec37592d5845e5a160d522c0e680972aa534549940b8d73bde88481a 0.1s done
+#10 DONE 0.1s
+
+#11 [backend 1/7] FROM docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
+#11 resolve docker.io/library/python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 0.1s done
+#11 DONE 0.1s
+
+#12 [backend 3/7] RUN apt-get update && apt-get install -y --no-install-recommends curl && rm -rf /var/lib/apt/lists/*
+#12 CACHED
+
+#13 [backend 4/7] COPY requirements.txt .
+#13 CACHED
+
+#14 [backend 2/7] WORKDIR /app
+#14 CACHED
+
+#15 [backend 5/7] RUN pip install --no-cache-dir -r requirements.txt
+#15 CACHED
+
+#8 [frontend internal] load build context
+#8 transferring context: 38.54kB 0.0s done
+#8 DONE 0.1s
+
+#16 [frontend deps 3/4] COPY package.json package-lock.json ./
+#16 CACHED
+
+#17 [frontend deps 2/4] WORKDIR /app
+#17 CACHED
+
+#18 [frontend deps 4/4] RUN npm ci
+#18 CACHED
+
+#19 [frontend build 3/5] COPY --from=deps /app/node_modules ./node_modules
+#19 CACHED
+
+#20 [backend 6/7] COPY causaltwin ./causaltwin
+#20 DONE 0.1s
+
+#21 [frontend build 4/5] COPY . .
+#21 DONE 0.2s
+
+#22 [backend 7/7] COPY seed ./seed
+#22 DONE 0.1s
+
+#23 [backend] exporting to image
+#23 exporting layers
+#23 exporting layers 0.3s done
+#23 exporting manifest sha256:7e84664626e37f3803b26ea130062139b203a686aa4ddd6ebbf69f8b97142e97 0.0s done
+#23 exporting config sha256:b7ba74e7ef2d50a4dac4c6ebbc3b23742e0ad1a38556138c29bb6f7ad7f41aa3 0.0s done
+#23 exporting attestation manifest sha256:f926f7db8e1c1cb2457ee5019e3421b52093157f92bb0210c6dbd0a30227be55
+#23 exporting attestation manifest sha256:f926f7db8e1c1cb2457ee5019e3421b52093157f92bb0210c6dbd0a30227be55 0.1s done
+#23 exporting manifest list sha256:06e06fa34ff04d656dc03990e2e6179fe22514afbf7971fdb778c22f905628c8 0.0s done
+#23 naming to docker.io/library/causaltwin-backend:latest
+#23 naming to docker.io/library/causaltwin-backend:latest done
+#23 unpacking to docker.io/library/causaltwin-backend:latest 0.1s done
+#23 DONE 0.7s
+
+#24 [frontend build 5/5] RUN npm run build
+#24 ...
+
+#25 [backend] resolving provenance for metadata file
+#25 DONE 0.0s
+
+#24 [frontend build 5/5] RUN npm run build
+#24 1.303 
+#24 1.303 > frontend@0.1.0 build
+#24 1.303 > next build
+#24 1.303 
+#24 1.970 ▲ Next.js 16.4.6 (Turbopack)
+#24 2.097 ✓ Running next.config.ts took 126ms
+#24 2.111 
+#24 2.146   Creating an optimized production build ...
+#24 9.384 ✓ Compiled successfully in 7.2s
+#24 9.387   Running TypeScript ...
+#24 15.10   Finished TypeScript in 5.7s ...
+#24 15.10   Collecting page data using 5 workers ...
+#24 15.77   Generating static pages using 5 workers (0/4) ...
+#24 16.39   Generating static pages using 5 workers (1/4) 
+#24 16.43   Generating static pages using 5 workers (2/4) 
+#24 16.43   Generating static pages using 5 workers (3/4) 
+#24 16.43 ✓ Generating static pages using 5 workers (4/4) in 660ms
+#24 16.44   Finalizing page optimization ...
+#24 16.59 
+#24 16.59 Route (app)
+#24 16.59 ┌ ○ /
+#24 16.59 └ ○ /_not-found
+#24 16.59 
+#24 16.59 
+#24 16.59 ○  (Static)  prerendered as static content
+#24 16.59 
+#24 16.66 npm notice
+#24 16.66 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#24 16.66 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#24 16.66 npm notice To update run: npm install -g npm@12.2.3
+#24 16.66 npm notice
+#24 DONE 16.8s
+
+#17 [frontend deps 2/4] WORKDIR /app
+#17 CACHED
+
+#26 [frontend run 3/5] COPY --from=build /app/.next/standalone ./
+#26 DONE 0.3s
+
+#27 [frontend run 4/5] COPY --from=build /app/.next/static ./.next/static
+#27 DONE 0.1s
+
+#28 [frontend run 5/5] COPY --from=build /app/public ./public
+#28 DONE 0.1s
+
+#29 [frontend] exporting to image
+#29 exporting layers
+#29 exporting layers 2.1s done
+#29 exporting manifest sha256:4455cdc92134c655864751e1e0d7325ea99516c8aeb77440db8a4c663af51491 0.0s done
+#29 exporting config sha256:eaa807d9a8c15b499b196d12c4b4e09819a9ab8ae07b98b717d280ce89a256b0 0.0s done
+#29 exporting attestation manifest sha256:da2654cc2c2c664295fb51ca9353c15b6da4435586cb0bb74faa54a43144ee98
+#29 exporting attestation manifest sha256:da2654cc2c2c664295fb51ca9353c15b6da4435586cb0bb74faa54a43144ee98 0.1s done
+#29 exporting manifest list sha256:5c18829d2da18830149680fc8558c4aec4389a68158c80cf7b42230299162dfc 0.0s done
+#29 naming to docker.io/library/causaltwin-frontend:latest
+#29 naming to docker.io/library/causaltwin-frontend:latest done
+#29 unpacking to docker.io/library/causaltwin-frontend:latest
+#29 unpacking to docker.io/library/causaltwin-frontend:latest 0.6s done
+#29 DONE 2.9s
+
+#30 [frontend] resolving provenance for metadata file
+#30 DONE 0.0s
+ Image causaltwin-frontend Built 
+ Image causaltwin-backend Built 
+ Network causaltwin_default Creating 
+ Network causaltwin_default Created 
+ Volume causaltwin_causaltwin-data Creating 
+ Volume causaltwin_causaltwin-data Created 
+ Container causaltwin-backend-1 Creating 
+ Container causaltwin-backend-1 Created 
+ Container causaltwin-frontend-1 Creating 
+ Container causaltwin-frontend-1 Created 
+ Container causaltwin-backend-1 Starting 
+ Container causaltwin-backend-1 Started 
+ Container causaltwin-backend-1 Waiting 
+ Container causaltwin-backend-1 Healthy 
+ Container causaltwin-frontend-1 Starting 
+ Container causaltwin-frontend-1 Started 

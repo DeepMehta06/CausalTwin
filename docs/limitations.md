@@ -30,3 +30,7 @@ Read these before relying on any result.
 ## Not built
 
 Real-plant data, multi-failure modes, actuation scheduling, graph-uncertainty propagation, a second held-out regime, authentication, and a recorded demo video (a script is in `demo-script.md`).
+
+## External validation
+
+The external-validation study found weaker discovery on public benchmarks than on this project's own simulator (Tennessee Eastman directed F1 0.13; PCMCI+ did not finish on CausalTime within the limit), an experimental V2 engine that improves DoTime held-out metrics but regresses on the original simulator, and unresolved scalability limits. See [external-validation.md](external-validation.md) and [causal-engine-v2.md](causal-engine-v2.md).
