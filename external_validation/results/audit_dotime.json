@@ -1,0 +1,113 @@
+{
+ "true_observed_nonself_edges_by_lag": {
+  "0": 1400,
+  "1": 500
+ },
+ "pcmci_recall_by_edge_type": {
+  "lag0": {
+   "n": 1400,
+   "found_exact": 223,
+   "found_dir_pair": 326,
+   "missed": 623,
+   "found_unoriented": 411,
+   "found_reversed": 40
+  },
+  "lag1+": {
+   "n": 500,
+   "missed": 221,
+   "found_unoriented": 40,
+   "found_exact": 209,
+   "found_dir_pair": 234,
+   "found_reversed": 5
+  }
+ },
+ "max_true_lag": 1,
+ "structures": {
+  "bi_variate": {
+   "n": 100,
+   "hidden_vars": 0,
+   "obs_vars": 200
+  },
+  "back_door": {
+   "n": 100,
+   "hidden_vars": 0,
+   "obs_vars": 300
+  },
+  "observed_confounder": {
+   "n": 100,
+   "hidden_vars": 0,
+   "obs_vars": 300
+  },
+  "mediator": {
+   "n": 100,
+   "hidden_vars": 0,
+   "obs_vars": 300
+  },
+  "front_door": {
+   "n": 100,
+   "hidden_vars": 100,
+   "obs_vars": 300
+  },
+  "confounder_mediator": {
+   "n": 100,
+   "hidden_vars": 0,
+   "obs_vars": 400
+  },
+  "instrumental_variable": {
+   "n": 100,
+   "hidden_vars": 100,
+   "obs_vars": 300
+  },
+  "unobserved_confounder": {
+   "n": 100,
+   "hidden_vars": 100,
+   "obs_vars": 200
+  },
+  "bow_graph": {
+   "n": 100,
+   "hidden_vars": 100,
+   "obs_vars": 200
+  }
+ },
+ "effect_episode_diagnosis": {
+  "scored": 313,
+  "scored_direct_effect_lag0_only": 245,
+  "frozen_int_wrong_sign": 146,
+  "frozen_cf_zero_effect": 311,
+  "frozen_cf_zero_effect_when_lag0_only": 245,
+  "lag0_int_right_sign": 189,
+  "lag0_cf_right_sign": 63,
+  "lag0_int_wrong_sign": 124,
+  "lag0_cf_zero_effect": 249,
+  "lag0_cf_zero_effect_when_lag0_only": 191,
+  "frozen_int_right_sign": 167,
+  "lag0_cf_wrong_sign": 1,
+  "frozen_cf_right_sign": 2
+ },
+ "query_offset_zero_share": 0.8888888888888888,
+ "interval_diagnosis": {
+  "frozen": {
+   "n": 900,
+   "coverage": 0.8011111111111111,
+   "miss_below": 0.07666666666666666,
+   "miss_above": 0.12222222222222222,
+   "median_width": 1.0556062279440381,
+   "median_abs_err": 0.2866743904035607,
+   "mean_err_bias": 0.04815116019705491
+  },
+  "lag0": {
+   "n": 900,
+   "coverage": 0.8111111111111111,
+   "miss_below": 0.07555555555555556,
+   "miss_above": 0.11333333333333333,
+   "median_width": 1.0415725678194012,
+   "median_abs_err": 0.2771709883460945,
+   "mean_err_bias": 0.03865155425897055
+  }
+ },
+ "recall_directed_pair_by_n_obs_vars": {
+  "2": 0.2,
+  "3": 0.3263333333333333,
+  "4": 0.255
+ }
+}

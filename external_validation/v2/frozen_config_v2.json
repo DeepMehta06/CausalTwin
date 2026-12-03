@@ -1,0 +1,61 @@
+{
+ "frozen_at": "2026-12-03T12:52:46+05:30",
+ "note": "written after development on DoTime dev (540 episodes) and before any sealed test, TE, UF or CausalTime V2 result",
+ "selected_config": "v2_candidate",
+ "selected_on": "DoTime dev split only (episode indices 100 to 159 of each structure)",
+ "discovery": {
+  "mode": "bounded PCMCI+",
+  "tau_max": "auto (pooled VAR BIC, cap 3)",
+  "alpha": 0.1,
+  "max_conds_dim": 4,
+  "ci_test": "parcorr"
+ },
+ "scm": {
+  "library": [
+   "linear",
+   "ridge",
+   "enet",
+   "quad"
+  ],
+  "selection": "expanding-window blocked CV, one-standard-error rule",
+  "graph_ensemble_max": 6,
+  "bootstrap_refits": 8
+ },
+ "calibration_from_dev": {
+  "config": "v2_candidate",
+  "n_dev": 540,
+  "interval_scale_kappa": 1.1734993786357097,
+  "cf_halfwidth": 0.43494310379028334,
+  "abstention_int": {
+   "sign_agreement": 0.8,
+   "min_effect_sd": 0.4,
+   "answer_rate": 0.7029702970297029,
+   "accuracy_answered": 0.7535211267605634,
+   "accuracy_all": 0.7079207920792079
+  },
+  "abstention_cf": {
+   "sign_agreement": 0.8,
+   "min_effect_sd": 0.1,
+   "answer_rate": 0.4207920792079208,
+   "accuracy_answered": 0.9764705882352941,
+   "accuracy_all": 0.7227722772277227
+  }
+ },
+ "ablation_chain_on_test": [
+  "v1",
+  "v1_tauauto",
+  "bounded_a10",
+  "scmv2_v1disc",
+  "v2_candidate"
+ ],
+ "test_split": "DoTime indices 600 to 699 of each structure (900 episodes)",
+ "sha256": {
+  "backend/causaltwin/discovery_v2.py": "0604bd9a68a299c19a174f20d0090172b6fbd25b56a8b554e737e245f643760b",
+  "backend/causaltwin/scm_v2.py": "3da05cccf2cb7b98ed2406195806accf2dd616c78dcd014b26286ef64fc96f9b",
+  "backend/causaltwin/effects_v2.py": "035ab22935f92e2a9e0a5e93f5ee7422463632bdb7ea3e9091adb507e034262d",
+  "external_validation/v2/configs_v2.py": "02d088ffb69bfdff0aa1ad259e9ebe4281acf0db5dc5283a1fcc9d684b836a3d",
+  "external_validation/v2/calibration_v2.json": "be525369b679148e4f21d286f6cefb698ca6e65e6001abbed4de1e593e19c84b",
+  "external_validation/v2/run_dotime_v2.py": "f6a7d3ea7212e4cfe22c9244c6bad14c23e8e3f67f3efbdc663f0ddea6dcb524",
+  "external_validation/v2/analyze_dotime_v2.py": "f3a456069a2eddeb4973a19cd5ef54b2ad55cb9cd1a2eefb43bd843e17c5f357"
+ }
+}

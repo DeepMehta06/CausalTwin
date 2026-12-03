@@ -1,0 +1,16 @@
+v1 dev new 540 total 540 s 10.3
+v1_tauauto dev new 540 total 540 s 10.5
+bounded_a01 dev new 540 total 540 s 6.3
+bounded_a05 dev new 540 total 540 s 8.1
+bounded_a10 dev new 540 total 540 s 8.9
+hybrid_a05 dev new 540 total 540 s 9.5
+sparsevar dev new 540 total 540 s 3.0
+granger_mv dev new 540 total 540 s 1.8
+scmv2_v1disc dev new 540 total 540 s 180.2
+scmv2_a05 dev new 540 total 540 s 228.2
+scmv2_a10 dev new 540 total 540 s 193.3
+scmv2_hybrid dev new 540 total 540 s 165.0
+scmv2_a05_nograph dev new 540 total 540 s 110.4
+scmv2_a05_linear dev new 540 total 540 s 139.6
+scmv2_a05_gam dev new 540 total 540 s 298.8
+scmv2_a05_gbm dev new 540 total 540 s 297.3
