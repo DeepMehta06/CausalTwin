@@ -1,0 +1,10 @@
+v1_default
+v2_bounded_a01_mcd4
+v2_bounded_a01_mcd4_tau3
+v2_bounded_a05_mcd4_tau3
+v2_bounded_a05_mcd4
+v2_bounded_a10_mcd4
+v2_hybrid_a05_mcd2
+v2_sparse_var
+v2_granger_mv
+wrote C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\results\v2\regress_simulator.json

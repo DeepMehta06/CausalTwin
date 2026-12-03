@@ -57,5 +57,17 @@
   "external_validation/v2/calibration_v2.json": "be525369b679148e4f21d286f6cefb698ca6e65e6001abbed4de1e593e19c84b",
   "external_validation/v2/run_dotime_v2.py": "f6a7d3ea7212e4cfe22c9244c6bad14c23e8e3f67f3efbdc663f0ddea6dcb524",
   "external_validation/v2/analyze_dotime_v2.py": "f3a456069a2eddeb4973a19cd5ef54b2ad55cb9cd1a2eefb43bd843e17c5f357"
- }
+ },
+ "post_test_edits": [
+  {
+   "recorded_at": "2026-12-03T15:07:40+05:30",
+   "file": "backend/causaltwin/discovery_v2.py",
+   "sha256_after": "ba4927033e3c9a8c03fc1ba74280510861597973b75c8c37bda48f814c636d67",
+   "changes": [
+    "added optional max_contemp (contemporaneous-degree budget, default None); needed because unrestricted contemporaneous screening made CausalTime-scale hybrid runs intractable",
+    "PRESETS updated to dev-selected values: balanced = bounded alpha 0.10 max_conds_dim 4; scalable = hybrid alpha 0.05 max_conds_dim 2 tau_cap 3 max_parents 4 max_contemp 3"
+   ],
+   "effect_on_sealed_test": "none: the sealed DoTime run used configs_v2.py configurations with max_contemp=None and did not read PRESETS; original hashes above are kept unchanged as the pre-test record"
+  }
+ ]
 }

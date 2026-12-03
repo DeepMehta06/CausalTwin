@@ -37,14 +37,15 @@ class DiscoveryConfigV2:
     ci_test: str = "parcorr"
     force_autoregressive: bool = True
     max_parents: int | None = None
+    max_contemp: int | None = None
     stack_segments: bool | str = "auto"
     domain: DomainKnowledge = field(default_factory=lambda: DomainKnowledge(forbid_outgoing_from=[]))
 
 
 PRESETS: dict[str, DiscoveryConfigV2] = {
     "precision": DiscoveryConfigV2(mode="bounded", alpha=0.01, max_conds_dim=4),
-    "balanced": DiscoveryConfigV2(mode="bounded", alpha=0.05, max_conds_dim=4),
-    "scalable": DiscoveryConfigV2(mode="hybrid", alpha=0.05, max_conds_dim=2, tau_cap=3),
+    "balanced": DiscoveryConfigV2(mode="bounded", alpha=0.10, max_conds_dim=4),
+    "scalable": DiscoveryConfigV2(mode="hybrid", alpha=0.05, max_conds_dim=2, tau_cap=3, max_parents=4, max_contemp=3),
 }
 
 
@@ -133,7 +134,7 @@ def screen_candidates(segs: list[np.ndarray], tau: int, cfg: DiscoveryConfigV2) 
         r = (resid - resid.mean(0)) / (resid.std(0) + 1e-12)
         for j in range(v):
             others = [i for i in range(v) if i != j]
-            sel = _lasso_support(r[:, others], r[:, j], cfg.screen_criterion)
+            sel = _lasso_support(r[:, others], r[:, j], cfg.screen_criterion, None, cfg.max_contemp)
             for k, i in enumerate(others):
                 if sel[k]:
                     contemp[i, j] = contemp[j, i] = True
