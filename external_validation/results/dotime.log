@@ -1,0 +1,49 @@
+900 episodes {'bi_variate': 100, 'back_door': 100, 'observed_confounder': 100, 'mediator': 100, 'front_door': 100, 'confounder_mediator': 100, 'instrumental_variable': 100, 'unobserved_confounder': 100, 'bow_graph': 100}
+[Parallel(n_jobs=20)]: Using backend LokyBackend with 20 concurrent workers.
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\.venv\Lib\site-packages\tigramite\data_processing.py:312: UserWarning: In analysis mode 'multiple'. There is just a single dataset, is this as intended?'
+  warnings.warn("In analysis mode 'multiple'. There is just a "\
+[Parallel(n_jobs=20)]: Done  32 tasks      | elapsed:    6.4s
+[Parallel(n_jobs=20)]: Done 122 tasks      | elapsed:    6.9s
+[Parallel(n_jobs=20)]: Done 316 tasks      | elapsed:    8.0s
+[Parallel(n_jobs=20)]: Done 640 tasks      | elapsed:    9.9s
+[Parallel(n_jobs=20)]: Done 900 out of 900 | elapsed:   10.7s finished
+workers done 10.8 s
+saved C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\results\dotime_episodes.jsonl 900

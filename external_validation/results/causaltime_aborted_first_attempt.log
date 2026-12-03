@@ -1,0 +1,3 @@
+medical {'samples': 480, 'steps': 40, 'channels': 40, 'targets_N': 20, 'gt_edges_offdiag': 133, 'gt_diag': 20, 'nature': 'generative model fitted to real data; ground-truth graph by construction (semi-synthetic)'}
+
+[2026-12-01 23:25 IST] Aborted by the analyst after ~2 h 25 min without the first dataset finishing: the all-channel, tau_max=3 frozen PCMCI+ run did not terminate. Probes: TE (31 vars, 1499 rows) takes 44 s; medical on 8 samples had not finished after 9 min. Replaced by a per-job timeout design (run_causaltime.py).

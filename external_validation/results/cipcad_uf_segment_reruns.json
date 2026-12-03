@@ -1,0 +1,1105 @@
+{
+ "procedure": "random 70% of the 89 UF segments, 10 reruns, seeds 1000..1009",
+ "reruns": [
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.24,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.11111111111111109,
+     "skel_precision": 0.4666666666666667,
+     "skel_recall": 0.1686746987951807,
+     "skel_f1": 0.24778761061946902,
+     "SHD": 95
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6209677419354839,
+     "skel_recall": 0.927710843373494,
+     "skel_f1": 0.7439613526570048,
+     "SHD": 130
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7,
+     "skel_recall": 0.25301204819277107,
+     "skel_f1": 0.3716814159292035,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.25,
+     "dir_recall": 0.18072289156626506,
+     "dir_f1": 0.20979020979020976,
+     "skel_precision": 0.6,
+     "skel_recall": 0.3614457831325301,
+     "skel_f1": 0.4511278195488722,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.32,
+     "dir_recall": 0.0963855421686747,
+     "dir_f1": 0.14814814814814814,
+     "skel_precision": 0.6363636363636364,
+     "skel_recall": 0.1686746987951807,
+     "skel_f1": 0.26666666666666666,
+     "SHD": 83
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.22058823529411764,
+     "skel_f1": 0.3240499739718896,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.09191176470588236
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.6,
+     "dir_recall": 0.11278195488721804,
+     "dir_f1": 0.18987341772151897,
+     "skel_precision": 0.8333333333333334,
+     "skel_recall": 0.23148148148148148,
+     "skel_f1": 0.3623188405797101,
+     "SHD": 100
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.8064516129032258,
+     "skel_recall": 0.9259259259259259,
+     "skel_f1": 0.8620689655172414,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.9333333333333333,
+     "skel_recall": 0.25925925925925924,
+     "skel_f1": 0.40579710144927533,
+     "SHD": 110
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.5666666666666667,
+     "dir_recall": 0.2556390977443609,
+     "dir_f1": 0.35233160621761656,
+     "skel_precision": 0.88,
+     "skel_recall": 0.4074074074074074,
+     "skel_f1": 0.5569620253164557,
+     "SHD": 89
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.68,
+     "dir_recall": 0.12781954887218044,
+     "dir_f1": 0.21518987341772153,
+     "skel_precision": 0.9090909090909091,
+     "skel_recall": 0.18518518518518517,
+     "skel_f1": 0.30769230769230765,
+     "SHD": 96
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.22058823529411764,
+     "skel_f1": 0.3452685421994885,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.09191176470588236
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.2,
+     "dir_recall": 0.04819277108433735,
+     "dir_f1": 0.07766990291262137,
+     "skel_precision": 0.36363636363636365,
+     "skel_recall": 0.0963855421686747,
+     "skel_f1": 0.15238095238095242,
+     "SHD": 95
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.608,
+     "skel_recall": 0.9156626506024096,
+     "skel_f1": 0.7307692307692307,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6363636363636364,
+     "skel_recall": 0.1686746987951807,
+     "skel_f1": 0.26666666666666666,
+     "SHD": 91
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.24074074074074073,
+     "dir_recall": 0.1566265060240964,
+     "dir_f1": 0.1897810218978102,
+     "skel_precision": 0.5714285714285714,
+     "skel_recall": 0.2891566265060241,
+     "skel_f1": 0.38399999999999995,
+     "SHD": 93
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.3,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.11650485436893204,
+     "skel_precision": 0.5,
+     "skel_recall": 0.10843373493975904,
+     "skel_f1": 0.1782178217821782,
+     "SHD": 86
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.16176470588235295,
+     "skel_f1": 0.2557422969187675,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.07352941176470588
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.7,
+     "dir_recall": 0.10526315789473684,
+     "dir_f1": 0.1830065359477124,
+     "skel_precision": 0.8181818181818182,
+     "skel_recall": 0.16666666666666666,
+     "skel_f1": 0.2769230769230769,
+     "SHD": 101
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.8,
+     "skel_recall": 0.9259259259259259,
+     "skel_f1": 0.8583690987124465,
+     "SHD": 133
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.2037037037037037,
+     "skel_f1": 0.3384615384615384,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.5555555555555556,
+     "dir_recall": 0.22556390977443608,
+     "dir_f1": 0.320855614973262,
+     "skel_precision": 0.8571428571428571,
+     "skel_recall": 0.3333333333333333,
+     "skel_f1": 0.48,
+     "SHD": 94
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.75,
+     "dir_recall": 0.11278195488721804,
+     "dir_f1": 0.19607843137254902,
+     "skel_precision": 0.8888888888888888,
+     "skel_recall": 0.14814814814814814,
+     "skel_f1": 0.25396825396825395,
+     "SHD": 97
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.16176470588235295,
+     "skel_f1": 0.2687782805429864,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.07352941176470588
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.16666666666666666,
+     "dir_recall": 0.04819277108433735,
+     "dir_f1": 0.07476635514018691,
+     "skel_precision": 0.42857142857142855,
+     "skel_recall": 0.14457831325301204,
+     "skel_f1": 0.21621621621621623,
+     "SHD": 98
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.616,
+     "skel_recall": 0.927710843373494,
+     "skel_f1": 0.7403846153846153,
+     "SHD": 131
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6785714285714286,
+     "skel_recall": 0.2289156626506024,
+     "skel_f1": 0.34234234234234234,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.21739130434782608,
+     "dir_recall": 0.12048192771084337,
+     "dir_f1": 0.15503875968992245,
+     "skel_precision": 0.6756756756756757,
+     "skel_recall": 0.30120481927710846,
+     "skel_f1": 0.4166666666666667,
+     "SHD": 89
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.20833333333333334,
+     "dir_recall": 0.060240963855421686,
+     "dir_f1": 0.09345794392523364,
+     "skel_precision": 0.7,
+     "skel_recall": 0.1686746987951807,
+     "skel_f1": 0.27184466019417475,
+     "SHD": 85
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.20588235294117646,
+     "skel_f1": 0.3078961314255432,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.08823529411764706
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.5833333333333334,
+     "dir_recall": 0.10526315789473684,
+     "dir_f1": 0.178343949044586,
+     "skel_precision": 0.8214285714285714,
+     "skel_recall": 0.21296296296296297,
+     "skel_f1": 0.3382352941176471,
+     "SHD": 103
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.808,
+     "skel_recall": 0.9351851851851852,
+     "skel_f1": 0.8669527896995709,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.25925925925925924,
+     "skel_f1": 0.4117647058823529,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.4782608695652174,
+     "dir_recall": 0.16541353383458646,
+     "dir_f1": 0.24581005586592178,
+     "skel_precision": 0.8918918918918919,
+     "skel_recall": 0.3055555555555556,
+     "skel_f1": 0.4551724137931035,
+     "SHD": 98
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.5416666666666666,
+     "dir_recall": 0.09774436090225563,
+     "dir_f1": 0.16560509554140126,
+     "skel_precision": 0.95,
+     "skel_recall": 0.17592592592592593,
+     "skel_f1": 0.29687500000000006,
+     "SHD": 100
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.20588235294117646,
+     "skel_f1": 0.3269896193771626,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.08823529411764706
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.2631578947368421,
+     "dir_recall": 0.060240963855421686,
+     "dir_f1": 0.0980392156862745,
+     "skel_precision": 0.391304347826087,
+     "skel_recall": 0.10843373493975904,
+     "skel_f1": 0.169811320754717,
+     "SHD": 93
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.5916666666666667,
+     "skel_recall": 0.8554216867469879,
+     "skel_f1": 0.6995073891625616,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6956521739130435,
+     "skel_recall": 0.1927710843373494,
+     "skel_f1": 0.30188679245283023,
+     "SHD": 90
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.30612244897959184,
+     "dir_recall": 0.18072289156626506,
+     "dir_f1": 0.22727272727272724,
+     "skel_precision": 0.625,
+     "skel_recall": 0.30120481927710846,
+     "skel_f1": 0.40650406504065045,
+     "SHD": 86
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.3157894736842105,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.1176470588235294,
+     "skel_precision": 0.5882352941176471,
+     "skel_recall": 0.12048192771084337,
+     "skel_f1": 0.19999999999999996,
+     "SHD": 85
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.16911764705882354,
+     "skel_f1": 0.26484461709211987,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.06985294117647059
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.5789473684210527,
+     "dir_recall": 0.08270676691729323,
+     "dir_f1": 0.14473684210526316,
+     "skel_precision": 0.7391304347826086,
+     "skel_recall": 0.1574074074074074,
+     "skel_f1": 0.2595419847328244,
+     "SHD": 105
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7916666666666666,
+     "skel_recall": 0.8796296296296297,
+     "skel_f1": 0.8333333333333333,
+     "SHD": 133
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.21296296296296297,
+     "skel_f1": 0.3511450381679389,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.6122448979591837,
+     "dir_recall": 0.22556390977443608,
+     "dir_f1": 0.32967032967032966,
+     "skel_precision": 0.875,
+     "skel_recall": 0.32407407407407407,
+     "skel_f1": 0.472972972972973,
+     "SHD": 91
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.6842105263157895,
+     "dir_recall": 0.09774436090225563,
+     "dir_f1": 0.17105263157894735,
+     "skel_precision": 0.9411764705882353,
+     "skel_recall": 0.14814814814814814,
+     "skel_f1": 0.256,
+     "SHD": 98
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.16911764705882354,
+     "skel_f1": 0.27885047148630443,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.06985294117647059
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.4117647058823529,
+     "dir_recall": 0.08433734939759036,
+     "dir_f1": 0.13999999999999999,
+     "skel_precision": 0.3333333333333333,
+     "skel_recall": 0.0963855421686747,
+     "skel_f1": 0.14953271028037382,
+     "SHD": 93
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6129032258064516,
+     "skel_recall": 0.9156626506024096,
+     "skel_f1": 0.7342995169082126,
+     "SHD": 131
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.8333333333333334,
+     "skel_recall": 0.24096385542168675,
+     "skel_f1": 0.37383177570093457,
+     "SHD": 87
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.234375,
+     "dir_recall": 0.18072289156626506,
+     "dir_f1": 0.2040816326530612,
+     "skel_precision": 0.5833333333333334,
+     "skel_recall": 0.3373493975903614,
+     "skel_f1": 0.42748091603053434,
+     "SHD": 95
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.17647058823529413,
+     "dir_recall": 0.03614457831325301,
+     "dir_f1": 0.06,
+     "skel_precision": 0.5714285714285714,
+     "skel_recall": 0.0963855421686747,
+     "skel_f1": 0.16494845360824745,
+     "SHD": 87
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.17647058823529413,
+     "skel_f1": 0.27377680043980207,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.0625
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.7647058823529411,
+     "dir_recall": 0.09774436090225563,
+     "dir_f1": 0.17333333333333334,
+     "skel_precision": 0.8333333333333334,
+     "skel_recall": 0.18518518518518517,
+     "skel_f1": 0.303030303030303,
+     "SHD": 100
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.8064516129032258,
+     "skel_recall": 0.9259259259259259,
+     "skel_f1": 0.8620689655172414,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.2222222222222222,
+     "skel_f1": 0.3636363636363636,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.5625,
+     "dir_recall": 0.2706766917293233,
+     "dir_f1": 0.3654822335025381,
+     "skel_precision": 0.875,
+     "skel_recall": 0.3888888888888889,
+     "skel_f1": 0.5384615384615385,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.5882352941176471,
+     "dir_recall": 0.07518796992481203,
+     "dir_f1": 0.13333333333333333,
+     "skel_precision": 0.9285714285714286,
+     "skel_recall": 0.12037037037037036,
+     "skel_f1": 0.21311475409836064,
+     "SHD": 102
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.17647058823529413,
+     "skel_f1": 0.2887700534759359,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.0625
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.23076923076923078,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.11009174311926605,
+     "skel_precision": 0.3548387096774194,
+     "skel_recall": 0.13253012048192772,
+     "skel_f1": 0.1929824561403509,
+     "SHD": 98
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6,
+     "skel_recall": 0.9036144578313253,
+     "skel_f1": 0.7211538461538461,
+     "SHD": 133
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6774193548387096,
+     "skel_recall": 0.25301204819277107,
+     "skel_f1": 0.368421052631579,
+     "SHD": 93
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.2857142857142857,
+     "dir_recall": 0.21686746987951808,
+     "dir_f1": 0.2465753424657534,
+     "skel_precision": 0.6470588235294118,
+     "skel_recall": 0.39759036144578314,
+     "skel_f1": 0.49253731343283585,
+     "SHD": 87
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.23076923076923078,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.11009174311926605,
+     "skel_precision": 0.6666666666666666,
+     "skel_recall": 0.1927710843373494,
+     "skel_f1": 0.29906542056074764,
+     "SHD": 85
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.22794117647058823,
+     "skel_f1": 0.33191434468524256,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.09558823529411764
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.7307692307692307,
+     "dir_recall": 0.14285714285714285,
+     "dir_f1": 0.23899371069182387,
+     "skel_precision": 0.8387096774193549,
+     "skel_recall": 0.24074074074074073,
+     "skel_f1": 0.3741007194244604,
+     "SHD": 97
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.784,
+     "skel_recall": 0.9074074074074074,
+     "skel_f1": 0.8412017167381974,
+     "SHD": 135
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.28703703703703703,
+     "skel_f1": 0.4460431654676259,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.5873015873015873,
+     "dir_recall": 0.2781954887218045,
+     "dir_f1": 0.3775510204081633,
+     "skel_precision": 0.9019607843137255,
+     "skel_recall": 0.42592592592592593,
+     "skel_f1": 0.5786163522012578,
+     "SHD": 86
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.5384615384615384,
+     "dir_recall": 0.10526315789473684,
+     "dir_f1": 0.1761006289308176,
+     "skel_precision": 0.9166666666666666,
+     "skel_recall": 0.2037037037037037,
+     "skel_f1": 0.3333333333333333,
+     "SHD": 98
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.22794117647058823,
+     "skel_f1": 0.35421074904782057,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.09558823529411764
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.2631578947368421,
+     "dir_recall": 0.060240963855421686,
+     "dir_f1": 0.0980392156862745,
+     "skel_precision": 0.3076923076923077,
+     "skel_recall": 0.0963855421686747,
+     "skel_f1": 0.14678899082568808,
+     "SHD": 97
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.5877192982456141,
+     "skel_recall": 0.8072289156626506,
+     "skel_f1": 0.6802030456852792,
+     "SHD": 130
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6538461538461539,
+     "skel_recall": 0.20481927710843373,
+     "skel_f1": 0.3119266055045872,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.22413793103448276,
+     "dir_recall": 0.1566265060240964,
+     "dir_f1": 0.1843971631205674,
+     "skel_precision": 0.5227272727272727,
+     "skel_recall": 0.27710843373493976,
+     "skel_f1": 0.36220472440944884,
+     "SHD": 97
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.21052631578947367,
+     "dir_recall": 0.04819277108433735,
+     "dir_f1": 0.07843137254901962,
+     "skel_precision": 0.4666666666666667,
+     "skel_recall": 0.08433734939759036,
+     "skel_f1": 0.14285714285714285,
+     "SHD": 88
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.19117647058823528,
+     "skel_f1": 0.29114948731786294,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.06985294117647059
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.6842105263157895,
+     "dir_recall": 0.09774436090225563,
+     "dir_f1": 0.17105263157894735,
+     "skel_precision": 0.7692307692307693,
+     "skel_recall": 0.18518518518518517,
+     "skel_f1": 0.29850746268656714,
+     "SHD": 103
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7894736842105263,
+     "skel_recall": 0.8333333333333334,
+     "skel_f1": 0.8108108108108109,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.9615384615384616,
+     "skel_recall": 0.23148148148148148,
+     "skel_f1": 0.3731343283582089,
+     "SHD": 109
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.603448275862069,
+     "dir_recall": 0.2631578947368421,
+     "dir_f1": 0.3664921465968587,
+     "skel_precision": 0.8636363636363636,
+     "skel_recall": 0.35185185185185186,
+     "skel_f1": 0.5000000000000001,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.631578947368421,
+     "dir_recall": 0.09022556390977443,
+     "dir_f1": 0.15789473684210525,
+     "skel_precision": 0.8,
+     "skel_recall": 0.1111111111111111,
+     "skel_f1": 0.19512195121951217,
+     "SHD": 103
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.19117647058823528,
+     "skel_f1": 0.30816505706760317,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.06985294117647059
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.21739130434782608,
+     "dir_recall": 0.060240963855421686,
+     "dir_f1": 0.09433962264150943,
+     "skel_precision": 0.36666666666666664,
+     "skel_recall": 0.13253012048192772,
+     "skel_f1": 0.19469026548672566,
+     "SHD": 98
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.6016260162601627,
+     "skel_recall": 0.891566265060241,
+     "skel_f1": 0.7184466019417477,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7666666666666667,
+     "skel_recall": 0.27710843373493976,
+     "skel_f1": 0.40707964601769914,
+     "SHD": 90
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.21428571428571427,
+     "dir_recall": 0.14457831325301204,
+     "dir_f1": 0.1726618705035971,
+     "skel_precision": 0.5454545454545454,
+     "skel_recall": 0.2891566265060241,
+     "skel_f1": 0.37795275590551175,
+     "SHD": 97
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.17391304347826086,
+     "dir_recall": 0.04819277108433735,
+     "dir_f1": 0.07547169811320756,
+     "skel_precision": 0.5789473684210527,
+     "skel_recall": 0.13253012048192772,
+     "skel_f1": 0.21568627450980393,
+     "SHD": 88
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.22058823529411764,
+     "skel_f1": 0.3240499739718896,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.08455882352941177
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.7391304347826086,
+     "dir_recall": 0.12781954887218044,
+     "dir_f1": 0.21794871794871792,
+     "skel_precision": 0.8,
+     "skel_recall": 0.2222222222222222,
+     "skel_f1": 0.3478260869565218,
+     "SHD": 99
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7886178861788617,
+     "skel_recall": 0.8981481481481481,
+     "skel_f1": 0.8398268398268397,
+     "SHD": 134
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.9666666666666667,
+     "skel_recall": 0.26851851851851855,
+     "skel_f1": 0.4202898550724638,
+     "SHD": 109
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.5357142857142857,
+     "dir_recall": 0.22556390977443608,
+     "dir_f1": 0.31746031746031744,
+     "skel_precision": 0.8409090909090909,
+     "skel_recall": 0.3425925925925926,
+     "skel_f1": 0.4868421052631579,
+     "SHD": 96
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.5217391304347826,
+     "dir_recall": 0.09022556390977443,
+     "dir_f1": 0.15384615384615383,
+     "skel_precision": 0.8421052631578947,
+     "skel_recall": 0.14814814814814814,
+     "skel_f1": 0.25196850393700787,
+     "SHD": 103
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.22058823529411764,
+     "skel_f1": 0.3452685421994885,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.08455882352941177
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.3181818181818182,
+     "dir_recall": 0.08433734939759036,
+     "dir_f1": 0.13333333333333333,
+     "skel_precision": 0.39285714285714285,
+     "skel_recall": 0.13253012048192772,
+     "skel_f1": 0.1981981981981982,
+     "SHD": 94
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.5967741935483871,
+     "skel_recall": 0.891566265060241,
+     "skel_f1": 0.7149758454106282,
+     "SHD": 133
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7857142857142857,
+     "skel_recall": 0.26506024096385544,
+     "skel_f1": 0.3963963963963964,
+     "SHD": 89
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.2631578947368421,
+     "dir_recall": 0.18072289156626506,
+     "dir_f1": 0.21428571428571427,
+     "skel_precision": 0.6136363636363636,
+     "skel_recall": 0.3253012048192771,
+     "skel_f1": 0.4251968503937008,
+     "SHD": 89
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.2727272727272727,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.11428571428571428,
+     "skel_precision": 0.6111111111111112,
+     "skel_recall": 0.13253012048192772,
+     "skel_f1": 0.21782178217821782,
+     "SHD": 85
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.20588235294117646,
+     "skel_f1": 0.3078961314255432,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.08088235294117647
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.8636363636363636,
+     "dir_recall": 0.14285714285714285,
+     "dir_f1": 0.24516129032258063,
+     "skel_precision": 0.8928571428571429,
+     "skel_recall": 0.23148148148148148,
+     "skel_f1": 0.3676470588235294,
+     "SHD": 95
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7903225806451613,
+     "skel_recall": 0.9074074074074074,
+     "skel_f1": 0.8448275862068966,
+     "SHD": 134
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.25925925925925924,
+     "skel_f1": 0.4117647058823529,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.6140350877192983,
+     "dir_recall": 0.2631578947368421,
+     "dir_f1": 0.36842105263157887,
+     "skel_precision": 0.9090909090909091,
+     "skel_recall": 0.37037037037037035,
+     "skel_f1": 0.5263157894736842,
+     "SHD": 88
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.6818181818181818,
+     "dir_recall": 0.11278195488721804,
+     "dir_f1": 0.19354838709677416,
+     "skel_precision": 0.9444444444444444,
+     "skel_recall": 0.1574074074074074,
+     "skel_f1": 0.2698412698412698,
+     "SHD": 98
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.20588235294117646,
+     "skel_f1": 0.3269896193771626,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.08088235294117647
+    }
+   }
+  },
+  {
+   "UF": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.2727272727272727,
+     "dir_recall": 0.07228915662650602,
+     "dir_f1": 0.11428571428571428,
+     "skel_precision": 0.39285714285714285,
+     "skel_recall": 0.13253012048192772,
+     "skel_f1": 0.1981981981981982,
+     "SHD": 95
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.5916666666666667,
+     "skel_recall": 0.8554216867469879,
+     "skel_f1": 0.6995073891625616,
+     "SHD": 132
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.75,
+     "skel_recall": 0.25301204819277107,
+     "skel_f1": 0.3783783783783783,
+     "SHD": 90
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.19298245614035087,
+     "dir_recall": 0.13253012048192772,
+     "dir_f1": 0.15714285714285714,
+     "skel_precision": 0.5777777777777777,
+     "skel_recall": 0.3132530120481928,
+     "skel_f1": 0.40625,
+     "SHD": 95
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.13636363636363635,
+     "dir_recall": 0.03614457831325301,
+     "dir_f1": 0.05714285714285714,
+     "skel_precision": 0.47368421052631576,
+     "skel_recall": 0.10843373493975904,
+     "skel_f1": 0.17647058823529413,
+     "SHD": 91
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.6102941176470589,
+     "skel_recall": 0.20588235294117646,
+     "skel_f1": 0.3078961314255432,
+     "dir_precision": 0.30514705882352944,
+     "dir_recall": 0.08088235294117647
+    }
+   },
+   "UFIMD": {
+    "CausalTwin (PCMCI+)": {
+     "dir_precision": 0.5909090909090909,
+     "dir_recall": 0.09774436090225563,
+     "dir_f1": 0.16774193548387098,
+     "skel_precision": 0.8571428571428571,
+     "skel_recall": 0.2222222222222222,
+     "skel_f1": 0.35294117647058826,
+     "SHD": 100
+    },
+    "Correlation (Bonferroni)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 0.7916666666666666,
+     "skel_recall": 0.8796296296296297,
+     "skel_f1": 0.8333333333333333,
+     "SHD": 133
+    },
+    "Correlation (density-matched)": {
+     "dir_precision": NaN,
+     "dir_recall": 0.0,
+     "dir_f1": NaN,
+     "skel_precision": 1.0,
+     "skel_recall": 0.25925925925925924,
+     "skel_f1": 0.4117647058823529,
+     "SHD": 108
+    },
+    "Lagged-regression Granger (Bonferroni)": {
+     "dir_precision": 0.543859649122807,
+     "dir_recall": 0.23308270676691728,
+     "dir_f1": 0.32631578947368417,
+     "skel_precision": 0.8888888888888888,
+     "skel_recall": 0.37037037037037035,
+     "skel_f1": 0.5228758169934641,
+     "SHD": 92
+    },
+    "Lagged-regression Granger (density-matched)": {
+     "dir_precision": 0.5454545454545454,
+     "dir_recall": 0.09022556390977443,
+     "dir_f1": 0.15483870967741933,
+     "skel_precision": 0.8421052631578947,
+     "skel_recall": 0.14814814814814814,
+     "skel_f1": 0.25196850393700787,
+     "SHD": 102
+    },
+    "Random graph, same skeleton size (expected value)": {
+     "skel_precision": 0.7941176470588235,
+     "skel_recall": 0.20588235294117646,
+     "skel_f1": 0.3269896193771626,
+     "dir_precision": 0.4889705882352941,
+     "dir_recall": 0.08088235294117647
+    }
+   }
+  }
+ ]
+}

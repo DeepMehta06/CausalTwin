@@ -10,3 +10,6 @@ node_modules/
 .pytest_cache/
 docs/presentation/assets/raw_*.png
 docs/presentation/assets/s_*.png
+
+external_validation/.venv/
+external_validation/data/

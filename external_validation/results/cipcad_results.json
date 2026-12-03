@@ -1,0 +1,3396 @@
+{
+ "frozen": {
+  "tau_max": 3,
+  "alpha": 0.01
+ },
+ "datasets": {
+  "TE": {
+   "meta": {
+    "name": "TE",
+    "names": [
+     "X1",
+     "X2",
+     "X3",
+     "X4",
+     "X5",
+     "X6",
+     "X7",
+     "X8",
+     "X9",
+     "X10",
+     "X11",
+     "X12",
+     "X13",
+     "X14",
+     "X15",
+     "X16",
+     "X17",
+     "X18",
+     "X19",
+     "X20",
+     "X21",
+     "X22",
+     "X23",
+     "X24",
+     "X25",
+     "X26",
+     "X28",
+     "X29",
+     "X30",
+     "X32",
+     "X33"
+    ],
+    "block": 150,
+    "nature": "independently developed process simulator, expert graph",
+    "gt_edges_full": 32,
+    "gt_edges_induced": 28,
+    "n_variables": 31,
+    "gt_directed_edges": {
+     "TE": 28
+    }
+   },
+   "main": {
+    "TE": {
+     "CausalTwin (PCMCI+)": {
+      "n_true_directed": 28,
+      "n_est_directed": 49,
+      "TP": 5,
+      "R": 7,
+      "FP": 37,
+      "FN": 23,
+      "dir_precision": 0.10204081632653061,
+      "dir_recall": 0.17857142857142858,
+      "dir_f1": 0.12987012987012986,
+      "skel_precision": 0.24528301886792453,
+      "skel_recall": 0.4642857142857143,
+      "skel_f1": 0.32098765432098764,
+      "SHD": 63,
+      "runtime_s": 99.34617799999978,
+      "n_unoriented": 9
+     },
+     "Correlation (Bonferroni)": {
+      "n_true_directed": 28,
+      "n_est_directed": 0,
+      "TP": 0,
+      "R": 0,
+      "FP": 0,
+      "FN": 28,
+      "dir_precision": NaN,
+      "dir_recall": 0.0,
+      "dir_f1": NaN,
+      "skel_precision": 0.10909090909090909,
+      "skel_recall": 0.6428571428571429,
+      "skel_f1": 0.1865284974093264,
+      "SHD": 175,
+      "runtime_s": 0.0037871999993512873
+     },
+     "Correlation (density-matched)": {
+      "n_true_directed": 28,
+      "n_est_directed": 0,
+      "TP": 0,
+      "R": 0,
+      "FP": 0,
+      "FN": 28,
+      "dir_precision": NaN,
+      "dir_recall": 0.0,
+      "dir_f1": NaN,
+      "skel_precision": 0.16981132075471697,
+      "skel_recall": 0.32142857142857145,
+      "skel_f1": 0.2222222222222222,
+      "SHD": 72
+     },
+     "Lagged-regression Granger (Bonferroni)": {
+      "n_true_directed": 28,
+      "n_est_directed": 68,
+      "TP": 2,
+      "R": 8,
+      "FP": 58,
+      "FN": 26,
+      "dir_precision": 0.029411764705882353,
+      "dir_recall": 0.07142857142857142,
+      "dir_f1": 0.041666666666666664,
+      "skel_precision": 0.15873015873015872,
+      "skel_recall": 0.35714285714285715,
+      "skel_f1": 0.21978021978021978,
+      "SHD": 79,
+      "runtime_s": 0.10061440000208677
+     },
+     "Lagged-regression Granger (density-matched)": {
+      "n_true_directed": 28,
+      "n_est_directed": 49,
+      "TP": 2,
+      "R": 8,
+      "FP": 39,
+      "FN": 26,
+      "dir_precision": 0.04081632653061224,
+      "dir_recall": 0.07142857142857142,
+      "dir_f1": 0.051948051948051945,
+      "skel_precision": 0.2127659574468085,
+      "skel_recall": 0.35714285714285715,
+      "skel_f1": 0.26666666666666666,
+      "SHD": 63
+     },
+     "Random graph, same skeleton size (expected value)": {
+      "skel_precision": 0.060215053763440864,
+      "skel_recall": 0.11397849462365592,
+      "skel_f1": 0.07879994690030534,
+      "dir_precision": 0.030107526881720432,
+      "dir_recall": 0.05268817204301075
+     }
+    }
+   },
+   "estimate": {
+    "n_est_directed": 49,
+    "n_est_skeleton": 53,
+    "warnings": [
+     "9 contemporaneous link(s) could not be oriented; they are excluded from the SCM"
+    ]
+   },
+   "pcmci_edges": [
+    {
+     "source": "X2",
+     "target": "X5",
+     "lag": 2,
+     "strength": -0.06733627902619048,
+     "pvalue": 0.009394286577909524
+    },
+    {
+     "source": "X7",
+     "target": "X7",
+     "lag": 1,
+     "strength": 0.09562580790432387,
+     "pvalue": 0.00023060624122109077
+    },
+    {
+     "source": "X7",
+     "target": "X28",
+     "lag": 1,
+     "strength": 0.173475611981877,
+     "pvalue": 1.8571817447065022e-11
+    },
+    {
+     "source": "X8",
+     "target": "X8",
+     "lag": 2,
+     "strength": 0.08037727596685845,
+     "pvalue": 0.0019228763409621767
+    },
+    {
+     "source": "X9",
+     "target": "X21",
+     "lag": 0,
+     "strength": -0.06870303835233885,
+     "pvalue": 0.008237917559440498
+    },
+    {
+     "source": "X9",
+     "target": "X22",
+     "lag": 0,
+     "strength": 0.09617325218136648,
+     "pvalue": 0.00021534020344877536
+    },
+    {
+     "source": "X9",
+     "target": "X22",
+     "lag": 1,
+     "strength": -0.07746686901952446,
+     "pvalue": 0.0028810253078129875
+    },
+    {
+     "source": "X11",
+     "target": "X7",
+     "lag": 0,
+     "strength": 0.09559513245540101,
+     "pvalue": 0.00023396027642057563
+    },
+    {
+     "source": "X11",
+     "target": "X7",
+     "lag": 1,
+     "strength": -0.1617393635304973,
+     "pvalue": 3.8412672126915207e-10
+    },
+    {
+     "source": "X11",
+     "target": "X9",
+     "lag": 0,
+     "strength": 0.17148148502127328,
+     "pvalue": 3.26815361041831e-11
+    },
+    {
+     "source": "X11",
+     "target": "X12",
+     "lag": 1,
+     "strength": -0.0694849813124257,
+     "pvalue": 0.007412253396053129
+    },
+    {
+     "source": "X11",
+     "target": "X13",
+     "lag": 0,
+     "strength": 0.2035215346941984,
+     "pvalue": 2.8987507939490892e-15
+    },
+    {
+     "source": "X11",
+     "target": "X16",
+     "lag": 0,
+     "strength": 0.11699757665647129,
+     "pvalue": 6.588182545039005e-06
+    },
+    {
+     "source": "X11",
+     "target": "X18",
+     "lag": 0,
+     "strength": 0.5459138409458193,
+     "pvalue": 1.028774613932149e-115
+    },
+    {
+     "source": "X11",
+     "target": "X20",
+     "lag": 0,
+     "strength": 0.07701633226676385,
+     "pvalue": 0.00304883252902712
+    },
+    {
+     "source": "X11",
+     "target": "X20",
+     "lag": 1,
+     "strength": -0.1431547386108738,
+     "pvalue": 3.181741241933647e-08
+    },
+    {
+     "source": "X11",
+     "target": "X32",
+     "lag": 0,
+     "strength": 0.07584855401761272,
+     "pvalue": 0.003582398753319867
+    },
+    {
+     "source": "X12",
+     "target": "X12",
+     "lag": 1,
+     "strength": 0.08136289070578284,
+     "pvalue": 0.001701402130737976
+    },
+    {
+     "source": "X12",
+     "target": "X29",
+     "lag": 1,
+     "strength": 0.08911713507504813,
+     "pvalue": 0.0005907594703055836
+    },
+    {
+     "source": "X12",
+     "target": "X29",
+     "lag": 2,
+     "strength": 0.07186001710530454,
+     "pvalue": 0.005630517304166938
+    },
+    {
+     "source": "X13",
+     "target": "X7",
+     "lag": 0,
+     "strength": 0.4165516732119119,
+     "pvalue": 2.814809734556498e-63
+    },
+    {
+     "source": "X15",
+     "target": "X15",
+     "lag": 1,
+     "strength": 0.1550975190482824,
+     "pvalue": 1.8074940231491048e-09
+    },
+    {
+     "source": "X15",
+     "target": "X15",
+     "lag": 2,
+     "strength": 0.16468756939757692,
+     "pvalue": 1.670258522600081e-10
+    },
+    {
+     "source": "X15",
+     "target": "X15",
+     "lag": 3,
+     "strength": 0.17756803589578643,
+     "pvalue": 5.420439640856166e-12
+    },
+    {
+     "source": "X16",
+     "target": "X13",
+     "lag": 0,
+     "strength": 0.30625961173582517,
+     "pvalue": 1.737994896426519e-33
+    },
+    {
+     "source": "X16",
+     "target": "X16",
+     "lag": 2,
+     "strength": 0.07316084717711294,
+     "pvalue": 0.004950662462502162
+    },
+    {
+     "source": "X16",
+     "target": "X28",
+     "lag": 1,
+     "strength": 0.07563361767992839,
+     "pvalue": 0.003632386142713178
+    },
+    {
+     "source": "X18",
+     "target": "X18",
+     "lag": 1,
+     "strength": 0.5814502491572598,
+     "pvalue": 8.822496716570976e-135
+    },
+    {
+     "source": "X19",
+     "target": "X14",
+     "lag": 3,
+     "strength": -0.07118795620162698,
+     "pvalue": 0.005993260978522338
+    },
+    {
+     "source": "X20",
+     "target": "X6",
+     "lag": 1,
+     "strength": 0.06890023451564885,
+     "pvalue": 0.007885459564218232
+    },
+    {
+     "source": "X20",
+     "target": "X15",
+     "lag": 2,
+     "strength": 0.09333447732615899,
+     "pvalue": 0.0003193027971315582
+    },
+    {
+     "source": "X20",
+     "target": "X20",
+     "lag": 1,
+     "strength": 0.07389026704104946,
+     "pvalue": 0.004440245834434671
+    },
+    {
+     "source": "X20",
+     "target": "X20",
+     "lag": 2,
+     "strength": 0.21379616144705646,
+     "pvalue": 9.680772839235966e-17
+    },
+    {
+     "source": "X20",
+     "target": "X20",
+     "lag": 3,
+     "strength": 0.16947775217602745,
+     "pvalue": 5.3904447196350076e-11
+    },
+    {
+     "source": "X21",
+     "target": "X20",
+     "lag": 2,
+     "strength": -0.10409424124035964,
+     "pvalue": 6.193593987745403e-05
+    },
+    {
+     "source": "X21",
+     "target": "X21",
+     "lag": 1,
+     "strength": 0.1967434230628085,
+     "pvalue": 2.4535486023387518e-14
+    },
+    {
+     "source": "X21",
+     "target": "X32",
+     "lag": 0,
+     "strength": -0.2615516096128204,
+     "pvalue": 1.6409379706857115e-24
+    },
+    {
+     "source": "X22",
+     "target": "X11",
+     "lag": 0,
+     "strength": 0.40855074058864704,
+     "pvalue": 1.7924080996631945e-60
+    },
+    {
+     "source": "X22",
+     "target": "X13",
+     "lag": 0,
+     "strength": 0.15097184474314612,
+     "pvalue": 5.6535915134963485e-09
+    },
+    {
+     "source": "X22",
+     "target": "X18",
+     "lag": 0,
+     "strength": -0.11346000672071056,
+     "pvalue": 1.2290023794400028e-05
+    },
+    {
+     "source": "X22",
+     "target": "X18",
+     "lag": 1,
+     "strength": 0.6672069095645542,
+     "pvalue": 4.84823194750324e-191
+    },
+    {
+     "source": "X22",
+     "target": "X18",
+     "lag": 2,
+     "strength": 0.13783578692639975,
+     "pvalue": 1.0274845850075927e-07
+    },
+    {
+     "source": "X22",
+     "target": "X20",
+     "lag": 0,
+     "strength": 0.5325445157207791,
+     "pvalue": 3.5340010162472904e-109
+    },
+    {
+     "source": "X22",
+     "target": "X29",
+     "lag": 1,
+     "strength": -0.08615741897202439,
+     "pvalue": 0.0009142495920923499
+    },
+    {
+     "source": "X22",
+     "target": "X32",
+     "lag": 0,
+     "strength": 0.08918369426911141,
+     "pvalue": 0.0006108147217144488
+    },
+    {
+     "source": "X22",
+     "target": "X33",
+     "lag": 1,
+     "strength": 0.06894371048885796,
+     "pvalue": 0.007909092343916218
+    },
+    {
+     "source": "X23",
+     "target": "X2",
+     "lag": 0,
+     "strength": 0.0916489457410244,
+     "pvalue": 0.0004077233800169302
+    },
+    {
+     "source": "X23",
+     "target": "X21",
+     "lag": 1,
+     "strength": -0.09237240954953331,
+     "pvalue": 0.0003785106707718104
+    },
+    {
+     "source": "X23",
+     "target": "X23",
+     "lag": 1,
+     "strength": 0.64660393776331,
+     "pvalue": 1.819206722810956e-176
+    },
+    {
+     "source": "X23",
+     "target": "X23",
+     "lag": 2,
+     "strength": -0.14998319645557343,
+     "pvalue": 6.714327771087498e-09
+    },
+    {
+     "source": "X23",
+     "target": "X24",
+     "lag": 0,
+     "strength": -0.6335835573439114,
+     "pvalue": 1.3621078747069195e-167
+    },
+    {
+     "source": "X23",
+     "target": "X24",
+     "lag": 1,
+     "strength": -0.21312857533861151,
+     "pvalue": 1.0507858757525569e-16
+    },
+    {
+     "source": "X23",
+     "target": "X24",
+     "lag": 2,
+     "strength": 0.07577520760498549,
+     "pvalue": 0.003524553829781205
+    },
+    {
+     "source": "X23",
+     "target": "X32",
+     "lag": 1,
+     "strength": 0.06762496261867774,
+     "pvalue": 0.009305992078069241
+    },
+    {
+     "source": "X24",
+     "target": "X3",
+     "lag": 0,
+     "strength": 0.15382225533819038,
+     "pvalue": 2.5199374105147737e-09
+    },
+    {
+     "source": "X24",
+     "target": "X23",
+     "lag": 1,
+     "strength": 0.19901119279532856,
+     "pvalue": 1.013802974530621e-14
+    },
+    {
+     "source": "X24",
+     "target": "X23",
+     "lag": 2,
+     "strength": 0.11012032448779635,
+     "pvalue": 2.1508688522233437e-05
+    },
+    {
+     "source": "X24",
+     "target": "X23",
+     "lag": 3,
+     "strength": -0.06856271312967238,
+     "pvalue": 0.008304565741578486
+    },
+    {
+     "source": "X24",
+     "target": "X24",
+     "lag": 1,
+     "strength": 0.6550414508696194,
+     "pvalue": 1.3256966463968008e-182
+    },
+    {
+     "source": "X24",
+     "target": "X24",
+     "lag": 2,
+     "strength": -0.15795574057420408,
+     "pvalue": 9.712027175446633e-10
+    },
+    {
+     "source": "X25",
+     "target": "X1",
+     "lag": 0,
+     "strength": 0.9485364646107614,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X25",
+     "target": "X1",
+     "lag": 1,
+     "strength": 0.11811463971896426,
+     "pvalue": 5.024053728874993e-06
+    },
+    {
+     "source": "X25",
+     "target": "X25",
+     "lag": 1,
+     "strength": 0.18990341229857108,
+     "pvalue": 1.6231534387369548e-13
+    },
+    {
+     "source": "X25",
+     "target": "X25",
+     "lag": 2,
+     "strength": -0.21606558174043175,
+     "pvalue": 4.18854660161723e-17
+    },
+    {
+     "source": "X25",
+     "target": "X25",
+     "lag": 3,
+     "strength": 0.1920599637181747,
+     "pvalue": 9.198483607170439e-14
+    },
+    {
+     "source": "X26",
+     "target": "X4",
+     "lag": 0,
+     "strength": 0.443660023922095,
+     "pvalue": 1.3454210070558662e-72
+    },
+    {
+     "source": "X26",
+     "target": "X4",
+     "lag": 1,
+     "strength": 0.07523514954216833,
+     "pvalue": 0.0036861257547994297
+    },
+    {
+     "source": "X26",
+     "target": "X16",
+     "lag": 1,
+     "strength": 0.0713102924291943,
+     "pvalue": 0.006076780545512585
+    },
+    {
+     "source": "X26",
+     "target": "X18",
+     "lag": 1,
+     "strength": -0.20083997486036095,
+     "pvalue": 5.8353645914622004e-15
+    },
+    {
+     "source": "X26",
+     "target": "X25",
+     "lag": 3,
+     "strength": -0.07035361857188298,
+     "pvalue": 0.006720740744802917
+    },
+    {
+     "source": "X26",
+     "target": "X26",
+     "lag": 1,
+     "strength": 0.5389603134227468,
+     "pvalue": 1.4118261718872443e-112
+    },
+    {
+     "source": "X26",
+     "target": "X26",
+     "lag": 2,
+     "strength": -0.31695871874026726,
+     "pvalue": 5.8097391663516444e-36
+    },
+    {
+     "source": "X26",
+     "target": "X26",
+     "lag": 3,
+     "strength": 0.13237282390126875,
+     "pvalue": 3.151666142667318e-07
+    },
+    {
+     "source": "X28",
+     "target": "X10",
+     "lag": 0,
+     "strength": 0.47191153101820754,
+     "pvalue": 5.3966025605601436e-83
+    },
+    {
+     "source": "X28",
+     "target": "X28",
+     "lag": 1,
+     "strength": 0.13924370195560087,
+     "pvalue": 7.586897865329507e-08
+    },
+    {
+     "source": "X28",
+     "target": "X28",
+     "lag": 2,
+     "strength": 0.3011570237560337,
+     "pvalue": 2.539149557330107e-32
+    },
+    {
+     "source": "X29",
+     "target": "X14",
+     "lag": 0,
+     "strength": 0.21030434375870544,
+     "pvalue": 2.8182708764791883e-16
+    },
+    {
+     "source": "X29",
+     "target": "X18",
+     "lag": 1,
+     "strength": 0.10032599821936579,
+     "pvalue": 0.0001105828975610019
+    },
+    {
+     "source": "X29",
+     "target": "X29",
+     "lag": 1,
+     "strength": 0.5633299474282435,
+     "pvalue": 1.102642741426226e-124
+    },
+    {
+     "source": "X30",
+     "target": "X23",
+     "lag": 0,
+     "strength": 0.24554661584725426,
+     "pvalue": 8.916000356726658e-22
+    },
+    {
+     "source": "X30",
+     "target": "X23",
+     "lag": 1,
+     "strength": -0.08961431928710734,
+     "pvalue": 0.000552541339079692
+    },
+    {
+     "source": "X30",
+     "target": "X24",
+     "lag": 0,
+     "strength": 0.1500832297681633,
+     "pvalue": 6.407667722880484e-09
+    },
+    {
+     "source": "X30",
+     "target": "X24",
+     "lag": 1,
+     "strength": -0.18519043475289954,
+     "pvalue": 6.580440255475545e-13
+    },
+    {
+     "source": "X30",
+     "target": "X26",
+     "lag": 0,
+     "strength": 0.10503247503162565,
+     "pvalue": 5.065671068731004e-05
+    },
+    {
+     "source": "X30",
+     "target": "X26",
+     "lag": 1,
+     "strength": -0.182644030953313,
+     "pvalue": 1.3671573491755e-12
+    },
+    {
+     "source": "X30",
+     "target": "X29",
+     "lag": 0,
+     "strength": 0.30347696713661604,
+     "pvalue": 6.980534804974447e-33
+    },
+    {
+     "source": "X30",
+     "target": "X29",
+     "lag": 1,
+     "strength": -0.26404918353756013,
+     "pvalue": 4.791906037388903e-25
+    },
+    {
+     "source": "X30",
+     "target": "X30",
+     "lag": 1,
+     "strength": 0.4268139293196126,
+     "pvalue": 1.0279541846545771e-66
+    },
+    {
+     "source": "X32",
+     "target": "X9",
+     "lag": 0,
+     "strength": 0.12997500791244024,
+     "pvalue": 5.333406304473935e-07
+    },
+    {
+     "source": "X33",
+     "target": "X11",
+     "lag": 1,
+     "strength": -0.14754166224890689,
+     "pvalue": 1.1807672930285017e-08
+    },
+    {
+     "source": "X33",
+     "target": "X28",
+     "lag": 0,
+     "strength": 0.10680645001182762,
+     "pvalue": 3.8344273245221016e-05
+    }
+   ],
+   "sensitivity": {
+    "tau_max=1,alpha=0.01": {
+     "TE": {
+      "n_true_directed": 28,
+      "n_est_directed": 53,
+      "TP": 7,
+      "R": 7,
+      "FP": 39,
+      "FN": 21,
+      "dir_precision": 0.1320754716981132,
+      "dir_recall": 0.25,
+      "dir_f1": 0.17283950617283952,
+      "skel_precision": 0.2692307692307692,
+      "skel_recall": 0.5,
+      "skel_f1": 0.35000000000000003,
+      "SHD": 60,
+      "runtime_s": 39.57554370000071,
+      "n_unoriented": 9
+     }
+    },
+    "tau_max=5,alpha=0.01": {
+     "TE": {
+      "n_true_directed": 28,
+      "n_est_directed": 47,
+      "TP": 3,
+      "R": 7,
+      "FP": 37,
+      "FN": 25,
+      "dir_precision": 0.06382978723404255,
+      "dir_recall": 0.10714285714285714,
+      "dir_f1": 0.08,
+      "skel_precision": 0.19642857142857142,
+      "skel_recall": 0.39285714285714285,
+      "skel_f1": 0.26190476190476186,
+      "SHD": 71,
+      "runtime_s": 94.87103329999809,
+      "n_unoriented": 15
+     }
+    },
+    "tau_max=3,alpha=0.05": {
+     "TE": {
+      "n_true_directed": 28,
+      "n_est_directed": 57,
+      "TP": 0,
+      "R": 8,
+      "FP": 49,
+      "FN": 28,
+      "dir_precision": 0.0,
+      "dir_recall": 0.0,
+      "dir_f1": 0.0,
+      "skel_precision": 0.18571428571428572,
+      "skel_recall": 0.4642857142857143,
+      "skel_f1": 0.2653061224489796,
+      "SHD": 85,
+      "runtime_s": 289.6805209000013,
+      "n_unoriented": 30
+     }
+    }
+   },
+   "reruns": [
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.11627906976744186,
+       "dir_recall": 0.17857142857142858,
+       "dir_f1": 0.14084507042253522,
+       "skel_precision": 0.2608695652173913,
+       "skel_recall": 0.42857142857142855,
+       "skel_f1": 0.3243243243243243,
+       "SHD": 58
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.10687022900763359,
+       "skel_recall": 0.5,
+       "skel_f1": 0.17610062893081763,
+       "SHD": 145
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.1956521739130435,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.24324324324324326,
+       "SHD": 65
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.043478260869565216,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.05405405405405405,
+       "skel_precision": 0.2222222222222222,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.27397260273972607,
+       "SHD": 61
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.046511627906976744,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.05633802816901408,
+       "skel_precision": 0.23809523809523808,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.2857142857142857,
+       "SHD": 58
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.0989247311827957,
+       "skel_f1": 0.07486195873292648,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.046236559139784944
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.07142857142857142,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.08571428571428572,
+       "skel_precision": 0.24489795918367346,
+       "skel_recall": 0.42857142857142855,
+       "skel_f1": 0.3116883116883117,
+       "SHD": 63
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.10759493670886076,
+       "skel_recall": 0.6071428571428571,
+       "skel_f1": 0.1827956989247312,
+       "SHD": 169
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.1836734693877551,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.23376623376623376,
+       "SHD": 68
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.044444444444444446,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.0547945205479452,
+       "skel_precision": 0.21428571428571427,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2571428571428572,
+       "SHD": 59
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.047619047619047616,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.057142857142857134,
+       "skel_precision": 0.21951219512195122,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2608695652173913,
+       "SHD": 58
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.1053763440860215,
+       "skel_f1": 0.07663734115347019,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.04516129032258064
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.07894736842105263,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.09090909090909091,
+       "skel_precision": 0.30952380952380953,
+       "skel_recall": 0.4642857142857143,
+       "skel_f1": 0.3714285714285715,
+       "SHD": 54
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.11029411764705882,
+       "skel_recall": 0.5357142857142857,
+       "skel_f1": 0.1829268292682927,
+       "SHD": 149
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.21428571428571427,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2571428571428572,
+       "SHD": 61
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.023809523809523808,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.028571428571428567,
+       "skel_precision": 0.21951219512195122,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2608695652173913,
+       "SHD": 59
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.02631578947368421,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.030303030303030304,
+       "skel_precision": 0.21621621621621623,
+       "skel_recall": 0.2857142857142857,
+       "skel_f1": 0.24615384615384617,
+       "SHD": 56
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.09032258064516129,
+       "skel_f1": 0.07225806451612903,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.04086021505376344
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.09090909090909091,
+       "dir_recall": 0.14285714285714285,
+       "dir_f1": 0.1111111111111111,
+       "skel_precision": 0.28888888888888886,
+       "skel_recall": 0.4642857142857143,
+       "skel_f1": 0.3561643835616438,
+       "SHD": 56
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.11194029850746269,
+       "skel_recall": 0.5357142857142857,
+       "skel_f1": 0.18518518518518517,
+       "SHD": 147
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.2,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.24657534246575344,
+       "SHD": 64
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.06,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.07692307692307691,
+       "skel_precision": 0.22916666666666666,
+       "skel_recall": 0.39285714285714285,
+       "skel_f1": 0.2894736842105263,
+       "SHD": 62
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.06818181818181818,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.08333333333333331,
+       "skel_precision": 0.2558139534883721,
+       "skel_recall": 0.39285714285714285,
+       "skel_f1": 0.3098591549295775,
+       "SHD": 57
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.0967741935483871,
+       "skel_f1": 0.07423773751657092,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.047311827956989246
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.08333333333333333,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.09375,
+       "skel_precision": 0.30952380952380953,
+       "skel_recall": 0.4642857142857143,
+       "skel_f1": 0.3714285714285715,
+       "SHD": 54
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.1171875,
+       "skel_recall": 0.5357142857142857,
+       "skel_f1": 0.1923076923076923,
+       "SHD": 141
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.21428571428571427,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2571428571428572,
+       "SHD": 61
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.045454545454545456,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.05555555555555555,
+       "skel_precision": 0.23255813953488372,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.28169014084507044,
+       "SHD": 59
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.05555555555555555,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.0625,
+       "skel_precision": 0.2857142857142857,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.3174603174603175,
+       "SHD": 51
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.09032258064516129,
+       "skel_f1": 0.07225806451612903,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.03870967741935484
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.06818181818181818,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.08333333333333331,
+       "skel_precision": 0.24444444444444444,
+       "skel_recall": 0.39285714285714285,
+       "skel_f1": 0.3013698630136986,
+       "SHD": 59
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.1111111111111111,
+       "skel_recall": 0.5357142857142857,
+       "skel_f1": 0.18404907975460125,
+       "SHD": 148
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.2,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.24657534246575344,
+       "SHD": 64
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.024390243902439025,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.028985507246376812,
+       "skel_precision": 0.23076923076923078,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2686567164179105,
+       "SHD": 57
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.022727272727272728,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.027777777777777776,
+       "skel_precision": 0.21428571428571427,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2571428571428572,
+       "SHD": 60
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.0967741935483871,
+       "skel_f1": 0.07423773751657092,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.047311827956989246
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.07142857142857142,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.08571428571428572,
+       "skel_precision": 0.24489795918367346,
+       "skel_recall": 0.42857142857142855,
+       "skel_f1": 0.3116883116883117,
+       "SHD": 63
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.10759493670886076,
+       "skel_recall": 0.6071428571428571,
+       "skel_f1": 0.1827956989247312,
+       "SHD": 169
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.1836734693877551,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.23376623376623376,
+       "SHD": 68
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.044444444444444446,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.0547945205479452,
+       "skel_precision": 0.21428571428571427,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2571428571428572,
+       "SHD": 59
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.047619047619047616,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.057142857142857134,
+       "skel_precision": 0.21951219512195122,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2608695652173913,
+       "SHD": 58
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.1053763440860215,
+       "skel_f1": 0.07663734115347019,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.04516129032258064
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.022727272727272728,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.027777777777777776,
+       "skel_precision": 0.2553191489361702,
+       "skel_recall": 0.42857142857142855,
+       "skel_f1": 0.32,
+       "SHD": 62
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.11029411764705882,
+       "skel_recall": 0.5357142857142857,
+       "skel_f1": 0.1829268292682927,
+       "SHD": 149
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.2127659574468085,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.26666666666666666,
+       "SHD": 65
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.044444444444444446,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.0547945205479452,
+       "skel_precision": 0.23255813953488372,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.28169014084507044,
+       "SHD": 59
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.045454545454545456,
+       "dir_recall": 0.07142857142857142,
+       "dir_f1": 0.05555555555555555,
+       "skel_precision": 0.23809523809523808,
+       "skel_recall": 0.35714285714285715,
+       "skel_f1": 0.2857142857142857,
+       "SHD": 58
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.1010752688172043,
+       "skel_f1": 0.07546953405017921,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.047311827956989246
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.0,
+       "dir_recall": 0.0,
+       "dir_f1": 0.0,
+       "skel_precision": 0.22916666666666666,
+       "skel_recall": 0.39285714285714285,
+       "skel_f1": 0.2894736842105263,
+       "SHD": 65
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.11888111888111888,
+       "skel_recall": 0.6071428571428571,
+       "skel_f1": 0.19883040935672516,
+       "SHD": 154
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.1875,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.23684210526315794,
+       "SHD": 67
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.022222222222222223,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.0273972602739726,
+       "skel_precision": 0.21428571428571427,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.2571428571428572,
+       "SHD": 60
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.02564102564102564,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.029850746268656716,
+       "skel_precision": 0.21052631578947367,
+       "skel_recall": 0.2857142857142857,
+       "skel_f1": 0.24242424242424243,
+       "SHD": 57
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.1032258064516129,
+       "skel_f1": 0.07606112054329371,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.041935483870967745
+      }
+     }
+    },
+    {
+     "TE": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.02702702702702703,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.03076923076923077,
+       "skel_precision": 0.26666666666666666,
+       "skel_recall": 0.42857142857142855,
+       "skel_f1": 0.3287671232876712,
+       "SHD": 60
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.09929078014184398,
+       "skel_recall": 0.5,
+       "skel_f1": 0.16568047337278105,
+       "SHD": 155
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.2,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.24657534246575344,
+       "SHD": 64
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.06,
+       "dir_recall": 0.10714285714285714,
+       "dir_f1": 0.07692307692307691,
+       "skel_precision": 0.1956521739130435,
+       "skel_recall": 0.32142857142857145,
+       "skel_f1": 0.24324324324324326,
+       "SHD": 63
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.02702702702702703,
+       "dir_recall": 0.03571428571428571,
+       "dir_f1": 0.03076923076923077,
+       "skel_precision": 0.19444444444444445,
+       "skel_recall": 0.25,
+       "skel_f1": 0.21875000000000003,
+       "SHD": 56
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.060215053763440864,
+       "skel_recall": 0.0967741935483871,
+       "skel_f1": 0.07423773751657092,
+       "dir_precision": 0.030107526881720432,
+       "dir_recall": 0.03978494623655914
+      }
+     }
+    }
+   ]
+  },
+  "UF": {
+   "meta": {
+    "name": "UF",
+    "names": [
+     "X1",
+     "X2",
+     "X3",
+     "X4",
+     "X5",
+     "X6",
+     "X7",
+     "X8",
+     "X9",
+     "X10",
+     "X11",
+     "X12",
+     "X13",
+     "X14",
+     "X15",
+     "X16",
+     "X17"
+    ],
+    "block": 500,
+    "nature": "real plant observations, expert graph",
+    "n_segments": 89,
+    "n_rows": 22547,
+    "n_variables": 17,
+    "gt_directed_edges": {
+     "UF": 83,
+     "UFIMD": 133
+    }
+   },
+   "main": {
+    "UF": {
+     "CausalTwin (PCMCI+)": {
+      "n_true_directed": 83,
+      "n_est_directed": 22,
+      "TP": 7,
+      "R": 4,
+      "FP": 11,
+      "FN": 76,
+      "dir_precision": 0.3181818181818182,
+      "dir_recall": 0.08433734939759036,
+      "dir_f1": 0.13333333333333333,
+      "skel_precision": 0.4074074074074074,
+      "skel_recall": 0.13253012048192772,
+      "skel_f1": 0.2,
+      "SHD": 94,
+      "runtime_s": 369.8302509999994,
+      "n_unoriented": 11
+     },
+     "Correlation (Bonferroni)": {
+      "n_true_directed": 83,
+      "n_est_directed": 0,
+      "TP": 0,
+      "R": 0,
+      "FP": 0,
+      "FN": 83,
+      "dir_precision": NaN,
+      "dir_recall": 0.0,
+      "dir_f1": NaN,
+      "skel_precision": 0.5983606557377049,
+      "skel_recall": 0.8795180722891566,
+      "skel_f1": 0.7121951219512196,
+      "SHD": 132,
+      "runtime_s": 0.07252860000153305
+     },
+     "Correlation (density-matched)": {
+      "n_true_directed": 83,
+      "n_est_directed": 0,
+      "TP": 0,
+      "R": 0,
+      "FP": 0,
+      "FN": 83,
+      "dir_precision": NaN,
+      "dir_recall": 0.0,
+      "dir_f1": NaN,
+      "skel_precision": 0.7407407407407407,
+      "skel_recall": 0.24096385542168675,
+      "skel_f1": 0.36363636363636365,
+      "SHD": 90
+     },
+     "Lagged-regression Granger (Bonferroni)": {
+      "n_true_directed": 83,
+      "n_est_directed": 74,
+      "TP": 23,
+      "R": 23,
+      "FP": 28,
+      "FN": 60,
+      "dir_precision": 0.3108108108108108,
+      "dir_recall": 0.27710843373493976,
+      "dir_f1": 0.29299363057324834,
+      "skel_precision": 0.6545454545454545,
+      "skel_recall": 0.43373493975903615,
+      "skel_f1": 0.5217391304347826,
+      "SHD": 89,
+      "runtime_s": 0.4426058999997622
+     },
+     "Lagged-regression Granger (density-matched)": {
+      "n_true_directed": 83,
+      "n_est_directed": 22,
+      "TP": 5,
+      "R": 7,
+      "FP": 10,
+      "FN": 78,
+      "dir_precision": 0.22727272727272727,
+      "dir_recall": 0.060240963855421686,
+      "dir_f1": 0.09523809523809523,
+      "skel_precision": 0.6111111111111112,
+      "skel_recall": 0.13253012048192772,
+      "skel_f1": 0.21782178217821782,
+      "SHD": 86
+     },
+     "Random graph, same skeleton size (expected value)": {
+      "skel_precision": 0.6102941176470589,
+      "skel_recall": 0.19852941176470587,
+      "skel_f1": 0.29959893048128344,
+      "dir_precision": 0.30514705882352944,
+      "dir_recall": 0.08088235294117647
+     }
+    },
+    "UFIMD": {
+     "CausalTwin (PCMCI+)": {
+      "n_true_directed": 133,
+      "n_est_directed": 22,
+      "TP": 14,
+      "R": 4,
+      "FP": 4,
+      "FN": 119,
+      "dir_precision": 0.6363636363636364,
+      "dir_recall": 0.10526315789473684,
+      "dir_f1": 0.18064516129032254,
+      "skel_precision": 0.8148148148148148,
+      "skel_recall": 0.2037037037037037,
+      "skel_f1": 0.32592592592592595,
+      "SHD": 102,
+      "runtime_s": 369.8302509999994,
+      "n_unoriented": 11
+     },
+     "Correlation (Bonferroni)": {
+      "n_true_directed": 133,
+      "n_est_directed": 0,
+      "TP": 0,
+      "R": 0,
+      "FP": 0,
+      "FN": 133,
+      "dir_precision": NaN,
+      "dir_recall": 0.0,
+      "dir_f1": NaN,
+      "skel_precision": 0.7868852459016393,
+      "skel_recall": 0.8888888888888888,
+      "skel_f1": 0.8347826086956522,
+      "SHD": 134,
+      "runtime_s": 0.07252860000153305
+     },
+     "Correlation (density-matched)": {
+      "n_true_directed": 133,
+      "n_est_directed": 0,
+      "TP": 0,
+      "R": 0,
+      "FP": 0,
+      "FN": 133,
+      "dir_precision": NaN,
+      "dir_recall": 0.0,
+      "dir_f1": NaN,
+      "skel_precision": 1.0,
+      "skel_recall": 0.25,
+      "skel_f1": 0.4,
+      "SHD": 108
+     },
+     "Lagged-regression Granger (Bonferroni)": {
+      "n_true_directed": 133,
+      "n_est_directed": 74,
+      "TP": 44,
+      "R": 23,
+      "FP": 7,
+      "FN": 89,
+      "dir_precision": 0.5945945945945946,
+      "dir_recall": 0.3308270676691729,
+      "dir_f1": 0.4251207729468599,
+      "skel_precision": 0.9090909090909091,
+      "skel_recall": 0.46296296296296297,
+      "skel_f1": 0.6134969325153374,
+      "SHD": 86,
+      "runtime_s": 0.4426058999997622
+     },
+     "Lagged-regression Granger (density-matched)": {
+      "n_true_directed": 133,
+      "n_est_directed": 22,
+      "TP": 13,
+      "R": 7,
+      "FP": 2,
+      "FN": 120,
+      "dir_precision": 0.5909090909090909,
+      "dir_recall": 0.09774436090225563,
+      "dir_f1": 0.16774193548387098,
+      "skel_precision": 0.8888888888888888,
+      "skel_recall": 0.14814814814814814,
+      "skel_f1": 0.25396825396825395,
+      "SHD": 101
+     },
+     "Random graph, same skeleton size (expected value)": {
+      "skel_precision": 0.7941176470588235,
+      "skel_recall": 0.19852941176470587,
+      "skel_f1": 0.3176470588235294,
+      "dir_precision": 0.4889705882352941,
+      "dir_recall": 0.08088235294117647
+     }
+    }
+   },
+   "estimate": {
+    "n_est_directed": 22,
+    "n_est_skeleton": 27,
+    "warnings": [
+     "11 contemporaneous link(s) could not be oriented; they are excluded from the SCM"
+    ]
+   },
+   "pcmci_edges": [
+    {
+     "source": "X1",
+     "target": "X1",
+     "lag": 1,
+     "strength": 0.13421616727027894,
+     "pvalue": 5.6531763021366233e-89
+    },
+    {
+     "source": "X1",
+     "target": "X1",
+     "lag": 2,
+     "strength": 0.18238573377561795,
+     "pvalue": 7.132146182447186e-164
+    },
+    {
+     "source": "X1",
+     "target": "X1",
+     "lag": 3,
+     "strength": 0.19282141493282584,
+     "pvalue": 2.8115293780386177e-183
+    },
+    {
+     "source": "X1",
+     "target": "X4",
+     "lag": 0,
+     "strength": 0.023160446100903124,
+     "pvalue": 0.0005909178221400378
+    },
+    {
+     "source": "X1",
+     "target": "X6",
+     "lag": 2,
+     "strength": 0.021157584689435648,
+     "pvalue": 0.0016981924090441755
+    },
+    {
+     "source": "X1",
+     "target": "X8",
+     "lag": 1,
+     "strength": 0.02784078067733051,
+     "pvalue": 3.628782986288421e-05
+    },
+    {
+     "source": "X2",
+     "target": "X1",
+     "lag": 0,
+     "strength": 0.13273833531217438,
+     "pvalue": 4.618668095775201e-87
+    },
+    {
+     "source": "X2",
+     "target": "X2",
+     "lag": 1,
+     "strength": 0.07383353853906914,
+     "pvalue": 5.424076872158706e-28
+    },
+    {
+     "source": "X2",
+     "target": "X17",
+     "lag": 1,
+     "strength": -0.03115297596176996,
+     "pvalue": 3.790742633921022e-06
+    },
+    {
+     "source": "X2",
+     "target": "X17",
+     "lag": 2,
+     "strength": 0.018532589899737474,
+     "pvalue": 0.005971458618048998
+    },
+    {
+     "source": "X3",
+     "target": "X3",
+     "lag": 1,
+     "strength": 0.09106530025568123,
+     "pvalue": 9.301698813852483e-42
+    },
+    {
+     "source": "X4",
+     "target": "X4",
+     "lag": 1,
+     "strength": 0.39370654442375214,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X4",
+     "target": "X4",
+     "lag": 2,
+     "strength": 0.16616132100564962,
+     "pvalue": 5.4776846566529816e-136
+    },
+    {
+     "source": "X4",
+     "target": "X4",
+     "lag": 3,
+     "strength": 0.15338290304354107,
+     "pvalue": 6.306033198325833e-116
+    },
+    {
+     "source": "X5",
+     "target": "X5",
+     "lag": 1,
+     "strength": 0.486394256099841,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X5",
+     "target": "X5",
+     "lag": 2,
+     "strength": 0.24335846918988346,
+     "pvalue": 4.8167307057302127e-294
+    },
+    {
+     "source": "X5",
+     "target": "X5",
+     "lag": 3,
+     "strength": 0.07826532594663545,
+     "pvalue": 3.037852658544015e-31
+    },
+    {
+     "source": "X6",
+     "target": "X4",
+     "lag": 0,
+     "strength": 0.15052998235276846,
+     "pvalue": 1.1174582952374324e-111
+    },
+    {
+     "source": "X6",
+     "target": "X4",
+     "lag": 1,
+     "strength": 0.0739471436047981,
+     "pvalue": 4.585585238993471e-28
+    },
+    {
+     "source": "X6",
+     "target": "X5",
+     "lag": 0,
+     "strength": 0.037830957413834895,
+     "pvalue": 1.981990130280231e-08
+    },
+    {
+     "source": "X6",
+     "target": "X5",
+     "lag": 1,
+     "strength": 0.03776133223465972,
+     "pvalue": 2.103971442129433e-08
+    },
+    {
+     "source": "X6",
+     "target": "X5",
+     "lag": 3,
+     "strength": -0.035970021596379534,
+     "pvalue": 9.449496044982877e-08
+    },
+    {
+     "source": "X6",
+     "target": "X6",
+     "lag": 1,
+     "strength": 0.5285244779943664,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X6",
+     "target": "X6",
+     "lag": 2,
+     "strength": 0.16842380193050518,
+     "pvalue": 1.0274771330917764e-139
+    },
+    {
+     "source": "X6",
+     "target": "X6",
+     "lag": 3,
+     "strength": 0.047890847908195394,
+     "pvalue": 1.178709321815873e-12
+    },
+    {
+     "source": "X7",
+     "target": "X7",
+     "lag": 1,
+     "strength": 0.4415357890444115,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X7",
+     "target": "X7",
+     "lag": 2,
+     "strength": -0.11475318844039689,
+     "pvalue": 2.1193427257359804e-65
+    },
+    {
+     "source": "X7",
+     "target": "X7",
+     "lag": 3,
+     "strength": 0.09922145750428489,
+     "pvalue": 2.8634647784320624e-49
+    },
+    {
+     "source": "X7",
+     "target": "X15",
+     "lag": 0,
+     "strength": 0.02961309282721721,
+     "pvalue": 1.1167117267382233e-05
+    },
+    {
+     "source": "X8",
+     "target": "X8",
+     "lag": 1,
+     "strength": 0.5135350044039225,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X8",
+     "target": "X8",
+     "lag": 2,
+     "strength": 0.1603857807480814,
+     "pvalue": 1.1259131942377474e-126
+    },
+    {
+     "source": "X8",
+     "target": "X8",
+     "lag": 3,
+     "strength": 0.05834452858391679,
+     "pvalue": 4.7098828799997915e-18
+    },
+    {
+     "source": "X8",
+     "target": "X15",
+     "lag": 1,
+     "strength": 0.01828432115997751,
+     "pvalue": 0.0066838456203104114
+    },
+    {
+     "source": "X8",
+     "target": "X15",
+     "lag": 2,
+     "strength": -0.018885617904183753,
+     "pvalue": 0.005090026066180532
+    },
+    {
+     "source": "X9",
+     "target": "X9",
+     "lag": 1,
+     "strength": 0.1479261956825811,
+     "pvalue": 6.897855109983235e-108
+    },
+    {
+     "source": "X9",
+     "target": "X9",
+     "lag": 2,
+     "strength": 0.42640735571469696,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X9",
+     "target": "X9",
+     "lag": 3,
+     "strength": 0.2611329987626824,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X10",
+     "target": "X9",
+     "lag": 0,
+     "strength": -0.10676017530563,
+     "pvalue": 8.574986032958844e-57
+    },
+    {
+     "source": "X10",
+     "target": "X10",
+     "lag": 1,
+     "strength": 0.49934735222749776,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X10",
+     "target": "X10",
+     "lag": 2,
+     "strength": 0.22499845810271488,
+     "pvalue": 1.4197320607153538e-250
+    },
+    {
+     "source": "X10",
+     "target": "X10",
+     "lag": 3,
+     "strength": 0.04695245994971619,
+     "pvalue": 3.2053395139359685e-12
+    },
+    {
+     "source": "X11",
+     "target": "X11",
+     "lag": 1,
+     "strength": 0.6525154035364885,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X11",
+     "target": "X12",
+     "lag": 0,
+     "strength": -0.5050710764263957,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X11",
+     "target": "X13",
+     "lag": 0,
+     "strength": 0.44987149490253775,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X11",
+     "target": "X13",
+     "lag": 1,
+     "strength": -0.11402723558165241,
+     "pvalue": 1.4319021666934109e-64
+    },
+    {
+     "source": "X12",
+     "target": "X11",
+     "lag": 3,
+     "strength": 0.024572120690999677,
+     "pvalue": 0.00026724275169658394
+    },
+    {
+     "source": "X12",
+     "target": "X12",
+     "lag": 1,
+     "strength": 0.5852058058037745,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X12",
+     "target": "X12",
+     "lag": 2,
+     "strength": 0.3298720931905244,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X12",
+     "target": "X12",
+     "lag": 3,
+     "strength": -0.28717183999894114,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X12",
+     "target": "X13",
+     "lag": 2,
+     "strength": 0.11650568573704534,
+     "pvalue": 2.3856627143421482e-67
+    },
+    {
+     "source": "X12",
+     "target": "X14",
+     "lag": 0,
+     "strength": 0.27949020080655057,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X12",
+     "target": "X14",
+     "lag": 1,
+     "strength": 0.051684112973483375,
+     "pvalue": 1.7015402819373797e-14
+    },
+    {
+     "source": "X12",
+     "target": "X14",
+     "lag": 2,
+     "strength": -0.08521562067414486,
+     "pvalue": 9.551861095467784e-37
+    },
+    {
+     "source": "X13",
+     "target": "X11",
+     "lag": 2,
+     "strength": -0.028072656856816258,
+     "pvalue": 3.1174045035061485e-05
+    },
+    {
+     "source": "X13",
+     "target": "X11",
+     "lag": 3,
+     "strength": 0.017773444037167435,
+     "pvalue": 0.008380419954243252
+    },
+    {
+     "source": "X13",
+     "target": "X13",
+     "lag": 1,
+     "strength": 0.7501308104476111,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X13",
+     "target": "X13",
+     "lag": 2,
+     "strength": -0.13372961299400093,
+     "pvalue": 2.5341094854998647e-88
+    },
+    {
+     "source": "X14",
+     "target": "X12",
+     "lag": 2,
+     "strength": -0.08950009886399653,
+     "pvalue": 2.2577702053789623e-40
+    },
+    {
+     "source": "X14",
+     "target": "X12",
+     "lag": 3,
+     "strength": 0.09226343095105587,
+     "pvalue": 8.40951658228655e-43
+    },
+    {
+     "source": "X14",
+     "target": "X13",
+     "lag": 1,
+     "strength": -0.06469473393812686,
+     "pvalue": 7.545710654239653e-22
+    },
+    {
+     "source": "X14",
+     "target": "X14",
+     "lag": 1,
+     "strength": 0.584768701002241,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X14",
+     "target": "X14",
+     "lag": 2,
+     "strength": 0.28780254307072123,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X14",
+     "target": "X14",
+     "lag": 3,
+     "strength": -0.2455114386093416,
+     "pvalue": 2.1429832823859506e-299
+    },
+    {
+     "source": "X15",
+     "target": "X8",
+     "lag": 0,
+     "strength": 0.1712909371989466,
+     "pvalue": 1.680531874391442e-144
+    },
+    {
+     "source": "X15",
+     "target": "X8",
+     "lag": 1,
+     "strength": -0.026760160946377672,
+     "pvalue": 7.192119607081554e-05
+    },
+    {
+     "source": "X15",
+     "target": "X8",
+     "lag": 2,
+     "strength": -0.05246348045584507,
+     "pvalue": 6.89810057179522e-15
+    },
+    {
+     "source": "X15",
+     "target": "X12",
+     "lag": 0,
+     "strength": 0.05565055601453381,
+     "pvalue": 1.4514691651920883e-16
+    },
+    {
+     "source": "X15",
+     "target": "X15",
+     "lag": 1,
+     "strength": 0.7578866236565939,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X15",
+     "target": "X15",
+     "lag": 2,
+     "strength": -0.12863216338356095,
+     "pvalue": 8.265505862929313e-82
+    },
+    {
+     "source": "X15",
+     "target": "X15",
+     "lag": 3,
+     "strength": -0.06000756842068541,
+     "pvalue": 5.19226139254317e-19
+    },
+    {
+     "source": "X15",
+     "target": "X16",
+     "lag": 0,
+     "strength": 0.3360397246615013,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X15",
+     "target": "X16",
+     "lag": 1,
+     "strength": -0.400989242944024,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X15",
+     "target": "X16",
+     "lag": 2,
+     "strength": 0.06880989785863184,
+     "pvalue": 1.648381645466742e-24
+    },
+    {
+     "source": "X16",
+     "target": "X16",
+     "lag": 1,
+     "strength": 0.6329920607665446,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X16",
+     "target": "X16",
+     "lag": 2,
+     "strength": 0.0975483662876761,
+     "pvalue": 1.1563977253773394e-47
+    },
+    {
+     "source": "X17",
+     "target": "X14",
+     "lag": 0,
+     "strength": -0.0241355135416495,
+     "pvalue": 0.0003431263989042965
+    },
+    {
+     "source": "X17",
+     "target": "X17",
+     "lag": 1,
+     "strength": 0.39871772275975925,
+     "pvalue": 0.0
+    },
+    {
+     "source": "X17",
+     "target": "X17",
+     "lag": 2,
+     "strength": 0.13796351568850246,
+     "pvalue": 5.962406399659793e-94
+    },
+    {
+     "source": "X17",
+     "target": "X17",
+     "lag": 3,
+     "strength": 0.14563916926292497,
+     "pvalue": 1.3895934281602777e-104
+    }
+   ],
+   "sensitivity": {
+    "tau_max=1,alpha=0.01": {
+     "UF": {
+      "n_true_directed": 83,
+      "n_est_directed": 38,
+      "TP": 8,
+      "R": 8,
+      "FP": 22,
+      "FN": 75,
+      "dir_precision": 0.21052631578947367,
+      "dir_recall": 0.0963855421686747,
+      "dir_f1": 0.1322314049586777,
+      "skel_precision": 0.4,
+      "skel_recall": 0.1686746987951807,
+      "skel_f1": 0.23728813559322035,
+      "SHD": 98,
+      "runtime_s": 346.9665043999994,
+      "n_unoriented": 5
+     },
+     "UFIMD": {
+      "n_true_directed": 133,
+      "n_est_directed": 38,
+      "TP": 26,
+      "R": 8,
+      "FP": 4,
+      "FN": 107,
+      "dir_precision": 0.6842105263157895,
+      "dir_recall": 0.19548872180451127,
+      "dir_f1": 0.30409356725146197,
+      "skel_precision": 0.8285714285714286,
+      "skel_recall": 0.26851851851851855,
+      "skel_f1": 0.4055944055944056,
+      "SHD": 93,
+      "runtime_s": 346.9665043999994,
+      "n_unoriented": 5
+     }
+    },
+    "tau_max=5,alpha=0.01": {
+     "UF": {
+      "n_true_directed": 83,
+      "n_est_directed": 22,
+      "TP": 4,
+      "R": 7,
+      "FP": 11,
+      "FN": 79,
+      "dir_precision": 0.18181818181818182,
+      "dir_recall": 0.04819277108433735,
+      "dir_f1": 0.07619047619047621,
+      "skel_precision": 0.4,
+      "skel_recall": 0.14457831325301204,
+      "skel_f1": 0.21238938053097345,
+      "SHD": 98,
+      "runtime_s": 1127.6121858000006,
+      "n_unoriented": 12
+     },
+     "UFIMD": {
+      "n_true_directed": 133,
+      "n_est_directed": 22,
+      "TP": 11,
+      "R": 7,
+      "FP": 4,
+      "FN": 122,
+      "dir_precision": 0.5,
+      "dir_recall": 0.08270676691729323,
+      "dir_f1": 0.14193548387096774,
+      "skel_precision": 0.7666666666666667,
+      "skel_recall": 0.21296296296296297,
+      "skel_f1": 0.33333333333333337,
+      "SHD": 105,
+      "runtime_s": 1127.6121858000006,
+      "n_unoriented": 12
+     }
+    },
+    "tau_max=3,alpha=0.05": {
+     "UF": {
+      "n_true_directed": 83,
+      "n_est_directed": 30,
+      "TP": 8,
+      "R": 6,
+      "FP": 16,
+      "FN": 75,
+      "dir_precision": 0.26666666666666666,
+      "dir_recall": 0.0963855421686747,
+      "dir_f1": 0.1415929203539823,
+      "skel_precision": 0.425,
+      "skel_recall": 0.20481927710843373,
+      "skel_f1": 0.2764227642276423,
+      "SHD": 101,
+      "runtime_s": 2987.531095800001,
+      "n_unoriented": 20
+     },
+     "UFIMD": {
+      "n_true_directed": 133,
+      "n_est_directed": 30,
+      "TP": 17,
+      "R": 6,
+      "FP": 7,
+      "FN": 116,
+      "dir_precision": 0.5666666666666667,
+      "dir_recall": 0.12781954887218044,
+      "dir_f1": 0.20858895705521469,
+      "skel_precision": 0.775,
+      "skel_recall": 0.28703703703703703,
+      "skel_f1": 0.4189189189189189,
+      "SHD": 105,
+      "runtime_s": 2987.531095800001,
+      "n_unoriented": 20
+     }
+    }
+   },
+   "reruns": [
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    },
+    {
+     "UF": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.3333333333333333,
+       "dir_recall": 0.08433734939759036,
+       "dir_f1": 0.1346153846153846,
+       "skel_precision": 0.39285714285714285,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.1981981981981982,
+       "SHD": 95
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.6,
+       "skel_recall": 0.8674698795180723,
+       "skel_f1": 0.70935960591133,
+       "SHD": 131
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.26506024096385544,
+       "skel_f1": 0.3963963963963964,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.3150684931506849,
+       "dir_recall": 0.27710843373493976,
+       "dir_f1": 0.2948717948717949,
+       "skel_precision": 0.6545454545454545,
+       "skel_recall": 0.43373493975903615,
+       "skel_f1": 0.5217391304347826,
+       "SHD": 89
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.23809523809523808,
+       "dir_recall": 0.060240963855421686,
+       "dir_f1": 0.09615384615384615,
+       "skel_precision": 0.6470588235294118,
+       "skel_recall": 0.13253012048192772,
+       "skel_f1": 0.22000000000000003,
+       "SHD": 85
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.6102941176470589,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3078961314255432,
+       "dir_precision": 0.30514705882352944,
+       "dir_recall": 0.07720588235294118
+      }
+     },
+     "UFIMD": {
+      "CausalTwin (PCMCI+)": {
+       "dir_precision": 0.6666666666666666,
+       "dir_recall": 0.10526315789473684,
+       "dir_f1": 0.18181818181818182,
+       "skel_precision": 0.7857142857142857,
+       "skel_recall": 0.2037037037037037,
+       "skel_f1": 0.32352941176470584,
+       "SHD": 103
+      },
+      "Correlation (Bonferroni)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 0.7833333333333333,
+       "skel_recall": 0.8703703703703703,
+       "skel_f1": 0.8245614035087719,
+       "SHD": 134
+      },
+      "Correlation (density-matched)": {
+       "dir_precision": NaN,
+       "dir_recall": 0.0,
+       "dir_f1": NaN,
+       "skel_precision": 1.0,
+       "skel_recall": 0.25925925925925924,
+       "skel_f1": 0.4117647058823529,
+       "SHD": 108
+      },
+      "Lagged-regression Granger (Bonferroni)": {
+       "dir_precision": 0.589041095890411,
+       "dir_recall": 0.3233082706766917,
+       "dir_f1": 0.41747572815533973,
+       "skel_precision": 0.9090909090909091,
+       "skel_recall": 0.46296296296296297,
+       "skel_f1": 0.6134969325153374,
+       "SHD": 86
+      },
+      "Lagged-regression Granger (density-matched)": {
+       "dir_precision": 0.6190476190476191,
+       "dir_recall": 0.09774436090225563,
+       "dir_f1": 0.1688311688311688,
+       "skel_precision": 0.9411764705882353,
+       "skel_recall": 0.14814814814814814,
+       "skel_f1": 0.256,
+       "SHD": 100
+      },
+      "Random graph, same skeleton size (expected value)": {
+       "skel_precision": 0.7941176470588235,
+       "skel_recall": 0.20588235294117646,
+       "skel_f1": 0.3269896193771626,
+       "dir_precision": 0.4889705882352941,
+       "dir_recall": 0.07720588235294118
+      }
+     }
+    }
+   ]
+  }
+ }
+}

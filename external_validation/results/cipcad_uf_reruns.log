@@ -1,0 +1,4 @@
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done   6 out of  10 | elapsed:  5.1min remaining:  3.4min
+[Parallel(n_jobs=4)]: Done  10 out of  10 | elapsed:  7.7min finished
+saved C:\Users\Deep\OneDrive\Desktop\SNH\causaltwin\external_validation\results\cipcad_uf_segment_reruns.json

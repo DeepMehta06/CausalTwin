@@ -1,0 +1,27 @@
+{
+  "frozen_at_utc": "2026-12-01T15:19:41.971935Z",
+  "note": "Recorded before any external ground truth was inspected. External runs may not change these values.",
+  "source_sha256": {
+    "discovery.py": "d80f685c59fa5fdd2ccb80df7118275fb903b954f106624a08df501d13372fe8",
+    "scm.py": "ad0227bb9ea989a5a53d0b0af59dfa356bb4d64b8ab86efed810100c5797fc8d",
+    "optimizer.py": "86ce9cf45759de308c4aa29020d38b2360c4f2b53a7f698f260ff5524592c3d5",
+    "confidence.py": "6c436a3ffb28ef39daed6458eea76e9d43b717de595dfe7c65dc4a4c735e0ea7",
+    "risk.py": "8f9295c0ce979317fe08226cbf592b1de5ad00be88a50e8a5df3a3db027b2179",
+    "verification.py": "f990a5ec23954dad813f4daf21dfbc33ea623d25c674a73c429e46da6fa5d21f",
+    "baselines.py": "b45209bb216adaafe6afaf885a0b72a766cb47b162703120bbb1f798af33d7dd"
+  },
+  "discovery": {
+    "method": "PCMCI+ (Tigramite 5.2.10.1 run_pcmciplus)",
+    "ci_test": "ParCorr analytic",
+    "tau_min": 0,
+    "tau_max": 3,
+    "alpha_pc": 0.01,
+    "domain_knowledge": "none (failure_index forbid-outgoing removed: no failure variable externally)"
+  },
+  "scm": {
+    "mechanisms": "linear or linear+squared parent terms chosen by BIC margin 2",
+    "use_contemporaneous": false,
+    "noise": "empirical residual pool"
+  },
+  "optimizer": "minimize range-normalized weighted cost + 0.02 per changed var s.t. risk<=target, <=2 vars (unchanged)"
+}

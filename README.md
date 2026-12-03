@@ -10,15 +10,15 @@ Everything runs offline on a CPU. No API keys. All results shown in the app and 
 
 ## Pitch deck
 
-Five-slide SNH'26 pitch deck (editable PowerPoint, native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Final.pptx](docs/presentation/CausalTwin-Verified-Final.pptx). Every number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app.
+SNH'26 submission deck in the official format (five sections plus the AI-track checklist; editable PowerPoint with native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Submission.pptx](docs/presentation/CausalTwin-Verified-Submission.pptx). Every number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app.
 
 | | |
 |---|---|
-| ![Slide 1: product cover](docs/presentation/render/s1.png) | ![Slide 2: problem, solution, innovation](docs/presentation/render/s2.png) |
-| ![Slide 3: system architecture and methodology](docs/presentation/render/s3.png) | ![Slide 4: working product](docs/presentation/render/s4.png) |
-| ![Slide 5: results, limitations, reproducibility](docs/presentation/render/s5.png) | |
+| ![Slide 1: basic information and product cover](docs/presentation/render/s1.png) | ![Slide 2: problem and context](docs/presentation/render/s2.png) |
+| ![Slide 3: solution overview and architecture](docs/presentation/render/s3.png) | ![Slide 4: AI track, working product](docs/presentation/render/s4.png) |
+| ![Slide 5: impact and demo summary](docs/presentation/render/s5.png) | ![Slide 6: AI track checklist](docs/presentation/render/s6.png) |
 
-Rebuild: `python docs/presentation/build_final.py` (needs `python-pptx`; assets in `docs/presentation/assets/`).
+Rebuild: `python docs/presentation/build_final.py` then `python docs/presentation/make_submission.py` (needs `python-pptx`; assets in `docs/presentation/assets/`). `build_final.py` writes an intermediate `CausalTwin-Verified-Final.pptx` that `make_submission.py` edits into the Submission deck.
 
 ## Screenshots
 
