@@ -10,6 +10,8 @@ Everything runs offline on a CPU. No API keys. All results shown in the app and 
 
 ## Pitch deck
 
+View online: [CausalTwin-Verified pitch deck (Google Slides)](https://docs.google.com/presentation/d/12zuGJmOP_K4zl7XZ8TXRXrlZMM67QNY3/edit?usp=sharing)
+
 SNH'26 submission deck in the official format (five sections plus the AI-track checklist; editable PowerPoint with native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Submission.pptx](docs/presentation/CausalTwin-Verified-Submission.pptx). Every application number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app. Slides 5 and 6 also carry a compact external-validation summary (offline study; production engine V1; experimental V2 is not part of the application), taken from [docs/external-validation.md](docs/external-validation.md) and [docs/causal-engine-v2.md](docs/causal-engine-v2.md).
 
 | | |
