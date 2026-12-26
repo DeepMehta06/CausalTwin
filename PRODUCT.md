@@ -14,7 +14,7 @@ Fixed by the brief: Next.js, TypeScript, Tailwind CSS, shadcn/ui, React Flow, Re
 
 ## Users
 
-Primary: hackathon judges and technical reviewers who open the app once, with no prior context, and need to understand within minutes whether the system finds causes rather than correlations. Secondary: process or reliability engineers who would use a causal twin to decide what to change on a failing system.
+Primary: technical reviewers who open the app once, with no prior context, and need to understand within minutes whether the system finds causes rather than correlations. Secondary: process or reliability engineers who would use a causal twin to decide what to change on a failing system.
 
 ## Product Purpose
 

@@ -210,7 +210,7 @@ Reasons:
 - Meaningful gains are confirmed on one benchmark family (DoTime sealed test) and only for intervention RMSE, direction accuracy against V1 and interval coverage.
 - The original simulator, the system that the product demonstrates, regresses on graph quality with the dev-selected V2 default (F1 0.965 → 0.812) and on forecasting Brier with adaptive τ.
 - V2 shows no gain on TE, UF (without post-hoc preprocessing) or CausalTime.
-- Submission stability takes priority; the 49 existing backend tests pass unchanged.
+- Stability takes priority; the 49 existing backend tests pass unchanged.
 
 A reasonable future path is a per-dataset preset choice (V1-style unbounded search on small systems with known lag structure, V2 `precision`/`balanced` only after validation on the target domain), not a global switch.
 

@@ -2,25 +2,9 @@
 
 A causal digital twin that finds why a system is failing, proposes the smallest corrective change to the variables an operator can set, and **verifies the change in a simulator whose causal structure is hidden from the model**, next to what correlation-based approaches would do.
 
-Built for SNH'26 (SpectoV National Hackathon), AI track, statement SNH-AI-01.
-
 > Don't just predict failures. Discover the cause, find the smallest fix, and prove it works.
 
 Everything runs offline on a CPU. No API keys. All results shown in the app and reported here come from real computation; the evaluation behind them is reproducible from this repository.
-
-## Pitch deck
-
-View online: [CausalTwin-Verified pitch deck (Google Slides)](https://docs.google.com/presentation/d/12zuGJmOP_K4zl7XZ8TXRXrlZMM67QNY3/edit?usp=sharing)
-
-SNH'26 submission deck in the official format (five sections plus the AI-track checklist; editable PowerPoint with native charts and shapes, speaker notes): [docs/presentation/CausalTwin-Verified-Submission.pptx](docs/presentation/CausalTwin-Verified-Submission.pptx). Every application number in it is read from `backend/seed/evaluation_seed.json`; screenshots are real captures of the running app. Slides 5 and 6 also carry a compact external-validation summary (offline study; production engine V1; experimental V2 is not part of the application), taken from [docs/external-validation.md](docs/external-validation.md) and [docs/causal-engine-v2.md](docs/causal-engine-v2.md).
-
-| | |
-|---|---|
-| ![Slide 1: basic information and product cover](docs/presentation/render/s1.png) | ![Slide 2: problem and context](docs/presentation/render/s2.png) |
-| ![Slide 3: solution overview and architecture](docs/presentation/render/s3.png) | ![Slide 4: AI track, working product](docs/presentation/render/s4.png) |
-| ![Slide 5: impact and demo summary](docs/presentation/render/s5.png) | ![Slide 6: AI track checklist](docs/presentation/render/s6.png) |
-
-Rebuild: `python docs/presentation/build_final.py` then `python docs/presentation/make_submission.py` (needs `python-pptx`; assets in `docs/presentation/assets/`). `build_final.py` writes an intermediate `CausalTwin-Verified-Final.pptx` that `make_submission.py` edits into the Submission deck. Then run `python docs/presentation/add_external_validation.py` to add the external-validation summary (idempotent).
 
 ## Screenshots
 
